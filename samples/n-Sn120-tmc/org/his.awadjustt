@@ -1,8 +1,8 @@
 # Histogram after     3 runs
 # Range         :  9.43396E-01 -  1.06000E+00
-# Average       :  1.00271E+00 Variance:  1.01631E-03 Stand. dev.:  0.31880E-01 =      3.17935014 %
+# Average       :  1.00274E+00 Variance:  1.00961E-03 Stand. dev.:  0.31774E-01 =      3.16874361 %
 # Number of bins:     3
 #    Bin   Sampled weight Number
- 9.62830E-01 3.23723E-01    1
- 1.00170E+00 3.26593E-01    1
- 1.04057E+00 3.49685E-01    1
+ 9.62830E-01 3.21063E-01    1
+ 1.00170E+00 3.30976E-01    1
+ 1.04057E+00 3.47961E-01    1

@@ -1,13 +1,13 @@
  Performing first TALYS run to retrieve parameters
 
-    TASMAN-2.25  (Version: September 3, 2026)
+    TASMAN-2.26  (Version: November 26, 2026)
 
  Copyright (C) 2026  A.J. Koning
 
  Dimensions - Cross sections: mb, Energies: MeV, Angles: degrees
 
  User: Arjan Koning
- Date: 2026-11-01
+ Date: 2026-11-29
 
  ########## USER INPUT ##########
 
@@ -238,18 +238,18 @@ awdadjust    p    1.00000
 
 # Channel summary  : Ag107 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-xs100000.tot        3   102      1.219          1.034          26.49         1.0000E+38 (   0)     1.0000E+38 (   0)
+xs100000.tot        3   102      1.219          1.033          26.43         1.0000E+38 (   0)     1.0000E+38 (   0)
 
-# GOF no.                0   1.034    
+# GOF no.                0   1.033    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    3
 # Data points      :    102
 # Frms             :   1.219     Optimum:   1.0000E+38
-# Erms             :   1.034     Optimum:   1.0000E+38
-# Chi2             :   26.49     Optimum:   1.0000E+38
+# Erms             :   1.033     Optimum:   1.0000E+38
+# Chi2             :   26.43     Optimum:   1.0000E+38
 
-  47 107 Run:     0 New optimum (Frms Erms Chi-2):    1.218913E+00   1.033674E+00   2.648841E+01
+  47 107 Run:     0 New optimum (Frms Erms Chi-2):    1.218732E+00   1.033185E+00   2.642722E+01
 
 #                         Goodness-of-fit
 # TALYS run        :     1
@@ -305,18 +305,18 @@ awdadjust    p    0.94779
 
 # Channel summary  : Ag107 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-xs100000.tot        3   102      1.210         0.9518          13.74          1.034     (   0)      1.034     (   0)
+xs100000.tot        3   102      1.210         0.9513          13.71          1.033     (   0)      1.033     (   0)
 
-# GOF no.                1  0.9518    
+# GOF no.                1  0.9513    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    3
 # Data points      :    102
 # Frms             :   1.210     Optimum:    1.219    
-# Erms             :  0.9518     Optimum:    1.034    
-# Chi2             :   13.74     Optimum:    26.49    
+# Erms             :  0.9513     Optimum:    1.033    
+# Chi2             :   13.71     Optimum:    26.43    
 
-  47 107 Run:     1 New optimum (Frms Erms Chi-2):    1.209804E+00   9.517519E-01   1.373637E+01
+  47 107 Run:     1 New optimum (Frms Erms Chi-2):    1.209860E+00   9.513294E-01   1.371260E+01
 
 #                         Goodness-of-fit
 # TALYS run        :     2
@@ -372,7 +372,7 @@ awdadjust    p    1.00240
 
 # Channel summary  : Ag107 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-xs100000.tot        3   102      1.368          1.188          132.2         0.9518     (   1)     0.9518     (   1)
+xs100000.tot        3   102      1.368          1.188          132.0         0.9513     (   1)     0.9513     (   1)
 
 # GOF no.                2   1.188    
 # Nuclides         :    1
@@ -380,8 +380,8 @@ xs100000.tot        3   102      1.368          1.188          132.2         0.9
 # Data sets        :    3
 # Data points      :    102
 # Frms             :   1.368     Optimum:    1.210    
-# Erms             :   1.188     Optimum:   0.9518    
-# Chi2             :   132.2     Optimum:    13.74    
+# Erms             :   1.188     Optimum:   0.9513    
+# Chi2             :   132.0     Optimum:    13.71    
 
 
 #                         Goodness-of-fit
@@ -438,16 +438,16 @@ awdadjust    p    1.07122
 
 # Channel summary  : Ag107 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-xs100000.tot        3   102      1.353          1.200          148.1         0.9518     (   1)     0.9518     (   1)
+xs100000.tot        3   102      1.353          1.199          148.1         0.9513     (   1)     0.9513     (   1)
 
-# GOF no.                3   1.200    
+# GOF no.                3   1.199    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    3
 # Data points      :    102
 # Frms             :   1.353     Optimum:    1.210    
-# Erms             :   1.200     Optimum:   0.9518    
-# Chi2             :   148.1     Optimum:    13.74    
+# Erms             :   1.199     Optimum:   0.9513    
+# Chi2             :   148.1     Optimum:    13.71    
 
 
 #                         Goodness-of-fit
@@ -504,16 +504,16 @@ awdadjust    p    1.02091
 
 # Channel summary  : Ag107 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-xs100000.tot        3   102      1.194         0.9716          14.34         0.9518     (   1)     0.9518     (   1)
+xs100000.tot        3   102      1.194         0.9710          14.19         0.9513     (   1)     0.9513     (   1)
 
-# GOF no.                4  0.9716    
+# GOF no.                4  0.9710    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    3
 # Data points      :    102
 # Frms             :   1.194     Optimum:    1.210    
-# Erms             :  0.9716     Optimum:   0.9518    
-# Chi2             :   14.34     Optimum:    13.74    
+# Erms             :  0.9710     Optimum:   0.9513    
+# Chi2             :   14.19     Optimum:    13.71    
 
 
 #                         Goodness-of-fit
@@ -570,7 +570,7 @@ awdadjust    p    0.96419
 
 # Channel summary  : Ag107 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-xs100000.tot        3   102      1.439          1.129          178.2         0.9518     (   1)     0.9518     (   1)
+xs100000.tot        3   102      1.439          1.129          178.1         0.9513     (   1)     0.9513     (   1)
 
 # GOF no.                5   1.129    
 # Nuclides         :    1
@@ -578,8 +578,8 @@ xs100000.tot        3   102      1.439          1.129          178.2         0.9
 # Data sets        :    3
 # Data points      :    102
 # Frms             :   1.439     Optimum:    1.210    
-# Erms             :   1.129     Optimum:   0.9518    
-# Chi2             :   178.2     Optimum:    13.74    
+# Erms             :   1.129     Optimum:   0.9513    
+# Chi2             :   178.1     Optimum:    13.71    
 
 
 #                         Goodness-of-fit
@@ -636,18 +636,18 @@ awdadjust    p    1.06262
 
 # Channel summary  : Ag107 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-xs100000.tot        3   102      1.212         0.9225          12.38         0.9518     (   1)     0.9518     (   1)
+xs100000.tot        3   102      1.212         0.9220          12.31         0.9513     (   1)     0.9513     (   1)
 
-# GOF no.                6  0.9225    
+# GOF no.                6  0.9220    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    3
 # Data points      :    102
 # Frms             :   1.212     Optimum:    1.210    
-# Erms             :  0.9225     Optimum:   0.9518    
-# Chi2             :   12.38     Optimum:    13.74    
+# Erms             :  0.9220     Optimum:   0.9513    
+# Chi2             :   12.31     Optimum:    13.71    
 
-  47 107 Run:     6 New optimum (Frms Erms Chi-2):    1.212165E+00   9.225407E-01   1.238105E+01
+  47 107 Run:     6 New optimum (Frms Erms Chi-2):    1.212051E+00   9.220333E-01   1.231262E+01
 
 #                         Goodness-of-fit
 # TALYS run        :     7
@@ -703,16 +703,16 @@ awdadjust    p    1.00920
 
 # Channel summary  : Ag107 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-xs100000.tot        3   102      1.206          1.060          22.62         0.9225     (   6)     0.9225     (   6)
+xs100000.tot        3   102      1.205          1.059          22.41         0.9220     (   6)     0.9220     (   6)
 
-# GOF no.                7   1.060    
+# GOF no.                7   1.059    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    3
 # Data points      :    102
-# Frms             :   1.206     Optimum:    1.212    
-# Erms             :   1.060     Optimum:   0.9225    
-# Chi2             :   22.62     Optimum:    12.38    
+# Frms             :   1.205     Optimum:    1.212    
+# Erms             :   1.059     Optimum:   0.9220    
+# Chi2             :   22.41     Optimum:    12.31    
 
 
 #                         Goodness-of-fit
@@ -769,16 +769,16 @@ awdadjust    p    0.94138
 
 # Channel summary  : Ag107 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-xs100000.tot        3   102      1.242          1.026          28.26         0.9225     (   6)     0.9225     (   6)
+xs100000.tot        3   102      1.241          1.025          28.07         0.9220     (   6)     0.9220     (   6)
 
-# GOF no.                8   1.026    
+# GOF no.                8   1.025    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    3
 # Data points      :    102
-# Frms             :   1.242     Optimum:    1.212    
-# Erms             :   1.026     Optimum:   0.9225    
-# Chi2             :   28.26     Optimum:    12.38    
+# Frms             :   1.241     Optimum:    1.212    
+# Erms             :   1.025     Optimum:   0.9220    
+# Chi2             :   28.07     Optimum:    12.31    
 
 
 #                         Goodness-of-fit
@@ -835,16 +835,16 @@ awdadjust    p    0.97013
 
 # Channel summary  : Ag107 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-xs100000.tot        3   102      1.233          1.049          33.54         0.9225     (   6)     0.9225     (   6)
+xs100000.tot        3   102      1.233          1.048          33.51         0.9220     (   6)     0.9220     (   6)
 
-# GOF no.                9   1.049    
+# GOF no.                9   1.048    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    3
 # Data points      :    102
 # Frms             :   1.233     Optimum:    1.212    
-# Erms             :   1.049     Optimum:   0.9225    
-# Chi2             :   33.54     Optimum:    12.38    
+# Erms             :   1.048     Optimum:   0.9220    
+# Chi2             :   33.51     Optimum:    12.31    
 
 
 #                         Goodness-of-fit
@@ -901,19 +901,19 @@ awdadjust    p    0.99233
 
 # Channel summary  : Ag107 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-xs100000.tot        3   102      1.284         0.9921          38.26         0.9225     (   6)     0.9225     (   6)
+xs100000.tot        3   102      1.284         0.9918          38.28         0.9220     (   6)     0.9220     (   6)
 
-# GOF no.               10  0.9921    
+# GOF no.               10  0.9918    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    3
 # Data points      :    102
 # Frms             :   1.284     Optimum:    1.212    
-# Erms             :  0.9921     Optimum:   0.9225    
-# Chi2             :   38.26     Optimum:    12.38    
+# Erms             :  0.9918     Optimum:   0.9220    
+# Chi2             :   38.28     Optimum:    12.31    
 
  Maximum number of runs done:           10
 
- Execution time:  0 hours  0 minutes  0.26 seconds 
+ Execution time:  0 hours  0 minutes  0.30 seconds 
 
  This TASMAN run has finished

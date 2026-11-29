@@ -1,29 +1,29 @@
-# header: 
+# header:
 #   title: Sn120(n,h_3) cross section
 #   source: TALYS-2.24
 #   user: Arjan Koning
-#   date: 2026-11-01
+#   date: 2026-11-29
 #   format: YANDF-0.4
-# target: 
+# target:
 #   Z: 50
 #   A: 120
 #   nuclide: Sn120
-# reaction: 
+# reaction:
 #   type: (n,h_3)
 #   Q-value [MeV]: -1.252450E+01
 #   E-threshold [MeV]:  1.262986E+01
 #   ENDF_MF: 3
 #   ENDF_MT: 753
-#   level: 
+#   level:
 #     number: 3
 #     energy [MeV]:  1.269000E+00
 #     spin:  7.000000E+00
 #     parity: -1
-#   quantity: 
+#   quantity:
 #     type: cross section
-#   datablock: 
+#   datablock:
 #     columns: 4
-#     entries: 40
+#     entries:     40
 ##       E             xs           Direct        Compound
 ##     [MeV]          [mb]           [mb]           [mb]
    1.000000E-11   0.000000E+00   0.000000E+00   0.000000E+00
@@ -62,7 +62,7 @@
    9.000000E+00   0.000000E+00   0.000000E+00   0.000000E+00
    1.000000E+01   0.000000E+00   0.000000E+00   0.000000E+00
    1.200000E+01   0.000000E+00   0.000000E+00   0.000000E+00
-   1.400000E+01   3.279992E-38   3.279992E-38   0.000000E+00
-   1.600000E+01   2.780721E-19   2.125582E-19   6.551389E-20
-   1.800000E+01   4.334023E-13   3.732598E-13   6.014248E-14
-   2.000000E+01   9.444850E-10   9.184604E-10   2.602468E-11
+   1.400000E+01   3.279686E-38   3.279686E-38   0.000000E+00
+   1.600000E+01   2.782395E-19   2.125441E-19   6.569546E-20
+   1.800000E+01   4.338882E-13   3.732420E-13   6.064618E-14
+   2.000000E+01   9.445997E-10   9.184321E-10   2.616768E-11

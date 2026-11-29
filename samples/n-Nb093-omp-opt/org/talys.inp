@@ -37,8 +37,8 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278

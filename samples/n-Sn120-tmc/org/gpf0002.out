@@ -15,7 +15,7 @@
 
  eswitch 30.
  endffile n-Sn120-rand-0002
- diffweight  9.57333e-01
+ diffweight  9.61835e-01
  adopt 2 151 /Users/koning/resbase/Sn120/random/n-Sn120.mf2.0002
 
  USER INPUT FILE + DEFAULTS
@@ -92,8 +92,8 @@
  endffile n-Sn120-rand-0002 endffile      name of ENDF file
 
 
- Number of deleted points:   378 (see file tefal.clean)
+ Number of deleted points:   387 (see file tefal.clean)
 
- Execution time:  0 hours  0 minutes  1.72 seconds 
+ Execution time:  0 hours  0 minutes  1.38 seconds 
 
  TEFAL has created the following ENDF-6 file: n-Sn120-rand-0002

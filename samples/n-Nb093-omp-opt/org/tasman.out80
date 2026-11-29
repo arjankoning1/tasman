@@ -1,12 +1,12 @@
 
-    TASMAN-2.25  (Version: September 3, 2026)
+    TASMAN-2.26  (Version: November 26, 2026)
 
  Copyright (C) 2026  A.J. Koning
 
  Dimensions - Cross sections: mb, Energies: MeV, Angles: degrees
 
  User: Arjan Koning
- Date: 2026-11-01
+ Date: 2026-11-29
 
  ########## USER INPUT ##########
 
@@ -160,7 +160,7 @@ total.tot          28  1237      1.057          1.029          4.897         1.0
 # Erms             :   1.029     Optimum:   1.0000E+38
 # Chi2             :   4.897     Optimum:   1.0000E+38
 
-  41  93 Run:     0 New optimum (Frms Erms Chi-2):    1.056737E+00   1.029392E+0
+  41  93 Run:     0 New optimum (Frms Erms Chi-2):    1.056736E+00   1.029392E+0
 
 #                         Goodness-of-fit
 # TALYS run        :     1
@@ -196,7 +196,7 @@ awdadjust    n    1.00358
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.081          1.046          9.058          1.
+total.tot          28  1237      1.081          1.046          9.056          1.
 
 # GOF no.                1   1.081    
 # Nuclides         :    1
@@ -205,7 +205,7 @@ total.tot          28  1237      1.081          1.046          9.058          1.
 # Data points      :   1237
 # Frms             :   1.081     Optimum:    1.057    
 # Erms             :   1.046     Optimum:    1.029    
-# Chi2             :   9.058     Optimum:    4.897    
+# Chi2             :   9.056     Optimum:    4.897    
 
 
 #                         Goodness-of-fit
@@ -242,7 +242,7 @@ awdadjust    n    0.97427
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.054          1.023          4.370          1.
+total.tot          28  1237      1.054          1.023          4.369          1.
 
 # GOF no.                2   1.054    
 # Nuclides         :    1
@@ -251,9 +251,9 @@ total.tot          28  1237      1.054          1.023          4.370          1.
 # Data points      :   1237
 # Frms             :   1.054     Optimum:    1.057    
 # Erms             :   1.023     Optimum:    1.029    
-# Chi2             :   4.370     Optimum:    4.897    
+# Chi2             :   4.369     Optimum:    4.897    
 
-  41  93 Run:     2 New optimum (Frms Erms Chi-2):    1.054140E+00   1.022524E+0
+  41  93 Run:     2 New optimum (Frms Erms Chi-2):    1.054138E+00   1.022522E+0
 
 #                         Goodness-of-fit
 # TALYS run        :     3
@@ -289,7 +289,7 @@ awdadjust    n    0.97057
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.131          1.100          24.63          1.
+total.tot          28  1237      1.131          1.100          24.64          1.
 
 # GOF no.                3   1.131    
 # Nuclides         :    1
@@ -298,7 +298,7 @@ total.tot          28  1237      1.131          1.100          24.63          1.
 # Data points      :   1237
 # Frms             :   1.131     Optimum:    1.054    
 # Erms             :   1.100     Optimum:    1.023    
-# Chi2             :   24.63     Optimum:    4.370    
+# Chi2             :   24.64     Optimum:    4.369    
 
 
 #                         Goodness-of-fit
@@ -335,7 +335,7 @@ awdadjust    n    1.02205
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.037         0.9886          2.077          1.
+total.tot          28  1237      1.037         0.9886          2.078          1.
 
 # GOF no.                4   1.037    
 # Nuclides         :    1
@@ -344,9 +344,9 @@ total.tot          28  1237      1.037         0.9886          2.077          1.
 # Data points      :   1237
 # Frms             :   1.037     Optimum:    1.054    
 # Erms             :  0.9886     Optimum:    1.023    
-# Chi2             :   2.077     Optimum:    4.370    
+# Chi2             :   2.078     Optimum:    4.369    
 
-  41  93 Run:     4 New optimum (Frms Erms Chi-2):    1.036911E+00   9.885685E-0
+  41  93 Run:     4 New optimum (Frms Erms Chi-2):    1.036912E+00   9.885638E-0
 
 #                         Goodness-of-fit
 # TALYS run        :     5
@@ -382,7 +382,7 @@ awdadjust    n    0.99437
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.081          1.054          9.564          1.
+total.tot          28  1237      1.081          1.054          9.568          1.
 
 # GOF no.                5   1.081    
 # Nuclides         :    1
@@ -391,7 +391,7 @@ total.tot          28  1237      1.081          1.054          9.564          1.
 # Data points      :   1237
 # Frms             :   1.081     Optimum:    1.037    
 # Erms             :   1.054     Optimum:   0.9886    
-# Chi2             :   9.564     Optimum:    2.077    
+# Chi2             :   9.568     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -437,7 +437,7 @@ total.tot          28  1237      1.138          1.091          25.46          1.
 # Data points      :   1237
 # Frms             :   1.138     Optimum:    1.037    
 # Erms             :   1.091     Optimum:   0.9886    
-# Chi2             :   25.46     Optimum:    2.077    
+# Chi2             :   25.46     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -474,7 +474,7 @@ awdadjust    n    1.01753
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.047          1.013          3.373          1.
+total.tot          28  1237      1.047          1.013          3.374          1.
 
 # GOF no.                7   1.047    
 # Nuclides         :    1
@@ -483,7 +483,7 @@ total.tot          28  1237      1.047          1.013          3.373          1.
 # Data points      :   1237
 # Frms             :   1.047     Optimum:    1.037    
 # Erms             :   1.013     Optimum:   0.9886    
-# Chi2             :   3.373     Optimum:    2.077    
+# Chi2             :   3.374     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -520,7 +520,7 @@ awdadjust    n    1.03421
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.044         0.9761          2.645          1.
+total.tot          28  1237      1.044         0.9761          2.646          1.
 
 # GOF no.                8   1.044    
 # Nuclides         :    1
@@ -529,7 +529,7 @@ total.tot          28  1237      1.044         0.9761          2.645          1.
 # Data points      :   1237
 # Frms             :   1.044     Optimum:    1.037    
 # Erms             :  0.9761     Optimum:   0.9886    
-# Chi2             :   2.645     Optimum:    2.077    
+# Chi2             :   2.646     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -575,7 +575,7 @@ total.tot          28  1237      1.187          1.136          48.42          1.
 # Data points      :   1237
 # Frms             :   1.187     Optimum:    1.037    
 # Erms             :   1.136     Optimum:   0.9886    
-# Chi2             :   48.42     Optimum:    2.077    
+# Chi2             :   48.42     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -621,7 +621,7 @@ total.tot          28  1237      1.194          1.147          52.38          1.
 # Data points      :   1237
 # Frms             :   1.194     Optimum:    1.037    
 # Erms             :   1.147     Optimum:   0.9886    
-# Chi2             :   52.38     Optimum:    2.077    
+# Chi2             :   52.38     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -667,7 +667,7 @@ total.tot          28  1237      1.126         0.9069          15.19          1.
 # Data points      :   1237
 # Frms             :   1.126     Optimum:    1.037    
 # Erms             :  0.9069     Optimum:   0.9886    
-# Chi2             :   15.19     Optimum:    2.077    
+# Chi2             :   15.19     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -713,7 +713,7 @@ total.tot          28  1237      1.138          1.095          25.74          1.
 # Data points      :   1237
 # Frms             :   1.138     Optimum:    1.037    
 # Erms             :   1.095     Optimum:   0.9886    
-# Chi2             :   25.74     Optimum:    2.077    
+# Chi2             :   25.74     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -759,7 +759,7 @@ total.tot          28  1237      1.123          1.095          20.73          1.
 # Data points      :   1237
 # Frms             :   1.123     Optimum:    1.037    
 # Erms             :   1.095     Optimum:   0.9886    
-# Chi2             :   20.73     Optimum:    2.077    
+# Chi2             :   20.73     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -805,7 +805,7 @@ total.tot          28  1237      1.039         0.9841          2.210          1.
 # Data points      :   1237
 # Frms             :   1.039     Optimum:    1.037    
 # Erms             :  0.9841     Optimum:   0.9886    
-# Chi2             :   2.210     Optimum:    2.077    
+# Chi2             :   2.210     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -851,7 +851,7 @@ total.tot          28  1237      1.044         0.9768          2.679          1.
 # Data points      :   1237
 # Frms             :   1.044     Optimum:    1.037    
 # Erms             :  0.9768     Optimum:   0.9886    
-# Chi2             :   2.679     Optimum:    2.077    
+# Chi2             :   2.679     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -888,7 +888,7 @@ awdadjust    n    0.96190
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.111         0.9164          12.25          1.
+total.tot          28  1237      1.111         0.9164          12.24          1.
 
 # GOF no.               16   1.111    
 # Nuclides         :    1
@@ -897,7 +897,7 @@ total.tot          28  1237      1.111         0.9164          12.25          1.
 # Data points      :   1237
 # Frms             :   1.111     Optimum:    1.037    
 # Erms             :  0.9164     Optimum:   0.9886    
-# Chi2             :   12.25     Optimum:    2.077    
+# Chi2             :   12.24     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -934,7 +934,7 @@ awdadjust    n    1.02048
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.086         0.9337          7.970          1.
+total.tot          28  1237      1.086         0.9337          7.969          1.
 
 # GOF no.               17   1.086    
 # Nuclides         :    1
@@ -943,7 +943,7 @@ total.tot          28  1237      1.086         0.9337          7.970          1.
 # Data points      :   1237
 # Frms             :   1.086     Optimum:    1.037    
 # Erms             :  0.9337     Optimum:   0.9886    
-# Chi2             :   7.970     Optimum:    2.077    
+# Chi2             :   7.969     Optimum:    2.078    
 
 
 #                         Goodness-of-fit
@@ -989,9 +989,9 @@ total.tot          28  1237      1.036         0.9932          2.000          1.
 # Data points      :   1237
 # Frms             :   1.036     Optimum:    1.037    
 # Erms             :  0.9932     Optimum:   0.9886    
-# Chi2             :   2.000     Optimum:    2.077    
+# Chi2             :   2.000     Optimum:    2.078    
 
-  41  93 Run:    18 New optimum (Frms Erms Chi-2):    1.035777E+00   9.931907E-0
+  41  93 Run:    18 New optimum (Frms Erms Chi-2):    1.035778E+00   9.931825E-0
 
 #                         Goodness-of-fit
 # TALYS run        :    19
@@ -1257,7 +1257,7 @@ awdadjust    n    0.96308
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.071          1.032          6.941          1.
+total.tot          28  1237      1.071          1.032          6.939          1.
 
 # GOF no.               24   1.071    
 # Nuclides         :    1
@@ -1266,7 +1266,7 @@ total.tot          28  1237      1.071          1.032          6.941          1.
 # Data points      :   1237
 # Frms             :   1.071     Optimum:    1.036    
 # Erms             :   1.032     Optimum:   0.9932    
-# Chi2             :   6.941     Optimum:    2.000    
+# Chi2             :   6.939     Optimum:    2.000    
 
 
 #                         Goodness-of-fit
@@ -1349,7 +1349,7 @@ awdadjust    n    1.01275
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.044          1.008          2.938          1.
+total.tot          28  1237      1.044          1.008          2.939          1.
 
 # GOF no.               26   1.044    
 # Nuclides         :    1
@@ -1358,7 +1358,7 @@ total.tot          28  1237      1.044          1.008          2.938          1.
 # Data points      :   1237
 # Frms             :   1.044     Optimum:    1.036    
 # Erms             :   1.008     Optimum:   0.9932    
-# Chi2             :   2.938     Optimum:    2.000    
+# Chi2             :   2.939     Optimum:    2.000    
 
 
 #                         Goodness-of-fit
@@ -1395,7 +1395,7 @@ awdadjust    n    0.96508
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.118          1.078          18.79          1.
+total.tot          28  1237      1.118          1.078          18.80          1.
 
 # GOF no.               27   1.118    
 # Nuclides         :    1
@@ -1404,7 +1404,7 @@ total.tot          28  1237      1.118          1.078          18.79          1.
 # Data points      :   1237
 # Frms             :   1.118     Optimum:    1.036    
 # Erms             :   1.078     Optimum:   0.9932    
-# Chi2             :   18.79     Optimum:    2.000    
+# Chi2             :   18.80     Optimum:    2.000    
 
 
 #                         Goodness-of-fit
@@ -1441,7 +1441,7 @@ awdadjust    n    1.01102
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.082         0.9373          7.328          1.
+total.tot          28  1237      1.082         0.9373          7.329          1.
 
 # GOF no.               28   1.082    
 # Nuclides         :    1
@@ -1450,7 +1450,7 @@ total.tot          28  1237      1.082         0.9373          7.328          1.
 # Data points      :   1237
 # Frms             :   1.082     Optimum:    1.036    
 # Erms             :  0.9373     Optimum:   0.9932    
-# Chi2             :   7.328     Optimum:    2.000    
+# Chi2             :   7.329     Optimum:    2.000    
 
 
 #                         Goodness-of-fit
@@ -1487,7 +1487,7 @@ awdadjust    n    1.02257
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.056         0.9643          4.022          1.
+total.tot          28  1237      1.056         0.9643          4.021          1.
 
 # GOF no.               29   1.056    
 # Nuclides         :    1
@@ -1496,7 +1496,7 @@ total.tot          28  1237      1.056         0.9643          4.022          1.
 # Data points      :   1237
 # Frms             :   1.056     Optimum:    1.036    
 # Erms             :  0.9643     Optimum:   0.9932    
-# Chi2             :   4.022     Optimum:    2.000    
+# Chi2             :   4.021     Optimum:    2.000    
 
 
 #                         Goodness-of-fit
@@ -1671,7 +1671,7 @@ awdadjust    n    0.98987
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.053          1.031          4.491          1.
+total.tot          28  1237      1.053          1.031          4.492          1.
 
 # GOF no.               33   1.053    
 # Nuclides         :    1
@@ -1680,7 +1680,7 @@ total.tot          28  1237      1.053          1.031          4.491          1.
 # Data points      :   1237
 # Frms             :   1.053     Optimum:    1.036    
 # Erms             :   1.031     Optimum:   0.9932    
-# Chi2             :   4.491     Optimum:    2.000    
+# Chi2             :   4.492     Optimum:    2.000    
 
 
 #                         Goodness-of-fit
@@ -1763,7 +1763,7 @@ awdadjust    n    0.99001
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.211          1.168          64.78          1.
+total.tot          28  1237      1.211          1.168          64.79          1.
 
 # GOF no.               35   1.211    
 # Nuclides         :    1
@@ -1772,7 +1772,7 @@ total.tot          28  1237      1.211          1.168          64.78          1.
 # Data points      :   1237
 # Frms             :   1.211     Optimum:    1.036    
 # Erms             :   1.168     Optimum:   0.9932    
-# Chi2             :   64.78     Optimum:    2.000    
+# Chi2             :   64.79     Optimum:    2.000    
 
 
 #                         Goodness-of-fit
@@ -1809,7 +1809,7 @@ awdadjust    n    1.03972
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.068          1.046          6.826          1.
+total.tot          28  1237      1.068          1.046          6.824          1.
 
 # GOF no.               36   1.068    
 # Nuclides         :    1
@@ -1818,7 +1818,7 @@ total.tot          28  1237      1.068          1.046          6.826          1.
 # Data points      :   1237
 # Frms             :   1.068     Optimum:    1.036    
 # Erms             :   1.046     Optimum:   0.9932    
-# Chi2             :   6.826     Optimum:    2.000    
+# Chi2             :   6.824     Optimum:    2.000    
 
 
 #                         Goodness-of-fit
@@ -1947,7 +1947,7 @@ awdadjust    n    0.99723
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.058          1.037          5.305          1.
+total.tot          28  1237      1.058          1.037          5.303          1.
 
 # GOF no.               39   1.058    
 # Nuclides         :    1
@@ -1956,7 +1956,7 @@ total.tot          28  1237      1.058          1.037          5.305          1.
 # Data points      :   1237
 # Frms             :   1.058     Optimum:    1.036    
 # Erms             :   1.037     Optimum:   0.9932    
-# Chi2             :   5.305     Optimum:    2.000    
+# Chi2             :   5.303     Optimum:    2.000    
 
 
 #                         Goodness-of-fit
@@ -2039,7 +2039,7 @@ awdadjust    n    1.03084
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.037         0.9889          2.111          1.
+total.tot          28  1237      1.037         0.9889          2.110          1.
 
 # GOF no.               41   1.037    
 # Nuclides         :    1
@@ -2048,7 +2048,7 @@ total.tot          28  1237      1.037         0.9889          2.111          1.
 # Data points      :   1237
 # Frms             :   1.037     Optimum:    1.036    
 # Erms             :  0.9889     Optimum:   0.9932    
-# Chi2             :   2.111     Optimum:    2.000    
+# Chi2             :   2.110     Optimum:    2.000    
 
 
 #                         Goodness-of-fit
@@ -2085,7 +2085,7 @@ awdadjust    n    0.99563
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.075          1.035          7.599          1.
+total.tot          28  1237      1.075          1.035          7.593          1.
 
 # GOF no.               42   1.075    
 # Nuclides         :    1
@@ -2094,7 +2094,7 @@ total.tot          28  1237      1.075          1.035          7.599          1.
 # Data points      :   1237
 # Frms             :   1.075     Optimum:    1.036    
 # Erms             :   1.035     Optimum:   0.9932    
-# Chi2             :   7.599     Optimum:    2.000    
+# Chi2             :   7.593     Optimum:    2.000    
 
 
 #                         Goodness-of-fit
@@ -2177,7 +2177,7 @@ awdadjust    n    0.99627
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.056          1.023          4.774          1.
+total.tot          28  1237      1.056          1.023          4.778          1.
 
 # GOF no.               44   1.056    
 # Nuclides         :    1
@@ -2186,7 +2186,7 @@ total.tot          28  1237      1.056          1.023          4.774          1.
 # Data points      :   1237
 # Frms             :   1.056     Optimum:    1.036    
 # Erms             :   1.023     Optimum:   0.9932    
-# Chi2             :   4.774     Optimum:    2.000    
+# Chi2             :   4.778     Optimum:    2.000    
 
 
 #                         Goodness-of-fit
@@ -2223,7 +2223,7 @@ awdadjust    n    1.01043
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.082          1.046          9.140          1.
+total.tot          28  1237      1.082          1.046          9.138          1.
 
 # GOF no.               45   1.082    
 # Nuclides         :    1
@@ -2232,7 +2232,7 @@ total.tot          28  1237      1.082          1.046          9.140          1.
 # Data points      :   1237
 # Frms             :   1.082     Optimum:    1.036    
 # Erms             :   1.046     Optimum:   0.9932    
-# Chi2             :   9.140     Optimum:    2.000    
+# Chi2             :   9.138     Optimum:    2.000    
 
 
     45 FUNCTION EVALUATIONS USED FOR SAMPLING
@@ -2512,7 +2512,6 @@ total.tot          28  1237      1.036         0.9932          2.000          1.
 # Erms             :  0.9932     Optimum:   0.9932    
 # Chi2             :   2.000     Optimum:    2.000    
 
-  41  93 Run:    51 New optimum (Frms Erms Chi-2):    1.035777E+00   9.931894E-0
 
 #                         Goodness-of-fit
 # TALYS run        :    52
@@ -2651,7 +2650,7 @@ total.tot          28  1237      1.036         0.9932          2.000          1.
 # Erms             :  0.9932     Optimum:   0.9932    
 # Chi2             :   2.000     Optimum:    2.000    
 
-  41  93 Run:    54 New optimum (Frms Erms Chi-2):    1.035777E+00   9.931909E-0
+  41  93 Run:    54 New optimum (Frms Erms Chi-2):    1.035778E+00   9.931827E-0
 
 #                         Goodness-of-fit
 # TALYS run        :    55
@@ -2709,10 +2708,10 @@ total.tot          28  1237      1.036         0.9932          2.000          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07176
+ d1adjust     n    1.07167
  d2adjust     n    1.01791
- d3adjust     n    1.04679
- rwdadjust    n    1.02610
+ d3adjust     n    1.04664
+ rwdadjust    n    1.02606
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -2725,10 +2724,10 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07176
+d1adjust     n    1.07167
 d2adjust     n    1.01791
-d3adjust     n    1.04679
-rwdadjust    n    1.02610
+d3adjust     n    1.04664
+rwdadjust    n    1.02606
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
@@ -2744,7 +2743,7 @@ total.tot          28  1237      1.036         0.9932          2.000          1.
 # Erms             :  0.9932     Optimum:   0.9932    
 # Chi2             :   2.000     Optimum:    2.000    
 
-  41  93 Run:    56 New optimum (Frms Erms Chi-2):    1.035773E+00   9.931992E-0
+  41  93 Run:    56 New optimum (Frms Erms Chi-2):    1.035776E+00   9.931830E-0
 
 #                         Goodness-of-fit
 # TALYS run        :    57
@@ -2756,10 +2755,10 @@ total.tot          28  1237      1.036         0.9932          2.000          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07181
+ d1adjust     n    1.07162
  d2adjust     n    1.01791
- d3adjust     n    1.04686
- rwdadjust    n    1.02617
+ d3adjust     n    1.04656
+ rwdadjust    n    1.02610
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -2772,10 +2771,10 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07181
+d1adjust     n    1.07162
 d2adjust     n    1.01791
-d3adjust     n    1.04686
-rwdadjust    n    1.02617
+d3adjust     n    1.04656
+rwdadjust    n    1.02610
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
@@ -2791,7 +2790,7 @@ total.tot          28  1237      1.036         0.9932          2.000          1.
 # Erms             :  0.9932     Optimum:   0.9932    
 # Chi2             :   2.000     Optimum:    2.000    
 
-  41  93 Run:    57 New optimum (Frms Erms Chi-2):    1.035769E+00   9.932070E-0
+  41  93 Run:    57 New optimum (Frms Erms Chi-2):    1.035774E+00   9.931835E-0
 
 #                         Goodness-of-fit
 # TALYS run        :    58
@@ -2803,9 +2802,56 @@ total.tot          28  1237      1.036         0.9932          2.000          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07190
+ d1adjust     n    1.07152
  d2adjust     n    1.01791
- d3adjust     n    1.04701
+ d3adjust     n    1.04641
+ rwdadjust    n    1.02617
+ awdadjust    n    0.98278
+
+# projectile       : n
+# Z                :  41
+# A                :  93
+# Target isomer    :  
+# Nuclide          : Nb093 
+# Parameters       :
+rvadjust     n    0.99716
+avadjust     n    0.99037
+v1adjust     n    0.99570
+v2adjust     n    1.00384
+d1adjust     n    1.07152
+d2adjust     n    1.01791
+d3adjust     n    1.04641
+rwdadjust    n    1.02617
+awdadjust    n    0.98278
+
+# Channel summary  : Nb093 
+# Channel        Sets  Points     Frms           Erms          Chi2           To
+total.tot          28  1237      1.036         0.9932          2.000          1.
+
+# GOF no.               58   1.036    
+# Nuclides         :    1
+# Channels         :    1
+# Data sets        :   28
+# Data points      :   1237
+# Frms             :   1.036     Optimum:    1.036    
+# Erms             :  0.9932     Optimum:   0.9932    
+# Chi2             :   2.000     Optimum:    2.000    
+
+  41  93 Run:    58 New optimum (Frms Erms Chi-2):    1.035769E+00   9.931844E-0
+
+#                         Goodness-of-fit
+# TALYS run        :    59
+# GOF estimator    :    Frms  
+
+  Parameters for input file:    59
+
+ rvadjust     n    0.99716
+ avadjust     n    0.99037
+ v1adjust     n    0.99570
+ v2adjust     n    1.00384
+ d1adjust     n    1.07134
+ d2adjust     n    1.01791
+ d3adjust     n    1.04612
  rwdadjust    n    1.02631
  awdadjust    n    0.98278
 
@@ -2819,9 +2865,9 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07190
+d1adjust     n    1.07134
 d2adjust     n    1.01791
-d3adjust     n    1.04701
+d3adjust     n    1.04612
 rwdadjust    n    1.02631
 awdadjust    n    0.98278
 
@@ -2829,7 +2875,7 @@ awdadjust    n    0.98278
 # Channel        Sets  Points     Frms           Erms          Chi2           To
 total.tot          28  1237      1.036         0.9932          1.999          1.
 
-# GOF no.               58   1.036    
+# GOF no.               59   1.036    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :   28
@@ -2838,21 +2884,21 @@ total.tot          28  1237      1.036         0.9932          1.999          1.
 # Erms             :  0.9932     Optimum:   0.9932    
 # Chi2             :   1.999     Optimum:    2.000    
 
-  41  93 Run:    58 New optimum (Frms Erms Chi-2):    1.035760E+00   9.932238E-0
+  41  93 Run:    59 New optimum (Frms Erms Chi-2):    1.035761E+00   9.931864E-0
 
 #                         Goodness-of-fit
-# TALYS run        :    59
+# TALYS run        :    60
 # GOF estimator    :    Frms  
 
-  Parameters for input file:    59
+  Parameters for input file:    60
 
  rvadjust     n    0.99716
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07209
+ d1adjust     n    1.07096
  d2adjust     n    1.01791
- d3adjust     n    1.04731
+ d3adjust     n    1.04552
  rwdadjust    n    1.02659
  awdadjust    n    0.98278
 
@@ -2866,40 +2912,40 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07209
+d1adjust     n    1.07096
 d2adjust     n    1.01791
-d3adjust     n    1.04731
+d3adjust     n    1.04552
 rwdadjust    n    1.02659
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.036         0.9933          1.998          1.
+total.tot          28  1237      1.036         0.9932          1.998          1.
 
-# GOF no.               59   1.036    
+# GOF no.               60   1.036    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.036     Optimum:    1.036    
-# Erms             :  0.9933     Optimum:   0.9932    
+# Erms             :  0.9932     Optimum:   0.9932    
 # Chi2             :   1.998     Optimum:    1.999    
 
-  41  93 Run:    59 New optimum (Frms Erms Chi-2):    1.035745E+00   9.932562E-0
+  41  93 Run:    60 New optimum (Frms Erms Chi-2):    1.035744E+00   9.931895E-0
 
 #                         Goodness-of-fit
-# TALYS run        :    60
+# TALYS run        :    61
 # GOF estimator    :    Frms  
 
-  Parameters for input file:    60
+  Parameters for input file:    61
 
  rvadjust     n    0.99716
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07246
+ d1adjust     n    1.07021
  d2adjust     n    1.01791
- d3adjust     n    1.04791
+ d3adjust     n    1.04432
  rwdadjust    n    1.02716
  awdadjust    n    0.98278
 
@@ -2913,40 +2959,40 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07246
+d1adjust     n    1.07021
 d2adjust     n    1.01791
-d3adjust     n    1.04791
+d3adjust     n    1.04432
 rwdadjust    n    1.02716
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.036         0.9933          1.996          1.
+total.tot          28  1237      1.036         0.9932          1.995          1.
 
-# GOF no.               60   1.036    
+# GOF no.               61   1.036    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.036     Optimum:    1.036    
-# Erms             :  0.9933     Optimum:   0.9933    
-# Chi2             :   1.996     Optimum:    1.998    
+# Erms             :  0.9932     Optimum:   0.9932    
+# Chi2             :   1.995     Optimum:    1.998    
 
-  41  93 Run:    60 New optimum (Frms Erms Chi-2):    1.035713E+00   9.933224E-0
+  41  93 Run:    61 New optimum (Frms Erms Chi-2):    1.035712E+00   9.931967E-0
 
 #                         Goodness-of-fit
-# TALYS run        :    61
+# TALYS run        :    62
 # GOF estimator    :    Frms  
 
-  Parameters for input file:    61
+  Parameters for input file:    62
 
  rvadjust     n    0.99716
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07321
+ d1adjust     n    1.06871
  d2adjust     n    1.01791
- d3adjust     n    1.04910
+ d3adjust     n    1.04194
  rwdadjust    n    1.02829
  awdadjust    n    0.98278
 
@@ -2960,40 +3006,40 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07321
+d1adjust     n    1.06871
 d2adjust     n    1.01791
-d3adjust     n    1.04910
+d3adjust     n    1.04194
 rwdadjust    n    1.02829
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.036         0.9935          1.991          1.
+total.tot          28  1237      1.036         0.9932          1.991          1.
 
-# GOF no.               61   1.036    
+# GOF no.               62   1.036    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.036     Optimum:    1.036    
-# Erms             :  0.9935     Optimum:   0.9933    
-# Chi2             :   1.991     Optimum:    1.996    
+# Erms             :  0.9932     Optimum:   0.9932    
+# Chi2             :   1.991     Optimum:    1.995    
 
-  41  93 Run:    61 New optimum (Frms Erms Chi-2):    1.035654E+00   9.934558E-0
+  41  93 Run:    62 New optimum (Frms Erms Chi-2):    1.035653E+00   9.932132E-0
 
 #                         Goodness-of-fit
-# TALYS run        :    62
+# TALYS run        :    63
 # GOF estimator    :    Frms  
 
-  Parameters for input file:    62
+  Parameters for input file:    63
 
  rvadjust     n    0.99716
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07471
+ d1adjust     n    1.06572
  d2adjust     n    1.01791
- d3adjust     n    1.05149
+ d3adjust     n    1.03716
  rwdadjust    n    1.03055
  awdadjust    n    0.98278
 
@@ -3007,73 +3053,26 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07471
+d1adjust     n    1.06572
 d2adjust     n    1.01791
-d3adjust     n    1.05149
+d3adjust     n    1.03716
 rwdadjust    n    1.03055
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.036         0.9937          1.984          1.
+total.tot          28  1237      1.036         0.9933          1.983          1.
 
-# GOF no.               62   1.036    
+# GOF no.               63   1.036    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.036     Optimum:    1.036    
-# Erms             :  0.9937     Optimum:   0.9935    
-# Chi2             :   1.984     Optimum:    1.991    
+# Erms             :  0.9933     Optimum:   0.9932    
+# Chi2             :   1.983     Optimum:    1.991    
 
-  41  93 Run:    62 New optimum (Frms Erms Chi-2):    1.035549E+00   9.937314E-0
-
-#                         Goodness-of-fit
-# TALYS run        :    63
-# GOF estimator    :    Frms  
-
-  Parameters for input file:    63
-
- rvadjust     n    0.99716
- avadjust     n    0.99037
- v1adjust     n    0.99570
- v2adjust     n    1.00384
- d1adjust     n    1.07771
- d2adjust     n    1.01791
- d3adjust     n    1.05626
- rwdadjust    n    1.03508
- awdadjust    n    0.98278
-
-# projectile       : n
-# Z                :  41
-# A                :  93
-# Target isomer    :  
-# Nuclide          : Nb093 
-# Parameters       :
-rvadjust     n    0.99716
-avadjust     n    0.99037
-v1adjust     n    0.99570
-v2adjust     n    1.00384
-d1adjust     n    1.07771
-d2adjust     n    1.01791
-d3adjust     n    1.05626
-rwdadjust    n    1.03508
-awdadjust    n    0.98278
-
-# Channel summary  : Nb093 
-# Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9943          1.971          1.
-
-# GOF no.               63   1.035    
-# Nuclides         :    1
-# Channels         :    1
-# Data sets        :   28
-# Data points      :   1237
-# Frms             :   1.035     Optimum:    1.036    
-# Erms             :  0.9943     Optimum:   0.9937    
-# Chi2             :   1.971     Optimum:    1.984    
-
-  41  93 Run:    63 New optimum (Frms Erms Chi-2):    1.035404E+00   9.943169E-0
+  41  93 Run:    63 New optimum (Frms Erms Chi-2):    1.035557E+00   9.932504E-0
 
 #                         Goodness-of-fit
 # TALYS run        :    64
@@ -3085,9 +3084,9 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07771
+ d1adjust     n    1.05972
  d2adjust     n    1.01791
- d3adjust     n    1.05626
+ d3adjust     n    1.02761
  rwdadjust    n    1.03508
  awdadjust    n    0.98278
 
@@ -3101,25 +3100,26 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07771
+d1adjust     n    1.05972
 d2adjust     n    1.01791
-d3adjust     n    1.05626
+d3adjust     n    1.02761
 rwdadjust    n    1.03508
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9943          1.971          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
 # GOF no.               64   1.035    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :   28
 # Data points      :   1237
-# Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9943     Optimum:   0.9943    
-# Chi2             :   1.971     Optimum:    1.971    
+# Frms             :   1.035     Optimum:    1.036    
+# Erms             :  0.9934     Optimum:   0.9933    
+# Chi2             :   1.974     Optimum:    1.983    
 
+  41  93 Run:    64 New optimum (Frms Erms Chi-2):    1.035463E+00   9.933515E-0
 
 #                         Goodness-of-fit
 # TALYS run        :    65
@@ -3131,9 +3131,9 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07771
+ d1adjust     n    1.05972
  d2adjust     n    1.01791
- d3adjust     n    1.05626
+ d3adjust     n    1.02761
  rwdadjust    n    1.03508
  awdadjust    n    0.98278
 
@@ -3147,15 +3147,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07771
+d1adjust     n    1.05972
 d2adjust     n    1.01791
-d3adjust     n    1.05626
+d3adjust     n    1.02761
 rwdadjust    n    1.03508
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9943          1.971          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
 # GOF no.               65   1.035    
 # Nuclides         :    1
@@ -3163,8 +3163,8 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9943     Optimum:   0.9943    
-# Chi2             :   1.971     Optimum:    1.971    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -3177,9 +3177,9 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07771
+ d1adjust     n    1.05972
  d2adjust     n    1.01791
- d3adjust     n    1.05626
+ d3adjust     n    1.02761
  rwdadjust    n    1.03508
  awdadjust    n    0.98278
 
@@ -3193,15 +3193,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07771
+d1adjust     n    1.05972
 d2adjust     n    1.01791
-d3adjust     n    1.05626
+d3adjust     n    1.02761
 rwdadjust    n    1.03508
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9943          1.971          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
 # GOF no.               66   1.035    
 # Nuclides         :    1
@@ -3209,8 +3209,8 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9943     Optimum:   0.9943    
-# Chi2             :   1.971     Optimum:    1.971    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -3223,9 +3223,9 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07771
+ d1adjust     n    1.05972
  d2adjust     n    1.01791
- d3adjust     n    1.05626
+ d3adjust     n    1.02761
  rwdadjust    n    1.03508
  awdadjust    n    0.98278
 
@@ -3239,15 +3239,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07771
+d1adjust     n    1.05972
 d2adjust     n    1.01791
-d3adjust     n    1.05626
+d3adjust     n    1.02761
 rwdadjust    n    1.03508
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9943          1.971          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
 # GOF no.               67   1.035    
 # Nuclides         :    1
@@ -3255,8 +3255,8 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9943     Optimum:   0.9943    
-# Chi2             :   1.971     Optimum:    1.971    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -3269,9 +3269,9 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07773
+ d1adjust     n    1.05972
  d2adjust     n    1.01791
- d3adjust     n    1.05626
+ d3adjust     n    1.02761
  rwdadjust    n    1.03508
  awdadjust    n    0.98278
 
@@ -3285,15 +3285,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07773
+d1adjust     n    1.05972
 d2adjust     n    1.01791
-d3adjust     n    1.05626
+d3adjust     n    1.02761
 rwdadjust    n    1.03508
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9943          1.971          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
 # GOF no.               68   1.035    
 # Nuclides         :    1
@@ -3301,10 +3301,9 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9943     Optimum:   0.9943    
-# Chi2             :   1.971     Optimum:    1.971    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.974    
 
-  41  93 Run:    68 New optimum (Frms Erms Chi-2):    1.035404E+00   9.943161E-0
 
 #                         Goodness-of-fit
 # TALYS run        :    69
@@ -3316,9 +3315,9 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07771
+ d1adjust     n    1.05974
  d2adjust     n    1.01791
- d3adjust     n    1.05626
+ d3adjust     n    1.02761
  rwdadjust    n    1.03508
  awdadjust    n    0.98278
 
@@ -3332,15 +3331,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07771
+d1adjust     n    1.05974
 d2adjust     n    1.01791
-d3adjust     n    1.05626
+d3adjust     n    1.02761
 rwdadjust    n    1.03508
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9943          1.971          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
 # GOF no.               69   1.035    
 # Nuclides         :    1
@@ -3348,8 +3347,8 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9943     Optimum:   0.9943    
-# Chi2             :   1.971     Optimum:    1.971    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -3362,9 +3361,9 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07771
+ d1adjust     n    1.05972
  d2adjust     n    1.01791
- d3adjust     n    1.05628
+ d3adjust     n    1.02761
  rwdadjust    n    1.03508
  awdadjust    n    0.98278
 
@@ -3378,15 +3377,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07771
+d1adjust     n    1.05972
 d2adjust     n    1.01791
-d3adjust     n    1.05628
+d3adjust     n    1.02761
 rwdadjust    n    1.03508
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9943          1.971          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
 # GOF no.               70   1.035    
 # Nuclides         :    1
@@ -3394,8 +3393,8 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9943     Optimum:   0.9943    
-# Chi2             :   1.971     Optimum:    1.971    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -3408,9 +3407,55 @@ total.tot          28  1237      1.035         0.9943          1.971          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07771
+ d1adjust     n    1.05972
  d2adjust     n    1.01791
- d3adjust     n    1.05626
+ d3adjust     n    1.02762
+ rwdadjust    n    1.03508
+ awdadjust    n    0.98278
+
+# projectile       : n
+# Z                :  41
+# A                :  93
+# Target isomer    :  
+# Nuclide          : Nb093 
+# Parameters       :
+rvadjust     n    0.99716
+avadjust     n    0.99037
+v1adjust     n    0.99570
+v2adjust     n    1.00384
+d1adjust     n    1.05972
+d2adjust     n    1.01791
+d3adjust     n    1.02762
+rwdadjust    n    1.03508
+awdadjust    n    0.98278
+
+# Channel summary  : Nb093 
+# Channel        Sets  Points     Frms           Erms          Chi2           To
+total.tot          28  1237      1.035         0.9934          1.974          1.
+
+# GOF no.               71   1.035    
+# Nuclides         :    1
+# Channels         :    1
+# Data sets        :   28
+# Data points      :   1237
+# Frms             :   1.035     Optimum:    1.035    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.974    
+
+
+#                         Goodness-of-fit
+# TALYS run        :    72
+# GOF estimator    :    Frms  
+
+  Parameters for input file:    72
+
+ rvadjust     n    0.99716
+ avadjust     n    0.99037
+ v1adjust     n    0.99570
+ v2adjust     n    1.00384
+ d1adjust     n    1.05972
+ d2adjust     n    1.01791
+ d3adjust     n    1.02761
  rwdadjust    n    1.03509
  awdadjust    n    0.98278
 
@@ -3424,40 +3469,39 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07771
+d1adjust     n    1.05972
 d2adjust     n    1.01791
-d3adjust     n    1.05626
+d3adjust     n    1.02761
 rwdadjust    n    1.03509
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9943          1.971          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
-# GOF no.               71   1.035    
+# GOF no.               72   1.035    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9943     Optimum:   0.9943    
-# Chi2             :   1.971     Optimum:    1.971    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.974    
 
-  41  93 Run:    71 New optimum (Frms Erms Chi-2):    1.035404E+00   9.943177E-0
 
 #                         Goodness-of-fit
-# TALYS run        :    72
+# TALYS run        :    73
 # GOF estimator    :    Frms  
 
-  Parameters for input file:    72
+  Parameters for input file:    73
 
  rvadjust     n    0.99716
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07771
+ d1adjust     n    1.05972
  d2adjust     n    1.01791
- d3adjust     n    1.05626
+ d3adjust     n    1.02761
  rwdadjust    n    1.03508
  awdadjust    n    0.98278
 
@@ -3471,61 +3515,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07771
+d1adjust     n    1.05972
 d2adjust     n    1.01791
-d3adjust     n    1.05626
+d3adjust     n    1.02761
 rwdadjust    n    1.03508
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9943          1.971          1.
-
-# GOF no.               72   1.035    
-# Nuclides         :    1
-# Channels         :    1
-# Data sets        :   28
-# Data points      :   1237
-# Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9943     Optimum:   0.9943    
-# Chi2             :   1.971     Optimum:    1.971    
-
-
-#                         Goodness-of-fit
-# TALYS run        :    73
-# GOF estimator    :    Frms  
-
-  Parameters for input file:    73
-
- rvadjust     n    0.99716
- avadjust     n    0.99037
- v1adjust     n    0.99570
- v2adjust     n    1.00384
- d1adjust     n    1.07900
- d2adjust     n    1.01791
- d3adjust     n    1.05817
- rwdadjust    n    1.03698
- awdadjust    n    0.98278
-
-# projectile       : n
-# Z                :  41
-# A                :  93
-# Target isomer    :  
-# Nuclide          : Nb093 
-# Parameters       :
-rvadjust     n    0.99716
-avadjust     n    0.99037
-v1adjust     n    0.99570
-v2adjust     n    1.00384
-d1adjust     n    1.07900
-d2adjust     n    1.01791
-d3adjust     n    1.05817
-rwdadjust    n    1.03698
-awdadjust    n    0.98278
-
-# Channel summary  : Nb093 
-# Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9946          1.968          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
 # GOF no.               73   1.035    
 # Nuclides         :    1
@@ -3533,10 +3531,9 @@ total.tot          28  1237      1.035         0.9946          1.968          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9946     Optimum:   0.9943    
-# Chi2             :   1.968     Optimum:    1.971    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.974    
 
-  41  93 Run:    73 New optimum (Frms Erms Chi-2):    1.035372E+00   9.945706E-0
 
 #                         Goodness-of-fit
 # TALYS run        :    74
@@ -3548,10 +3545,10 @@ total.tot          28  1237      1.035         0.9946          1.968          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.04236
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.00004
+ rwdadjust    n    1.04803
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -3564,26 +3561,25 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.04236
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.00004
+rwdadjust    n    1.04803
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.036         0.9939          2.004          1.
 
-# GOF no.               74   1.035    
+# GOF no.               74   1.036    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :   28
 # Data points      :   1237
-# Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9946    
-# Chi2             :   1.965     Optimum:    1.968    
+# Frms             :   1.036     Optimum:    1.035    
+# Erms             :  0.9939     Optimum:   0.9934    
+# Chi2             :   2.004     Optimum:    1.974    
 
-  41  93 Run:    74 New optimum (Frms Erms Chi-2):    1.035358E+00   9.948347E-0
 
 #                         Goodness-of-fit
 # TALYS run        :    75
@@ -3595,10 +3591,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05104
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.01383
+ rwdadjust    n    1.04156
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -3611,24 +3607,24 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05104
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.01383
+rwdadjust    n    1.04156
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.036         0.9936          1.978          1.
 
-# GOF no.               75   1.035    
+# GOF no.               75   1.036    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :   28
 # Data points      :   1237
-# Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Frms             :   1.036     Optimum:    1.035    
+# Erms             :  0.9936     Optimum:   0.9934    
+# Chi2             :   1.978     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -3641,10 +3637,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -3657,15 +3653,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               76   1.035    
 # Nuclides         :    1
@@ -3673,9 +3669,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
+  41  93 Run:    76 New optimum (Frms Erms Chi-2):    1.035461E+00   9.933748E-0
 
 #                         Goodness-of-fit
 # TALYS run        :    77
@@ -3687,10 +3684,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -3703,15 +3700,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               77   1.035    
 # Nuclides         :    1
@@ -3719,8 +3716,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.973    
 
 
 #                         Goodness-of-fit
@@ -3733,10 +3730,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -3749,15 +3746,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               78   1.035    
 # Nuclides         :    1
@@ -3765,8 +3762,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.973    
 
 
 #                         Goodness-of-fit
@@ -3779,10 +3776,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08033
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -3795,15 +3792,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08033
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               79   1.035    
 # Nuclides         :    1
@@ -3811,8 +3808,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.973    
 
 
 #                         Goodness-of-fit
@@ -3825,10 +3822,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -3841,15 +3838,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               80   1.035    
 # Nuclides         :    1
@@ -3857,8 +3854,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.973    
 
 
 #                         Goodness-of-fit
@@ -3871,10 +3868,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05857
  d2adjust     n    1.01791
- d3adjust     n    1.06010
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -3887,15 +3884,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05857
 d2adjust     n    1.01791
-d3adjust     n    1.06010
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
 # GOF no.               81   1.035    
 # Nuclides         :    1
@@ -3903,9 +3900,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.973    
 
+  41  93 Run:    81 New optimum (Frms Erms Chi-2):    1.035461E+00   9.933739E-0
 
 #                         Goodness-of-fit
 # TALYS run        :    82
@@ -3917,10 +3915,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03890
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -3933,15 +3931,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03890
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               82   1.035    
 # Nuclides         :    1
@@ -3949,8 +3947,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -3963,10 +3961,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02577
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -3979,15 +3977,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02577
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               83   1.035    
 # Nuclides         :    1
@@ -3995,8 +3993,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4009,10 +4007,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.07987
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.05947
- rwdadjust    n    1.03829
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03596
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4025,15 +4023,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.07987
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.05947
-rwdadjust    n    1.03829
+d3adjust     n    1.02576
+rwdadjust    n    1.03596
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.966          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               84   1.035    
 # Nuclides         :    1
@@ -4041,8 +4039,8 @@ total.tot          28  1237      1.035         0.9948          1.966          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.966     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4055,10 +4053,10 @@ total.tot          28  1237      1.035         0.9948          1.966          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08008
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.05978
- rwdadjust    n    1.03859
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4071,15 +4069,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08008
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.05978
-rwdadjust    n    1.03859
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               85   1.035    
 # Nuclides         :    1
@@ -4087,8 +4085,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4101,10 +4099,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08028
+ d1adjust     n    1.05884
  d2adjust     n    1.01791
- d3adjust     n    1.06005
- rwdadjust    n    1.03886
+ d3adjust     n    1.02616
+ rwdadjust    n    1.03574
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4117,15 +4115,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08028
+d1adjust     n    1.05884
 d2adjust     n    1.01791
-d3adjust     n    1.06005
-rwdadjust    n    1.03886
+d3adjust     n    1.02616
+rwdadjust    n    1.03574
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
 # GOF no.               86   1.035    
 # Nuclides         :    1
@@ -4133,8 +4131,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4147,10 +4145,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08029
+ d1adjust     n    1.05870
  d2adjust     n    1.01791
- d3adjust     n    1.06007
- rwdadjust    n    1.03887
+ d3adjust     n    1.02596
+ rwdadjust    n    1.03585
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4163,15 +4161,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08029
+d1adjust     n    1.05870
 d2adjust     n    1.01791
-d3adjust     n    1.06007
-rwdadjust    n    1.03887
+d3adjust     n    1.02596
+rwdadjust    n    1.03585
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
 # GOF no.               87   1.035    
 # Nuclides         :    1
@@ -4179,8 +4177,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4193,10 +4191,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05857
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02578
+ rwdadjust    n    1.03594
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4209,15 +4207,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05857
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02578
+rwdadjust    n    1.03594
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.974          1.
 
 # GOF no.               88   1.035    
 # Nuclides         :    1
@@ -4225,8 +4223,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.974     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4239,10 +4237,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05856
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02577
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4255,15 +4253,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05856
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02577
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               89   1.035    
 # Nuclides         :    1
@@ -4271,8 +4269,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4285,10 +4283,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05856
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4301,15 +4299,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05856
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               90   1.035    
 # Nuclides         :    1
@@ -4317,8 +4315,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4331,10 +4329,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05856
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4347,15 +4345,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05856
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               91   1.035    
 # Nuclides         :    1
@@ -4363,8 +4361,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4377,10 +4375,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4393,15 +4391,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               92   1.035    
 # Nuclides         :    1
@@ -4409,8 +4407,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4423,10 +4421,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4439,15 +4437,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               93   1.035    
 # Nuclides         :    1
@@ -4455,8 +4453,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4469,10 +4467,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4485,15 +4483,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               94   1.035    
 # Nuclides         :    1
@@ -4501,8 +4499,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4515,10 +4513,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4531,15 +4529,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               95   1.035    
 # Nuclides         :    1
@@ -4547,8 +4545,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4561,10 +4559,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4577,15 +4575,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               96   1.035    
 # Nuclides         :    1
@@ -4593,8 +4591,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4607,10 +4605,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4623,15 +4621,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               97   1.035    
 # Nuclides         :    1
@@ -4639,8 +4637,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4653,10 +4651,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4669,15 +4667,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               98   1.035    
 # Nuclides         :    1
@@ -4685,8 +4683,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4699,10 +4697,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4715,15 +4713,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.               99   1.035    
 # Nuclides         :    1
@@ -4731,8 +4729,8 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
 
 #                         Goodness-of-fit
@@ -4745,10 +4743,10 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
  avadjust     n    0.99037
  v1adjust     n    0.99570
  v2adjust     n    1.00384
- d1adjust     n    1.08030
+ d1adjust     n    1.05855
  d2adjust     n    1.01791
- d3adjust     n    1.06008
- rwdadjust    n    1.03889
+ d3adjust     n    1.02576
+ rwdadjust    n    1.03595
  awdadjust    n    0.98278
 
 # projectile       : n
@@ -4761,15 +4759,15 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05855
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278
 
 # Channel summary  : Nb093 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          28  1237      1.035         0.9948          1.965          1.
+total.tot          28  1237      1.035         0.9934          1.973          1.
 
 # GOF no.              100   1.035    
 # Nuclides         :    1
@@ -4777,11 +4775,11 @@ total.tot          28  1237      1.035         0.9948          1.965          1.
 # Data sets        :   28
 # Data points      :   1237
 # Frms             :   1.035     Optimum:    1.035    
-# Erms             :  0.9948     Optimum:   0.9948    
-# Chi2             :   1.965     Optimum:    1.965    
+# Erms             :  0.9934     Optimum:   0.9934    
+# Chi2             :   1.973     Optimum:    1.974    
 
  Maximum number of runs done:          100
 
- Execution time:  0 hours  0 minutes  0.71 seconds 
+ Execution time:  0 hours  0 minutes  0.81 seconds 
 
  This TASMAN run has finished

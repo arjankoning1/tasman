@@ -2,7 +2,7 @@
 ##   title: Nb93(n,x) nuclear model parameters
 ##   source: TALYS-2.24
 ##   user: Arjan Koning
-##   date: 2026-11-01
+##   date: 2026-11-29
 ##   format: YANDF-0.4
 ## target:
 ##   Z: 41
@@ -1741,7 +1741,7 @@ Cbarrier          1.00000
 ## General parameters:
 ##   optical model
 deuteronomp    4
-alphaomp       6
+alphaomp        6
 v1adjust      n   1.02635
 v2adjust      n   0.98547
 v3adjust      n   1.00000
@@ -1941,4 +1941,4 @@ rcadjust      e   1.00000
 ## General parameters:
 ##   resonance parameters
 ## Z   A     S0        R      xs(therm)    D0         a         P        Sn
-##  41  93 3.336E-01 4.349E+00 1.150E+03 3.001E+02 1.078E+01 0.000E+00 7.228E+00
+##  41  93 3.337E-01 4.349E+00 1.150E+03 3.001E+02 1.078E+01 0.000E+00 7.228E+00

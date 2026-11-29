@@ -2,7 +2,7 @@
 #   title: Sn120(n,xg_6-0)In118 gamma-ray production cross section
 #   source: TALYS-2.24
 #   user: Arjan Koning
-#   date: 2026-11-01
+#   date: 2026-11-29
 #   format: YANDF-0.4
 # target: 
 #   Z: 50
@@ -72,5 +72,5 @@
    1.200000E+01   0.000000E+00
    1.400000E+01   0.000000E+00
    1.600000E+01   0.000000E+00
-   1.800000E+01   2.334929E-08
-   2.000000E+01   1.842811E-07
+   1.800000E+01   2.303294E-08
+   2.000000E+01   1.792354E-07

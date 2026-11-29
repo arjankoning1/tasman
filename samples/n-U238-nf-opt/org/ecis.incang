@@ -1,1644 +1,1644 @@
 <ang.dis.>      1.01      5.00000000D+00    238.05    0    5
     1  0.0+   2   91
-  0 0.00000D+00 9.32072D+03        cross-section  
+  0 0.00000D+00 9.21888D+03        cross-section  
  -2 0.00000D+00 0.00000D+00        asym. or it11  
-  0 2.00000D+00 9.24698D+03        cross-section  
- -2 2.00000D+00 3.90875D-04        asym. or it11  
-  0 4.00000D+00 9.02885D+03        cross-section  
- -2 4.00000D+00 7.33829D-04        asym. or it11  
-  0 6.00000D+00 8.67548D+03        cross-section  
- -2 6.00000D+00 9.78995D-04        asym. or it11  
-  0 8.00000D+00 8.20146D+03        cross-section  
- -2 8.00000D+00 1.07245D-03        asym. or it11  
-  0 1.00000D+01 7.62592D+03        cross-section  
- -2 1.00000D+01 9.53789D-04        asym. or it11  
-  0 1.20000D+01 6.97136D+03        cross-section  
- -2 1.20000D+01 5.53158D-04        asym. or it11  
-  0 1.40000D+01 6.26229D+03        cross-section  
- -2 1.40000D+01-2.12576D-04        asym. or it11  
-  0 1.60000D+01 5.52386D+03        cross-section  
- -2 1.60000D+01-1.44492D-03        asym. or it11  
-  0 1.80000D+01 4.78049D+03        cross-section  
- -2 1.80000D+01-3.27082D-03        asym. or it11  
-  0 2.00000D+01 4.05462D+03        cross-section  
- -2 2.00000D+01-5.85265D-03        asym. or it11  
-  0 2.20000D+01 3.36576D+03        cross-section  
- -2 2.20000D+01-9.40296D-03        asym. or it11  
-  0 2.40000D+01 2.72970D+03        cross-section  
- -2 2.40000D+01-1.42066D-02        asym. or it11  
-  0 2.60000D+01 2.15810D+03        cross-section  
- -2 2.60000D+01-2.06553D-02        asym. or it11  
-  0 2.80000D+01 1.65834D+03        cross-section  
- -2 2.80000D+01-2.93038D-02        asym. or it11  
-  0 3.00000D+01 1.23370D+03        cross-section  
- -2 3.00000D+01-4.09636D-02        asym. or it11  
-  0 3.20000D+01 8.83741D+02        cross-section  
- -2 3.20000D+01-5.68709D-02        asym. or it11  
-  0 3.40000D+01 6.04856D+02        cross-section  
- -2 3.40000D+01-7.90013D-02        asym. or it11  
-  0 3.60000D+01 3.90996D+02        cross-section  
- -2 3.60000D+01-1.10707D-01        asym. or it11  
-  0 3.80000D+01 2.34401D+02        cross-section  
- -2 3.80000D+01-1.58127D-01        asym. or it11  
-  0 4.00000D+01 1.26334D+02        cross-section  
- -2 4.00000D+01-2.33650D-01        asym. or it11  
-  0 4.20000D+01 5.77626D+01        cross-section  
- -2 4.20000D+01-3.65283D-01        asym. or it11  
-  0 4.40000D+01 1.99195D+01        cross-section  
- -2 4.40000D+01-6.16793D-01        asym. or it11  
-  0 4.60000D+01 4.75312D+00        cross-section  
- -2 4.60000D+01-7.44999D-01        asym. or it11  
-  0 4.80000D+01 5.22991D+00        cross-section  
- -2 4.80000D+01 9.01161D-01        asym. or it11  
-  0 5.00000D+01 1.55053D+01        cross-section  
- -2 5.00000D+01 7.81319D-01        asym. or it11  
-  0 5.20000D+01 3.09726D+01        cross-section  
- -2 5.20000D+01 5.93310D-01        asym. or it11  
-  0 5.40000D+01 4.82118D+01        cross-section  
- -2 5.40000D+01 4.83084D-01        asym. or it11  
-  0 5.60000D+01 6.48651D+01        cross-section  
- -2 5.60000D+01 4.12050D-01        asym. or it11  
-  0 5.80000D+01 7.94645D+01        cross-section  
- -2 5.80000D+01 3.60335D-01        asym. or it11  
-  0 6.00000D+01 9.12395D+01        cross-section  
- -2 6.00000D+01 3.18084D-01        asym. or it11  
-  0 6.20000D+01 9.99255D+01        cross-section  
- -2 6.20000D+01 2.79858D-01        asym. or it11  
-  0 6.40000D+01 1.05590D+02        cross-section  
- -2 6.40000D+01 2.42347D-01        asym. or it11  
-  0 6.60000D+01 1.08488D+02        cross-section  
- -2 6.60000D+01 2.03414D-01        asym. or it11  
-  0 6.80000D+01 1.08956D+02        cross-section  
- -2 6.80000D+01 1.61666D-01        asym. or it11  
-  0 7.00000D+01 1.07337D+02        cross-section  
- -2 7.00000D+01 1.16246D-01        asym. or it11  
-  0 7.20000D+01 1.03939D+02        cross-section  
- -2 7.20000D+01 6.67001D-02        asym. or it11  
-  0 7.40000D+01 9.90263D+01        cross-section  
- -2 7.40000D+01 1.28728D-02        asym. or it11  
-  0 7.60000D+01 9.28239D+01        cross-section  
- -2 7.60000D+01-4.52042D-02        asym. or it11  
-  0 7.80000D+01 8.55327D+01        cross-section  
- -2 7.80000D+01-1.07419D-01        asym. or it11  
-  0 8.00000D+01 7.73526D+01        cross-section  
- -2 8.00000D+01-1.73683D-01        asym. or it11  
-  0 8.20000D+01 6.85000D+01        cross-section  
- -2 8.20000D+01-2.44013D-01        asym. or it11  
-  0 8.40000D+01 5.92203D+01        cross-section  
- -2 8.40000D+01-3.18594D-01        asym. or it11  
-  0 8.60000D+01 4.97914D+01        cross-section  
- -2 8.60000D+01-3.97795D-01        asym. or it11  
-  0 8.80000D+01 4.05177D+01        cross-section  
- -2 8.80000D+01-4.82086D-01        asym. or it11  
-  0 9.00000D+01 3.17166D+01        cross-section  
- -2 9.00000D+01-5.71730D-01        asym. or it11  
-  0 9.20000D+01 2.36988D+01        cross-section  
- -2 9.20000D+01-6.65737D-01        asym. or it11  
-  0 9.40000D+01 1.67463D+01        cross-section  
- -2 9.40000D+01-7.58563D-01        asym. or it11  
-  0 9.60000D+01 1.10903D+01        cross-section  
- -2 9.60000D+01-8.29409D-01        asym. or it11  
-  0 9.80000D+01 6.89295D+00        cross-section  
- -2 9.80000D+01-8.08529D-01        asym. or it11  
-  0 1.00000D+02 4.23411D+00        cross-section  
- -2 1.00000D+02-5.03487D-01        asym. or it11  
-  0 1.02000D+02 3.10557D+00        cross-section  
- -2 1.02000D+02 2.75317D-01        asym. or it11  
-  0 1.04000D+02 3.41256D+00        cross-section  
- -2 1.04000D+02 9.30492D-01        asym. or it11  
-  0 1.06000D+02 4.98258D+00        cross-section  
- -2 1.06000D+02 9.42112D-01        asym. or it11  
-  0 1.08000D+02 7.58021D+00        cross-section  
- -2 1.08000D+02 7.07502D-01        asym. or it11  
-  0 1.10000D+02 1.09263D+01        cross-section  
- -2 1.10000D+02 4.77786D-01        asym. or it11  
-  0 1.12000D+02 1.47193D+01        cross-section  
- -2 1.12000D+02 2.97719D-01        asym. or it11  
-  0 1.14000D+02 1.86570D+01        cross-section  
- -2 1.14000D+02 1.62070D-01        asym. or it11  
-  0 1.16000D+02 2.24560D+01        cross-section  
- -2 1.16000D+02 6.03846D-02        asym. or it11  
-  0 1.18000D+02 2.58682D+01        cross-section  
- -2 1.18000D+02-1.55045D-02        asym. or it11  
-  0 1.20000D+02 2.86928D+01        cross-section  
- -2 1.20000D+02-7.12689D-02        asym. or it11  
-  0 1.22000D+02 3.07834D+01        cross-section  
- -2 1.22000D+02-1.10865D-01        asym. or it11  
-  0 1.24000D+02 3.20504D+01        cross-section  
- -2 1.24000D+02-1.37218D-01        asym. or it11  
-  0 1.26000D+02 3.24590D+01        cross-section  
- -2 1.26000D+02-1.52707D-01        asym. or it11  
-  0 1.28000D+02 3.20242D+01        cross-section  
- -2 1.28000D+02-1.59495D-01        asym. or it11  
-  0 1.30000D+02 3.08037D+01        cross-section  
- -2 1.30000D+02-1.59766D-01        asym. or it11  
-  0 1.32000D+02 2.88894D+01        cross-section  
- -2 1.32000D+02-1.55895D-01        asym. or it11  
-  0 1.34000D+02 2.63997D+01        cross-section  
- -2 1.34000D+02-1.50590D-01        asym. or it11  
-  0 1.36000D+02 2.34713D+01        cross-section  
- -2 1.36000D+02-1.47029D-01        asym. or it11  
-  0 1.38000D+02 2.02533D+01        cross-section  
- -2 1.38000D+02-1.49025D-01        asym. or it11  
-  0 1.40000D+02 1.69018D+01        cross-section  
- -2 1.40000D+02-1.61270D-01        asym. or it11  
-  0 1.42000D+02 1.35754D+01        cross-section  
- -2 1.42000D+02-1.89674D-01        asym. or it11  
-  0 1.44000D+02 1.04314D+01        cross-section  
- -2 1.44000D+02-2.41716D-01        asym. or it11  
-  0 1.46000D+02 7.62174D+00        cross-section  
- -2 1.46000D+02-3.25963D-01        asym. or it11  
-  0 1.48000D+02 5.28875D+00        cross-section  
- -2 1.48000D+02-4.46529D-01        asym. or it11  
-  0 1.50000D+02 3.55946D+00        cross-section  
- -2 1.50000D+02-5.75572D-01        asym. or it11  
-  0 1.52000D+02 2.53959D+00        cross-section  
- -2 1.52000D+02-5.74913D-01        asym. or it11  
-  0 1.54000D+02 2.30659D+00        cross-section  
- -2 1.54000D+02-2.36848D-01        asym. or it11  
-  0 1.56000D+02 2.90279D+00        cross-section  
- -2 1.56000D+02 2.38368D-01        asym. or it11  
-  0 1.58000D+02 4.32919D+00        cross-section  
- -2 1.58000D+02 5.07821D-01        asym. or it11  
-  0 1.60000D+02 6.54092D+00        cross-section  
- -2 1.60000D+02 5.90690D-01        asym. or it11  
-  0 1.62000D+02 9.44535D+00        cross-section  
- -2 1.62000D+02 5.86027D-01        asym. or it11  
-  0 1.64000D+02 1.29035D+01        cross-section  
- -2 1.64000D+02 5.45258D-01        asym. or it11  
-  0 1.66000D+02 1.67351D+01        cross-section  
- -2 1.66000D+02 4.89079D-01        asym. or it11  
-  0 1.68000D+02 2.07279D+01        cross-section  
- -2 1.68000D+02 4.25662D-01        asym. or it11  
-  0 1.70000D+02 2.46500D+01        cross-section  
- -2 1.70000D+02 3.58401D-01        asym. or it11  
-  0 1.72000D+02 2.82650D+01        cross-section  
- -2 1.72000D+02 2.88835D-01        asym. or it11  
-  0 1.74000D+02 3.13488D+01        cross-section  
- -2 1.74000D+02 2.17768D-01        asym. or it11  
-  0 1.76000D+02 3.37059D+01        cross-section  
- -2 1.76000D+02 1.45699D-01        asym. or it11  
-  0 1.78000D+02 3.51844D+01        cross-section  
- -2 1.78000D+02 7.30017D-02        asym. or it11  
-  0 1.80000D+02 3.56883D+01        cross-section  
+  0 2.00000D+00 9.14514D+03        cross-section  
+ -2 2.00000D+00-3.51794D-04        asym. or it11  
+  0 4.00000D+00 8.92707D+03        cross-section  
+ -2 4.00000D+00-7.44938D-04        asym. or it11  
+  0 6.00000D+00 8.57391D+03        cross-section  
+ -2 6.00000D+00-1.22248D-03        asym. or it11  
+  0 8.00000D+00 8.10043D+03        cross-section  
+ -2 8.00000D+00-1.83101D-03        asym. or it11  
+  0 1.00000D+01 7.52596D+03        cross-section  
+ -2 1.00000D+01-2.62280D-03        asym. or it11  
+  0 1.20000D+01 6.87320D+03        cross-section  
+ -2 1.20000D+01-3.65847D-03        asym. or it11  
+  0 1.40000D+01 6.16687D+03        cross-section  
+ -2 1.40000D+01-5.01043D-03        asym. or it11  
+  0 1.60000D+01 5.43226D+03        cross-section  
+ -2 1.60000D+01-6.76756D-03        asym. or it11  
+  0 1.80000D+01 4.69387D+03        cross-section  
+ -2 1.80000D+01-9.04169D-03        asym. or it11  
+  0 2.00000D+01 3.97416D+03        cross-section  
+ -2 2.00000D+01-1.19771D-02        asym. or it11  
+  0 2.20000D+01 3.29253D+03        cross-section  
+ -2 2.20000D+01-1.57641D-02        asym. or it11  
+  0 2.40000D+01 2.66459D+03        cross-section  
+ -2 2.40000D+01-2.06606D-02        asym. or it11  
+  0 2.60000D+01 2.10175D+03        cross-section  
+ -2 2.60000D+01-2.70252D-02        asym. or it11  
+  0 2.80000D+01 1.61108D+03        cross-section  
+ -2 2.80000D+01-3.53712D-02        asym. or it11  
+  0 3.00000D+01 1.19551D+03        cross-section  
+ -2 3.00000D+01-4.64596D-02        asym. or it11  
+  0 3.20000D+01 8.54246D+02        cross-section  
+ -2 3.20000D+01-6.14643D-02        asym. or it11  
+  0 3.40000D+01 5.83345D+02        cross-section  
+ -2 3.40000D+01-8.22865D-02        asym. or it11  
+  0 3.60000D+01 3.76469D+02        cross-section  
+ -2 3.60000D+01-1.12201D-01        asym. or it11  
+  0 3.80000D+01 2.25630D+02        cross-section  
+ -2 3.80000D+01-1.57303D-01        asym. or it11  
+  0 4.00000D+01 1.21949D+02        cross-section  
+ -2 4.00000D+01-2.30169D-01        asym. or it11  
+  0 4.20000D+01 5.63305D+01        cross-section  
+ -2 4.20000D+01-3.60301D-01        asym. or it11  
+  0 4.40000D+01 2.00350D+01        cross-section  
+ -2 4.40000D+01-6.23610D-01        asym. or it11  
+  0 4.60000D+01 5.11618D+00        cross-section  
+ -2 4.60000D+01-9.69681D-01        asym. or it11  
+  0 4.80000D+01 4.71226D+00        cross-section  
+ -2 4.80000D+01 4.33094D-01        asym. or it11  
+  0 5.00000D+01 1.32002D+01        cross-section  
+ -2 5.00000D+01 6.28225D-01        asym. or it11  
+  0 5.20000D+01 2.62259D+01        cross-section  
+ -2 5.20000D+01 5.19392D-01        asym. or it11  
+  0 5.40000D+01 4.06336D+01        cross-section  
+ -2 5.40000D+01 4.40511D-01        asym. or it11  
+  0 5.60000D+01 5.43231D+01        cross-section  
+ -2 5.60000D+01 3.87339D-01        asym. or it11  
+  0 5.80000D+01 6.60625D+01        cross-section  
+ -2 5.80000D+01 3.48173D-01        asym. or it11  
+  0 6.00000D+01 7.52830D+01        cross-section  
+ -2 6.00000D+01 3.15726D-01        asym. or it11  
+  0 6.20000D+01 8.18793D+01        cross-section  
+ -2 6.20000D+01 2.85414D-01        asym. or it11  
+  0 6.40000D+01 8.60317D+01        cross-section  
+ -2 6.40000D+01 2.54133D-01        asym. or it11  
+  0 6.60000D+01 8.80610D+01        cross-section  
+ -2 6.60000D+01 2.19707D-01        asym. or it11  
+  0 6.80000D+01 8.83228D+01        cross-section  
+ -2 6.80000D+01 1.80662D-01        asym. or it11  
+  0 7.00000D+01 8.71390D+01        cross-section  
+ -2 7.00000D+01 1.36140D-01        asym. or it11  
+  0 7.20000D+01 8.47643D+01        cross-section  
+ -2 7.20000D+01 8.58394D-02        asym. or it11  
+  0 7.40000D+01 8.13802D+01        cross-section  
+ -2 7.40000D+01 2.99178D-02        asym. or it11  
+  0 7.60000D+01 7.71084D+01        cross-section  
+ -2 7.60000D+01-3.11434D-02        asym. or it11  
+  0 7.80000D+01 7.20348D+01        cross-section  
+ -2 7.80000D+01-9.67033D-02        asym. or it11  
+  0 8.00000D+01 6.62369D+01        cross-section  
+ -2 8.00000D+01-1.66119D-01        asym. or it11  
+  0 8.20000D+01 5.98092D+01        cross-section  
+ -2 8.20000D+01-2.38873D-01        asym. or it11  
+  0 8.40000D+01 5.28798D+01        cross-section  
+ -2 8.40000D+01-3.14646D-01        asym. or it11  
+  0 8.60000D+01 4.56198D+01        cross-section  
+ -2 8.60000D+01-3.93342D-01        asym. or it11  
+  0 8.80000D+01 3.82413D+01        cross-section  
+ -2 8.80000D+01-4.75043D-01        asym. or it11  
+  0 9.00000D+01 3.09876D+01        cross-section  
+ -2 9.00000D+01-5.59828D-01        asym. or it11  
+  0 9.20000D+01 2.41172D+01        cross-section  
+ -2 9.20000D+01-6.47282D-01        asym. or it11  
+  0 9.40000D+01 1.78833D+01        cross-section  
+ -2 9.40000D+01-7.35062D-01        asym. or it11  
+  0 9.60000D+01 1.25137D+01        cross-section  
+ -2 9.60000D+01-8.14604D-01        asym. or it11  
+  0 9.80000D+01 8.19194D+00        cross-section  
+ -2 9.80000D+01-8.57706D-01        asym. or it11  
+  0 1.00000D+02 5.04266D+00        cross-section  
+ -2 1.00000D+02-7.76670D-01        asym. or it11  
+  0 1.02000D+02 3.12274D+00        cross-section  
+ -2 1.02000D+02-3.57063D-01        asym. or it11  
+  0 1.04000D+02 2.41815D+00        cross-section  
+ -2 1.04000D+02 4.85287D-01        asym. or it11  
+  0 1.06000D+02 2.84697D+00        cross-section  
+ -2 1.06000D+02 9.86390D-01        asym. or it11  
+  0 1.08000D+02 4.26758D+00        cross-section  
+ -2 1.08000D+02 8.72319D-01        asym. or it11  
+  0 1.10000D+02 6.49078D+00        cross-section  
+ -2 1.10000D+02 6.04974D-01        asym. or it11  
+  0 1.12000D+02 9.29468D+00        cross-section  
+ -2 1.12000D+02 3.76584D-01        asym. or it11  
+  0 1.14000D+02 1.24406D+01        cross-section  
+ -2 1.14000D+02 2.07302D-01        asym. or it11  
+  0 1.16000D+02 1.56887D+01        cross-section  
+ -2 1.16000D+02 8.51134D-02        asym. or it11  
+  0 1.18000D+02 1.88123D+01        cross-section  
+ -2 1.18000D+02-2.35288D-03        asym. or it11  
+  0 1.20000D+02 2.16101D+01        cross-section  
+ -2 1.20000D+02-6.39495D-02        asym. or it11  
+  0 1.22000D+02 2.39151D+01        cross-section  
+ -2 1.22000D+02-1.05727D-01        asym. or it11  
+  0 1.24000D+02 2.56012D+01        cross-section  
+ -2 1.24000D+02-1.31946D-01        asym. or it11  
+  0 1.26000D+02 2.65865D+01        cross-section  
+ -2 1.26000D+02-1.45801D-01        asym. or it11  
+  0 1.28000D+02 2.68341D+01        cross-section  
+ -2 1.28000D+02-1.49884D-01        asym. or it11  
+  0 1.30000D+02 2.63503D+01        cross-section  
+ -2 1.30000D+02-1.46485D-01        asym. or it11  
+  0 1.32000D+02 2.51815D+01        cross-section  
+ -2 1.32000D+02-1.37781D-01        asym. or it11  
+  0 1.34000D+02 2.34090D+01        cross-section  
+ -2 1.34000D+02-1.25985D-01        asym. or it11  
+  0 1.36000D+02 2.11430D+01        cross-section  
+ -2 1.36000D+02-1.13465D-01        asym. or it11  
+  0 1.38000D+02 1.85160D+01        cross-section  
+ -2 1.38000D+02-1.02883D-01        asym. or it11  
+  0 1.40000D+02 1.56754D+01        cross-section  
+ -2 1.40000D+02-9.73800D-02        asym. or it11  
+  0 1.42000D+02 1.27760D+01        cross-section  
+ -2 1.42000D+02-1.00863D-01        asym. or it11  
+  0 1.44000D+02 9.97249D+00        cross-section  
+ -2 1.44000D+02-1.18415D-01        asym. or it11  
+  0 1.46000D+02 7.41211D+00        cross-section  
+ -2 1.46000D+02-1.56682D-01        asym. or it11  
+  0 1.48000D+02 5.22734D+00        cross-section  
+ -2 1.48000D+02-2.23064D-01        asym. or it11  
+  0 1.50000D+02 3.52965D+00        cross-section  
+ -2 1.50000D+02-3.17824D-01        asym. or it11  
+  0 1.52000D+02 2.40375D+00        cross-section  
+ -2 1.52000D+02-3.99569D-01        asym. or it11  
+  0 1.54000D+02 1.90324D+00        cross-section  
+ -2 1.54000D+02-3.32086D-01        asym. or it11  
+  0 1.56000D+02 2.04750D+00        cross-section  
+ -2 1.56000D+02-5.62527D-02        asym. or it11  
+  0 1.58000D+02 2.82039D+00        cross-section  
+ -2 1.58000D+02 2.04594D-01        asym. or it11  
+  0 1.60000D+02 4.17067D+00        cross-section  
+ -2 1.60000D+02 3.34873D-01        asym. or it11  
+  0 1.62000D+02 6.01450D+00        cross-section  
+ -2 1.62000D+02 3.76750D-01        asym. or it11  
+  0 1.64000D+02 8.23971D+00        cross-section  
+ -2 1.64000D+02 3.74709D-01        asym. or it11  
+  0 1.66000D+02 1.07119D+01        cross-section  
+ -2 1.66000D+02 3.50751D-01        asym. or it11  
+  0 1.68000D+02 1.32822D+01        cross-section  
+ -2 1.68000D+02 3.14663D-01        asym. or it11  
+  0 1.70000D+02 1.57955D+01        cross-section  
+ -2 1.70000D+02 2.71005D-01        asym. or it11  
+  0 1.72000D+02 1.80998D+01        cross-section  
+ -2 1.72000D+02 2.22171D-01        asym. or it11  
+  0 1.74000D+02 2.00558D+01        cross-section  
+ -2 1.74000D+02 1.69637D-01        asym. or it11  
+  0 1.76000D+02 2.15446D+01        cross-section  
+ -2 1.76000D+02 1.14493D-01        asym. or it11  
+  0 1.78000D+02 2.24758D+01        cross-section  
+ -2 1.78000D+02 5.76625D-02        asym. or it11  
+  0 1.80000D+02 2.27926D+01        cross-section  
  -2 1.80000D+02 0.00000D+00        asym. or it11  
     2  2.0+   4   91
-  0 0.00000D+00 7.31361D+01        cross-section  
+  0 0.00000D+00 8.38243D+01        cross-section  
  -2 0.00000D+00 0.00000D+00        asym. or it11  
  -3 0.00000D+00 0.00000D+00         vect. polar.  
- 12 0.00000D+00 2.49040D-05            spin-flip  
-  0 2.00000D+00 7.29349D+01        cross-section  
- -2 2.00000D+00-1.27049D-02        asym. or it11  
- -3 2.00000D+00-1.26611D-02         vect. polar.  
- 12 2.00000D+00 1.43001D-04            spin-flip  
-  0 4.00000D+00 7.23437D+01        cross-section  
- -2 4.00000D+00-2.51666D-02        asym. or it11  
- -3 4.00000D+00-2.50763D-02         vect. polar.  
- 12 4.00000D+00 4.92240D-04            spin-flip  
-  0 6.00000D+00 7.13980D+01        cross-section  
- -2 6.00000D+00-3.71597D-02        asym. or it11  
- -3 6.00000D+00-3.70183D-02         vect. polar.  
- 12 6.00000D+00 1.05723D-03            spin-flip  
-  0 8.00000D+00 7.01510D+01        cross-section  
- -2 8.00000D+00-4.84955D-02        asym. or it11  
- -3 8.00000D+00-4.82968D-02         vect. polar.  
- 12 8.00000D+00 1.81174D-03            spin-flip  
-  0 1.00000D+01 6.86654D+01        cross-section  
- -2 1.00000D+01-5.90404D-02        asym. or it11  
- -3 1.00000D+01-5.87783D-02         vect. polar.  
- 12 1.00000D+01 2.71836D-03            spin-flip  
-  0 1.20000D+01 6.70042D+01        cross-section  
- -2 1.20000D+01-6.87328D-02        asym. or it11  
- -3 1.20000D+01-6.84020D-02         vect. polar.  
- 12 1.20000D+01 3.72914D-03            spin-flip  
-  0 1.40000D+01 6.52221D+01        cross-section  
- -2 1.40000D+01-7.75923D-02        asym. or it11  
- -3 1.40000D+01-7.71903D-02         vect. polar.  
- 12 1.40000D+01 4.78760D-03            spin-flip  
-  0 1.60000D+01 6.33578D+01        cross-section  
- -2 1.60000D+01-8.57181D-02        asym. or it11  
- -3 1.60000D+01-8.52465D-02         vect. polar.  
- 12 1.60000D+01 5.83261D-03            spin-flip  
-  0 1.80000D+01 6.14304D+01        cross-section  
- -2 1.80000D+01-9.32715D-02        asym. or it11  
- -3 1.80000D+01-9.27369D-02         vect. polar.  
- 12 1.80000D+01 6.80365D-03            spin-flip  
-  0 2.00000D+01 5.94384D+01        cross-section  
- -2 2.00000D+01-1.00442D-01        asym. or it11  
- -3 2.00000D+01-9.98568D-02         vect. polar.  
- 12 2.00000D+01 7.64667D-03            spin-flip  
-  0 2.20000D+01 5.73640D+01        cross-section  
- -2 2.20000D+01-1.07401D-01        asym. or it11  
- -3 2.20000D+01-1.06783D-01         vect. polar.  
- 12 2.20000D+01 8.31902D-03            spin-flip  
-  0 2.40000D+01 5.51788D+01        cross-section  
- -2 2.40000D+01-1.14249D-01        asym. or it11  
- -3 2.40000D+01-1.13620D-01         vect. polar.  
- 12 2.40000D+01 8.79262D-03            spin-flip  
-  0 2.60000D+01 5.28533D+01        cross-section  
- -2 2.60000D+01-1.20962D-01        asym. or it11  
- -3 2.60000D+01-1.20349D-01         vect. polar.  
- 12 2.60000D+01 9.05461D-03            spin-flip  
-  0 2.80000D+01 5.03661D+01        cross-section  
- -2 2.80000D+01-1.27348D-01        asym. or it11  
- -3 2.80000D+01-1.26780D-01         vect. polar.  
- 12 2.80000D+01 9.10593D-03            spin-flip  
-  0 3.00000D+01 4.77133D+01        cross-section  
- -2 3.00000D+01-1.33003D-01        asym. or it11  
- -3 3.00000D+01-1.32510D-01         vect. polar.  
- 12 3.00000D+01 8.95848D-03            spin-flip  
-  0 3.20000D+01 4.49147D+01        cross-section  
- -2 3.20000D+01-1.37285D-01        asym. or it11  
- -3 3.20000D+01-1.36898D-01         vect. polar.  
- 12 3.20000D+01 8.63216D-03            spin-flip  
-  0 3.40000D+01 4.20171D+01        cross-section  
- -2 3.40000D+01-1.39293D-01        asym. or it11  
- -3 3.40000D+01-1.39039D-01         vect. polar.  
- 12 3.40000D+01 8.15258D-03            spin-flip  
-  0 3.60000D+01 3.90940D+01        cross-section  
- -2 3.60000D+01-1.37886D-01        asym. or it11  
- -3 3.60000D+01-1.37789D-01         vect. polar.  
- 12 3.60000D+01 7.55012D-03            spin-flip  
-  0 3.80000D+01 3.62411D+01        cross-section  
- -2 3.80000D+01-1.31756D-01        asym. or it11  
- -3 3.80000D+01-1.31834D-01         vect. polar.  
- 12 3.80000D+01 6.86064D-03            spin-flip  
-  0 4.00000D+01 3.35680D+01        cross-section  
- -2 4.00000D+01-1.19627D-01        asym. or it11  
- -3 4.00000D+01-1.19884D-01         vect. polar.  
- 12 4.00000D+01 6.12721D-03            spin-flip  
-  0 4.20000D+01 3.11877D+01        cross-section  
- -2 4.20000D+01-1.00610D-01        asym. or it11  
- -3 4.20000D+01-1.01038D-01         vect. polar.  
- 12 4.20000D+01 5.40168D-03            spin-flip  
-  0 4.40000D+01 2.92054D+01        cross-section  
- -2 4.40000D+01-7.47357D-02        asym. or it11  
- -3 4.40000D+01-7.53049D-02         vect. polar.  
- 12 4.40000D+01 4.74341D-03            spin-flip  
-  0 4.60000D+01 2.77065D+01        cross-section  
- -2 4.60000D+01-4.34895D-02        asym. or it11  
- -3 4.60000D+01-4.41508D-02         vect. polar.  
- 12 4.60000D+01 4.21264D-03            spin-flip  
-  0 4.80000D+01 2.67473D+01        cross-section  
- -2 4.80000D+01-1.00425D-02        asym. or it11  
- -3 4.80000D+01-1.07307D-02         vect. polar.  
- 12 4.80000D+01 3.85730D-03            spin-flip  
-  0 5.00000D+01 2.63477D+01        cross-section  
- -2 5.00000D+01 2.12024D-02        asym. or it11  
- -3 5.00000D+01 2.05576D-02         vect. polar.  
- 12 5.00000D+01 3.69783D-03            spin-flip  
-  0 5.20000D+01 2.64880D+01        cross-section  
- -2 5.20000D+01 4.57624D-02        asym. or it11  
- -3 5.20000D+01 4.52233D-02         vect. polar.  
- 12 5.20000D+01 3.71872D-03            spin-flip  
-  0 5.40000D+01 2.71086D+01        cross-section  
- -2 5.40000D+01 6.03948D-02        asym. or it11  
- -3 5.40000D+01 6.00041D-02         vect. polar.  
- 12 5.40000D+01 3.87359D-03            spin-flip  
-  0 5.60000D+01 2.81147D+01        cross-section  
- -2 5.60000D+01 6.38569D-02        asym. or it11  
- -3 5.60000D+01 6.36333D-02         vect. polar.  
- 12 5.60000D+01 4.10167D-03            spin-flip  
-  0 5.80000D+01 2.93831D+01        cross-section  
- -2 5.80000D+01 5.68062D-02        asym. or it11  
- -3 5.80000D+01 5.67465D-02         vect. polar.  
- 12 5.80000D+01 4.34563D-03            spin-flip  
-  0 6.00000D+01 3.07719D+01        cross-section  
- -2 6.00000D+01 4.11293D-02        asym. or it11  
- -3 6.00000D+01 4.12147D-02         vect. polar.  
- 12 6.00000D+01 4.56250D-03            spin-flip  
-  0 6.20000D+01 3.21318D+01        cross-section  
- -2 6.20000D+01 1.91914D-02        asym. or it11  
- -3 6.20000D+01 1.93949D-02         vect. polar.  
- 12 6.20000D+01 4.72592D-03            spin-flip  
-  0 6.40000D+01 3.33177D+01        cross-section  
- -2 6.40000D+01-6.68544D-03        asym. or it11  
- -3 6.40000D+01-6.39393D-03         vect. polar.  
- 12 6.40000D+01 4.82300D-03            spin-flip  
-  0 6.60000D+01 3.41995D+01        cross-section  
- -2 6.60000D+01-3.44629D-02        asym. or it11  
- -3 6.60000D+01-3.41126D-02         vect. polar.  
- 12 6.60000D+01 4.84939D-03            spin-flip  
-  0 6.80000D+01 3.46720D+01        cross-section  
- -2 6.80000D+01-6.24245D-02        asym. or it11  
- -3 6.80000D+01-6.20419D-02         vect. polar.  
- 12 6.80000D+01 4.80512D-03            spin-flip  
-  0 7.00000D+01 3.46623D+01        cross-section  
- -2 7.00000D+01-8.91061D-02        asym. or it11  
- -3 7.00000D+01-8.87142D-02         vect. polar.  
- 12 7.00000D+01 4.69177D-03            spin-flip  
-  0 7.20000D+01 3.41350D+01        cross-section  
- -2 7.20000D+01-1.13188D-01        asym. or it11  
- -3 7.20000D+01-1.12806D-01         vect. polar.  
- 12 7.20000D+01 4.51109D-03            spin-flip  
-  0 7.40000D+01 3.30940D+01        cross-section  
- -2 7.40000D+01-1.33380D-01        asym. or it11  
- -3 7.40000D+01-1.33024D-01         vect. polar.  
- 12 7.40000D+01 4.26493D-03            spin-flip  
-  0 7.60000D+01 3.15817D+01        cross-section  
- -2 7.60000D+01-1.48321D-01        asym. or it11  
- -3 7.60000D+01-1.48004D-01         vect. polar.  
- 12 7.60000D+01 3.95616D-03            spin-flip  
-  0 7.80000D+01 2.96761D+01        cross-section  
- -2 7.80000D+01-1.56502D-01        asym. or it11  
- -3 7.80000D+01-1.56233D-01         vect. polar.  
- 12 7.80000D+01 3.59106D-03            spin-flip  
-  0 8.00000D+01 2.74838D+01        cross-section  
- -2 8.00000D+01-1.56243D-01        asym. or it11  
- -3 8.00000D+01-1.56027D-01         vect. polar.  
- 12 8.00000D+01 3.18328D-03            spin-flip  
-  0 8.20000D+01 2.51325D+01        cross-section  
- -2 8.20000D+01-1.45773D-01        asym. or it11  
- -3 8.20000D+01-1.45612D-01         vect. polar.  
- 12 8.20000D+01 2.76006D-03            spin-flip  
-  0 8.40000D+01 2.27606D+01        cross-section  
- -2 8.40000D+01-1.23510D-01        asym. or it11  
- -3 8.40000D+01-1.23401D-01         vect. polar.  
- 12 8.40000D+01 2.37056D-03            spin-flip  
-  0 8.60000D+01 2.05069D+01        cross-section  
- -2 8.60000D+01-8.86833D-02        asym. or it11  
- -3 8.60000D+01-8.86160D-02         vect. polar.  
- 12 8.60000D+01 2.09489D-03            spin-flip  
-  0 8.80000D+01 1.84991D+01        cross-section  
- -2 8.80000D+01-4.23753D-02        asym. or it11  
- -3 8.80000D+01-4.23322D-02         vect. polar.  
- 12 8.80000D+01 2.04825D-03            spin-flip  
-  0 9.00000D+01 1.68439D+01        cross-section  
- -2 9.00000D+01 1.11737D-02        asym. or it11  
- -3 9.00000D+01 1.12171D-02         vect. polar.  
- 12 9.00000D+01 2.36913D-03            spin-flip  
-  0 9.20000D+01 1.56176D+01        cross-section  
- -2 9.20000D+01 6.38038D-02        asym. or it11  
- -3 9.20000D+01 6.38759D-02         vect. polar.  
- 12 9.20000D+01 3.17934D-03            spin-flip  
-  0 9.40000D+01 1.48597D+01        cross-section  
- -2 9.40000D+01 1.04545D-01        asym. or it11  
- -3 9.40000D+01 1.04671D-01         vect. polar.  
- 12 9.40000D+01 4.51897D-03            spin-flip  
-  0 9.60000D+01 1.45689D+01        cross-section  
- -2 9.60000D+01 1.23229D-01        asym. or it11  
- -3 9.60000D+01 1.23426D-01         vect. polar.  
- 12 9.60000D+01 6.29326D-03            spin-flip  
-  0 9.80000D+01 1.47036D+01        cross-section  
- -2 9.80000D+01 1.14857D-01        asym. or it11  
- -3 9.80000D+01 1.15124D-01         vect. polar.  
- 12 9.80000D+01 8.28365D-03            spin-flip  
-  0 1.00000D+02 1.51848D+01        cross-section  
- -2 1.00000D+02 8.14267D-02        asym. or it11  
- -3 1.00000D+02 8.17483D-02         vect. polar.  
- 12 1.00000D+02 1.02289D-02            spin-flip  
-  0 1.02000D+02 1.59035D+01        cross-section  
- -2 1.02000D+02 3.00244D-02        asym. or it11  
- -3 1.02000D+02 3.03776D-02         vect. polar.  
- 12 1.02000D+02 1.19162D-02            spin-flip  
-  0 1.04000D+02 1.67316D+01        cross-section  
- -2 1.04000D+02-3.07481D-02        asym. or it11  
- -3 1.04000D+02-3.03893D-02         vect. polar.  
- 12 1.04000D+02 1.32230D-02            spin-flip  
-  0 1.06000D+02 1.75339D+01        cross-section  
- -2 1.06000D+02-9.34071D-02        asym. or it11  
- -3 1.06000D+02-9.30666D-02         vect. polar.  
- 12 1.06000D+02 1.41056D-02            spin-flip  
-  0 1.08000D+02 1.81827D+01        cross-section  
- -2 1.08000D+02-1.52469D-01        asym. or it11  
- -3 1.08000D+02-1.52166D-01         vect. polar.  
- 12 1.08000D+02 1.45646D-02            spin-flip  
-  0 1.10000D+02 1.85709D+01        cross-section  
- -2 1.10000D+02-2.04146D-01        asym. or it11  
- -3 1.10000D+02-2.03896D-01         vect. polar.  
- 12 1.10000D+02 1.46159D-02            spin-flip  
-  0 1.12000D+02 1.86239D+01        cross-section  
- -2 1.12000D+02-2.45609D-01        asym. or it11  
- -3 1.12000D+02-2.45422D-01         vect. polar.  
- 12 1.12000D+02 1.42737D-02            spin-flip  
-  0 1.14000D+02 1.83084D+01        cross-section  
- -2 1.14000D+02-2.74245D-01        asym. or it11  
- -3 1.14000D+02-2.74125D-01         vect. polar.  
- 12 1.14000D+02 1.35467D-02            spin-flip  
-  0 1.16000D+02 1.76361D+01        cross-section  
- -2 1.16000D+02-2.87052D-01        asym. or it11  
- -3 1.16000D+02-2.86996D-01         vect. polar.  
- 12 1.16000D+02 1.24467D-02            spin-flip  
-  0 1.18000D+02 1.66636D+01        cross-section  
- -2 1.18000D+02-2.80250D-01        asym. or it11  
- -3 1.18000D+02-2.80245D-01         vect. polar.  
- 12 1.18000D+02 1.10096D-02            spin-flip  
-  0 1.20000D+02 1.54860D+01        cross-section  
- -2 1.20000D+02-2.49246D-01        asym. or it11  
- -3 1.20000D+02-2.49261D-01         vect. polar.  
- 12 1.20000D+02 9.33701D-03            spin-flip  
-  0 1.22000D+02 1.42261D+01        cross-section  
- -2 1.22000D+02-1.89334D-01        asym. or it11  
- -3 1.22000D+02-1.89318D-01         vect. polar.  
- 12 1.22000D+02 7.66154D-03            spin-flip  
-  0 1.24000D+02 1.30208D+01        cross-section  
- -2 1.24000D+02-9.77634D-02        asym. or it11  
- -3 1.24000D+02-9.76307D-02         vect. polar.  
- 12 1.24000D+02 6.42958D-03            spin-flip  
-  0 1.26000D+02 1.20043D+01        cross-section  
- -2 1.26000D+02 2.24026D-02        asym. or it11  
- -3 1.26000D+02 2.27686D-02         vect. polar.  
- 12 1.26000D+02 6.35245D-03            spin-flip  
-  0 1.28000D+02 1.12920D+01        cross-section  
- -2 1.28000D+02 1.57778D-01        asym. or it11  
- -3 1.28000D+02 1.58513D-01         vect. polar.  
- 12 1.28000D+02 8.31464D-03            spin-flip  
-  0 1.30000D+02 1.09659D+01        cross-section  
- -2 1.30000D+02 2.83839D-01        asym. or it11  
- -3 1.30000D+02 2.85066D-01         vect. polar.  
- 12 1.30000D+02 1.30381D-02            spin-flip  
-  0 1.32000D+02 1.10642D+01        cross-section  
- -2 1.32000D+02 3.72691D-01        asym. or it11  
- -3 1.32000D+02 3.74474D-01         vect. polar.  
- 12 1.32000D+02 2.06289D-02            spin-flip  
-  0 1.34000D+02 1.15755D+01        cross-section  
- -2 1.34000D+02 4.06564D-01        asym. or it11  
- -3 1.34000D+02 4.08888D-01         vect. polar.  
- 12 1.34000D+02 3.04224D-02            spin-flip  
-  0 1.36000D+02 1.24392D+01        cross-section  
- -2 1.36000D+02 3.85415D-01        asym. or it11  
- -3 1.36000D+02 3.88202D-01         vect. polar.  
- 12 1.36000D+02 4.13524D-02            spin-flip  
-  0 1.38000D+02 1.35521D+01        cross-section  
- -2 1.38000D+02 3.22592D-01        asym. or it11  
- -3 1.38000D+02 3.25738D-01         vect. polar.  
- 12 1.38000D+02 5.25046D-02            spin-flip  
-  0 1.40000D+02 1.47797D+01        cross-section  
- -2 1.40000D+02 2.35159D-01        asym. or it11  
- -3 1.40000D+02 2.38567D-01         vect. polar.  
- 12 1.40000D+02 6.34017D-02            spin-flip  
-  0 1.42000D+02 1.59720D+01        cross-section  
- -2 1.42000D+02 1.37222D-01        asym. or it11  
- -3 1.42000D+02 1.40816D-01         vect. polar.  
- 12 1.42000D+02 7.39667D-02            spin-flip  
-  0 1.44000D+02 1.69807D+01        cross-section  
- -2 1.44000D+02 3.80835D-02        asym. or it11  
- -3 1.44000D+02 4.18111D-02         vect. polar.  
- 12 1.44000D+02 8.43632D-02            spin-flip  
-  0 1.46000D+02 1.76764D+01        cross-section  
- -2 1.46000D+02-5.69397D-02        asym. or it11  
- -3 1.46000D+02-5.31126D-02         vect. polar.  
- 12 1.46000D+02 9.48570D-02            spin-flip  
-  0 1.48000D+02 1.79631D+01        cross-section  
- -2 1.48000D+02-1.45030D-01        asym. or it11  
- -3 1.48000D+02-1.41124D-01         vect. polar.  
- 12 1.48000D+02 1.05736D-01            spin-flip  
-  0 1.50000D+02 1.77883D+01        cross-section  
- -2 1.50000D+02-2.24603D-01        asym. or it11  
- -3 1.50000D+02-2.20633D-01         vect. polar.  
- 12 1.50000D+02 1.17267D-01            spin-flip  
-  0 1.52000D+02 1.71481D+01        cross-section  
- -2 1.52000D+02-2.94408D-01        asym. or it11  
- -3 1.52000D+02-2.90384D-01         vect. polar.  
- 12 1.52000D+02 1.29675D-01            spin-flip  
-  0 1.54000D+02 1.60851D+01        cross-section  
- -2 1.54000D+02-3.52896D-01        asym. or it11  
- -3 1.54000D+02-3.48832D-01         vect. polar.  
- 12 1.54000D+02 1.43105D-01            spin-flip  
-  0 1.56000D+02 1.46818D+01        cross-section  
- -2 1.56000D+02-3.97744D-01        asym. or it11  
- -3 1.56000D+02-3.93658D-01         vect. polar.  
- 12 1.56000D+02 1.57569D-01            spin-flip  
-  0 1.58000D+02 1.30483D+01        cross-section  
- -2 1.58000D+02-4.25457D-01        asym. or it11  
- -3 1.58000D+02-4.21381D-01         vect. polar.  
- 12 1.58000D+02 1.72843D-01            spin-flip  
-  0 1.60000D+02 1.13084D+01        cross-section  
- -2 1.60000D+02-4.31104D-01        asym. or it11  
- -3 1.60000D+02-4.27086D-01         vect. polar.  
- 12 1.60000D+02 1.88290D-01            spin-flip  
-  0 1.62000D+02 9.58345D+00        cross-section  
- -2 1.62000D+02-4.08391D-01        asym. or it11  
- -3 1.62000D+02-4.04505D-01         vect. polar.  
- 12 1.62000D+02 2.02593D-01            spin-flip  
-  0 1.64000D+02 7.97928D+00        cross-section  
- -2 1.64000D+02-3.50619D-01        asym. or it11  
- -3 1.64000D+02-3.46971D-01         vect. polar.  
- 12 1.64000D+02 2.13425D-01            spin-flip  
-  0 1.66000D+02 6.57512D+00        cross-section  
- -2 1.66000D+02-2.53435D-01        asym. or it11  
- -3 1.66000D+02-2.50162D-01         vect. polar.  
- 12 1.66000D+02 2.17209D-01            spin-flip  
-  0 1.68000D+02 5.41796D+00        cross-section  
- -2 1.68000D+02-1.20147D-01        asym. or it11  
- -3 1.68000D+02-1.17400D-01         vect. polar.  
- 12 1.68000D+02 2.09422D-01            spin-flip  
-  0 1.70000D+02 4.52187D+00        cross-section  
- -2 1.70000D+02 3.15135D-02        asym. or it11  
- -3 1.70000D+02 3.36050D-02         vect. polar.  
- 12 1.70000D+02 1.86109D-01            spin-flip  
-  0 1.72000D+02 3.87243D+00        cross-section  
- -2 1.72000D+02 1.66833D-01        asym. or it11  
- -3 1.72000D+02 1.68224D-01         vect. polar.  
- 12 1.72000D+02 1.46799D-01            spin-flip  
-  0 1.74000D+02 3.43518D+00        cross-section  
- -2 1.74000D+02 2.43863D-01        asym. or it11  
- -3 1.74000D+02 2.44631D-01         vect. polar.  
- 12 1.74000D+02 9.71767D-02            spin-flip  
-  0 1.76000D+02 3.16651D+00        cross-section  
- -2 1.76000D+02 2.34659D-01        asym. or it11  
- -3 1.76000D+02 2.34989D-01         vect. polar.  
- 12 1.76000D+02 4.85167D-02            spin-flip  
-  0 1.78000D+02 3.02502D+00        cross-section  
- -2 1.78000D+02 1.42261D-01        asym. or it11  
- -3 1.78000D+02 1.42360D-01         vect. polar.  
- 12 1.78000D+02 1.33165D-02            spin-flip  
-  0 1.80000D+02 2.98138D+00        cross-section  
+ 12 0.00000D+00 2.68613D-05            spin-flip  
+  0 2.00000D+00 8.35452D+01        cross-section  
+ -2 2.00000D+00-1.28758D-02        asym. or it11  
+ -3 2.00000D+00-1.28419D-02         vect. polar.  
+ 12 2.00000D+00 1.04521D-04            spin-flip  
+  0 4.00000D+00 8.27251D+01        cross-section  
+ -2 4.00000D+00-2.55348D-02        asym. or it11  
+ -3 4.00000D+00-2.54604D-02         vect. polar.  
+ 12 4.00000D+00 3.34450D-04            spin-flip  
+  0 6.00000D+00 8.14133D+01        cross-section  
+ -2 6.00000D+00-3.77715D-02        asym. or it11  
+ -3 6.00000D+00-3.76438D-02         vect. polar.  
+ 12 6.00000D+00 7.07294D-04            spin-flip  
+  0 8.00000D+00 7.96839D+01        cross-section  
+ -2 8.00000D+00-4.94043D-02        asym. or it11  
+ -3 8.00000D+00-4.92057D-02         vect. polar.  
+ 12 8.00000D+00 1.20688D-03            spin-flip  
+  0 1.00000D+01 7.76262D+01        cross-section  
+ -2 1.00000D+01-6.02894D-02        asym. or it11  
+ -3 1.00000D+01-5.99994D-02         vect. polar.  
+ 12 1.00000D+01 1.80972D-03            spin-flip  
+  0 1.20000D+01 7.53318D+01        cross-section  
+ -2 1.20000D+01-7.03357D-02        asym. or it11  
+ -3 1.20000D+01-6.99337D-02         vect. polar.  
+ 12 1.20000D+01 2.48506D-03            spin-flip  
+  0 1.40000D+01 7.28837D+01        cross-section  
+ -2 1.40000D+01-7.95158D-02        asym. or it11  
+ -3 1.40000D+01-7.89835D-02         vect. polar.  
+ 12 1.40000D+01 3.19592D-03            spin-flip  
+  0 1.60000D+01 7.03465D+01        cross-section  
+ -2 1.60000D+01-8.78682D-02        asym. or it11  
+ -3 1.60000D+01-8.71932D-02         vect. polar.  
+ 12 1.60000D+01 3.90138D-03            spin-flip  
+  0 1.80000D+01 6.77603D+01        cross-section  
+ -2 1.80000D+01-9.54874D-02        asym. or it11  
+ -3 1.80000D+01-9.46658D-02         vect. polar.  
+ 12 1.80000D+01 4.56020D-03            spin-flip  
+  0 2.00000D+01 6.51397D+01        cross-section  
+ -2 2.00000D+01-1.02496D-01        asym. or it11  
+ -3 2.00000D+01-1.01535D-01         vect. polar.  
+ 12 2.00000D+01 5.13502D-03            spin-flip  
+  0 2.20000D+01 6.24771D+01        cross-section  
+ -2 2.20000D+01-1.09006D-01        asym. or it11  
+ -3 2.20000D+01-1.07922D-01         vect. polar.  
+ 12 2.20000D+01 5.59630D-03            spin-flip  
+  0 2.40000D+01 5.97502D+01        cross-section  
+ -2 2.40000D+01-1.15061D-01        asym. or it11  
+ -3 2.40000D+01-1.13885D-01         vect. polar.  
+ 12 2.40000D+01 5.92508D-03            spin-flip  
+  0 2.60000D+01 5.69317D+01        cross-section  
+ -2 2.60000D+01-1.20588D-01        asym. or it11  
+ -3 2.60000D+01-1.19360D-01         vect. polar.  
+ 12 2.60000D+01 6.11405D-03            spin-flip  
+  0 2.80000D+01 5.40011D+01        cross-section  
+ -2 2.80000D+01-1.25342D-01        asym. or it11  
+ -3 2.80000D+01-1.24110D-01         vect. polar.  
+ 12 2.80000D+01 6.16695D-03            spin-flip  
+  0 3.00000D+01 5.09546D+01        cross-section  
+ -2 3.00000D+01-1.28860D-01        asym. or it11  
+ -3 3.00000D+01-1.27680D-01         vect. polar.  
+ 12 3.00000D+01 6.09690D-03            spin-flip  
+  0 3.20000D+01 4.78131D+01        cross-section  
+ -2 3.20000D+01-1.30431D-01        asym. or it11  
+ -3 3.20000D+01-1.29362D-01         vect. polar.  
+ 12 3.20000D+01 5.92430D-03            spin-flip  
+  0 3.40000D+01 4.46261D+01        cross-section  
+ -2 3.40000D+01-1.29082D-01        asym. or it11  
+ -3 3.40000D+01-1.28187D-01         vect. polar.  
+ 12 3.40000D+01 5.67517D-03            spin-flip  
+  0 3.60000D+01 4.14710D+01        cross-section  
+ -2 3.60000D+01-1.23616D-01        asym. or it11  
+ -3 3.60000D+01-1.22955D-01         vect. polar.  
+ 12 3.60000D+01 5.38015D-03            spin-flip  
+  0 3.80000D+01 3.84482D+01        cross-section  
+ -2 3.80000D+01-1.12728D-01        asym. or it11  
+ -3 3.80000D+01-1.12358D-01         vect. polar.  
+ 12 3.80000D+01 5.07394D-03            spin-flip  
+  0 4.00000D+01 3.56718D+01        cross-section  
+ -2 4.00000D+01-9.52643D-02        asym. or it11  
+ -3 4.00000D+01-9.52332D-02         vect. polar.  
+ 12 4.00000D+01 4.79452D-03            spin-flip  
+  0 4.20000D+01 3.32580D+01        cross-section  
+ -2 4.20000D+01-7.06667D-02        asym. or it11  
+ -3 4.20000D+01-7.10011D-02         vect. polar.  
+ 12 4.20000D+01 4.58086D-03            spin-flip  
+  0 4.40000D+01 3.13121D+01        cross-section  
+ -2 4.40000D+01-3.95356D-02        asym. or it11  
+ -3 4.40000D+01-4.02348D-02         vect. polar.  
+ 12 4.40000D+01 4.46761D-03            spin-flip  
+  0 4.60000D+01 2.99161D+01        cross-section  
+ -2 4.60000D+01-4.10738D-03        asym. or it11  
+ -3 4.60000D+01-5.13624D-03         vect. polar.  
+ 12 4.60000D+01 4.47667D-03            spin-flip  
+  0 4.80000D+01 2.91184D+01        cross-section  
+ -2 4.80000D+01 3.17474D-02        asym. or it11  
+ -3 4.80000D+01 3.04585D-02         vect. polar.  
+ 12 4.80000D+01 4.60848D-03            spin-flip  
+  0 5.00000D+01 2.89269D+01        cross-section  
+ -2 5.00000D+01 6.32877D-02        asym. or it11  
+ -3 5.00000D+01 6.18325D-02         vect. polar.  
+ 12 5.00000D+01 4.83838D-03            spin-flip  
+  0 5.20000D+01 2.93059D+01        cross-section  
+ -2 5.20000D+01 8.62343D-02        asym. or it11  
+ -3 5.20000D+01 8.47126D-02         vect. polar.  
+ 12 5.20000D+01 5.12247D-03            spin-flip  
+  0 5.40000D+01 3.01773D+01        cross-section  
+ -2 5.40000D+01 9.79808D-02        asym. or it11  
+ -3 5.40000D+01 9.64801D-02         vect. polar.  
+ 12 5.40000D+01 5.41098D-03            spin-flip  
+  0 5.60000D+01 3.14267D+01        cross-section  
+ -2 5.60000D+01 9.80400D-02        asym. or it11  
+ -3 5.60000D+01 9.66233D-02         vect. polar.  
+ 12 5.60000D+01 5.66192D-03            spin-flip  
+  0 5.80000D+01 3.29116D+01        cross-section  
+ -2 5.80000D+01 8.76624D-02        asym. or it11  
+ -3 5.80000D+01 8.63651D-02         vect. polar.  
+ 12 5.80000D+01 5.84827D-03            spin-flip  
+  0 6.00000D+01 3.44730D+01        cross-section  
+ -2 6.00000D+01 6.90593D-02        asym. or it11  
+ -3 6.00000D+01 6.78936D-02         vect. polar.  
+ 12 6.00000D+01 5.95779D-03            spin-flip  
+  0 6.20000D+01 3.59482D+01        cross-section  
+ -2 6.20000D+01 4.46969D-02        asym. or it11  
+ -3 6.20000D+01 4.36585D-02         vect. polar.  
+ 12 6.20000D+01 5.98854D-03            spin-flip  
+  0 6.40000D+01 3.71831D+01        cross-section  
+ -2 6.40000D+01 1.68710D-02        asym. or it11  
+ -3 6.40000D+01 1.59459D-02         vect. polar.  
+ 12 6.40000D+01 5.94370D-03            spin-flip  
+  0 6.60000D+01 3.80438D+01        cross-section  
+ -2 6.60000D+01-1.24497D-02        asym. or it11  
+ -3 6.60000D+01-1.32791D-02         vect. polar.  
+ 12 6.60000D+01 5.82762D-03            spin-flip  
+  0 6.80000D+01 3.84265D+01        cross-section  
+ -2 6.80000D+01-4.16093D-02        asym. or it11  
+ -3 6.80000D+01-4.23612D-02         vect. polar.  
+ 12 6.80000D+01 5.64362D-03            spin-flip  
+  0 7.00000D+01 3.82644D+01        cross-section  
+ -2 7.00000D+01-6.91727D-02        asym. or it11  
+ -3 7.00000D+01-6.98630D-02         vect. polar.  
+ 12 7.00000D+01 5.39318D-03            spin-flip  
+  0 7.20000D+01 3.75319D+01        cross-section  
+ -2 7.20000D+01-9.38083D-02        asym. or it11  
+ -3 7.20000D+01-9.44500D-02         vect. polar.  
+ 12 7.20000D+01 5.07628D-03            spin-flip  
+  0 7.40000D+01 3.62457D+01        cross-section  
+ -2 7.40000D+01-1.14176D-01        asym. or it11  
+ -3 7.40000D+01-1.14778D-01         vect. polar.  
+ 12 7.40000D+01 4.69258D-03            spin-flip  
+  0 7.60000D+01 3.44627D+01        cross-section  
+ -2 7.60000D+01-1.28829D-01        asym. or it11  
+ -3 7.60000D+01-1.29398D-01         vect. polar.  
+ 12 7.60000D+01 4.24364D-03            spin-flip  
+  0 7.80000D+01 3.22752D+01        cross-section  
+ -2 7.80000D+01-1.36152D-01        asym. or it11  
+ -3 7.80000D+01-1.36691D-01         vect. polar.  
+ 12 7.80000D+01 3.73661D-03            spin-flip  
+  0 8.00000D+01 2.98036D+01        cross-section  
+ -2 8.00000D+01-1.34352D-01        asym. or it11  
+ -3 8.00000D+01-1.34862D-01         vect. polar.  
+ 12 8.00000D+01 3.18984D-03            spin-flip  
+  0 8.20000D+01 2.71878D+01        cross-section  
+ -2 8.20000D+01-1.21575D-01        asym. or it11  
+ -3 8.20000D+01-1.22059D-01         vect. polar.  
+ 12 8.20000D+01 2.64112D-03            spin-flip  
+  0 8.40000D+01 2.45760D+01        cross-section  
+ -2 8.40000D+01-9.62407D-02        asym. or it11  
+ -3 8.40000D+01-9.67036D-02         vect. polar.  
+ 12 8.40000D+01 2.15825D-03            spin-flip  
+  0 8.60000D+01 2.21143D+01        cross-section  
+ -2 8.60000D+01-5.77353D-02        asym. or it11  
+ -3 8.60000D+01-5.81920D-02         vect. polar.  
+ 12 8.60000D+01 1.84960D-03            spin-flip  
+  0 8.80000D+01 1.99351D+01        cross-section  
+ -2 8.80000D+01-7.54845D-03        asym. or it11  
+ -3 8.80000D+01-8.02701D-03         vect. polar.  
+ 12 8.80000D+01 1.86664D-03            spin-flip  
+  0 9.00000D+01 1.81474D+01        cross-section  
+ -2 9.00000D+01 4.93912D-02        asym. or it11  
+ -3 9.00000D+01 4.88444D-02         vect. polar.  
+ 12 9.00000D+01 2.38446D-03            spin-flip  
+  0 9.20000D+01 1.68277D+01        cross-section  
+ -2 9.20000D+01 1.04050D-01        asym. or it11  
+ -3 9.20000D+01 1.03371D-01         vect. polar.  
+ 12 9.20000D+01 3.54584D-03            spin-flip  
+  0 9.40000D+01 1.60142D+01        cross-section  
+ -2 9.40000D+01 1.44678D-01        asym. or it11  
+ -3 9.40000D+01 1.43794D-01         vect. polar.  
+ 12 9.40000D+01 5.37701D-03            spin-flip  
+  0 9.60000D+01 1.57030D+01        cross-section  
+ -2 9.60000D+01 1.60768D-01        asym. or it11  
+ -3 9.60000D+01 1.59615D-01         vect. polar.  
+ 12 9.60000D+01 7.72612D-03            spin-flip  
+  0 9.80000D+01 1.58487D+01        cross-section  
+ -2 9.80000D+01 1.47589D-01        asym. or it11  
+ -3 9.80000D+01 1.46128D-01         vect. polar.  
+ 12 9.80000D+01 1.02883D-02            spin-flip  
+  0 1.00000D+02 1.63678D+01        cross-section  
+ -2 1.00000D+02 1.07878D-01        asym. or it11  
+ -3 1.00000D+02 1.06104D-01         vect. polar.  
+ 12 1.00000D+02 1.27174D-02            spin-flip  
+  0 1.02000D+02 1.71462D+01        cross-section  
+ -2 1.02000D+02 4.96104D-02        asym. or it11  
+ -3 1.02000D+02 4.75461D-02         vect. polar.  
+ 12 1.02000D+02 1.47423D-02            spin-flip  
+  0 1.04000D+02 1.80496D+01        cross-section  
+ -2 1.04000D+02-1.78489D-02        asym. or it11  
+ -3 1.04000D+02-2.01612D-02         vect. polar.  
+ 12 1.04000D+02 1.62151D-02            spin-flip  
+  0 1.06000D+02 1.89364D+01        cross-section  
+ -2 1.06000D+02-8.64999D-02        asym. or it11  
+ -3 1.06000D+02-8.90096D-02         vect. polar.  
+ 12 1.06000D+02 1.70914D-02            spin-flip  
+  0 1.08000D+02 1.96712D+01        cross-section  
+ -2 1.08000D+02-1.50597D-01        asym. or it11  
+ -3 1.08000D+02-1.53251D-01         vect. polar.  
+ 12 1.08000D+02 1.73835D-02            spin-flip  
+  0 1.10000D+02 2.01386D+01        cross-section  
+ -2 1.10000D+02-2.06301D-01        asym. or it11  
+ -3 1.10000D+02-2.09045D-01         vect. polar.  
+ 12 1.10000D+02 1.71218D-02            spin-flip  
+  0 1.12000D+02 2.02553D+01        cross-section  
+ -2 1.12000D+02-2.50898D-01        asym. or it11  
+ -3 1.12000D+02-2.53677D-01         vect. polar.  
+ 12 1.12000D+02 1.63344D-02            spin-flip  
+  0 1.14000D+02 1.99788D+01        cross-section  
+ -2 1.14000D+02-2.82039D-01        asym. or it11  
+ -3 1.14000D+02-2.84792D-01         vect. polar.  
+ 12 1.14000D+02 1.50426D-02            spin-flip  
+  0 1.16000D+02 1.93125D+01        cross-section  
+ -2 1.16000D+02-2.97133D-01        asym. or it11  
+ -3 1.16000D+02-2.99793D-01         vect. polar.  
+ 12 1.16000D+02 1.32716D-02            spin-flip  
+  0 1.18000D+02 1.83054D+01        cross-section  
+ -2 1.18000D+02-2.92961D-01        asym. or it11  
+ -3 1.18000D+02-2.95447D-01         vect. polar.  
+ 12 1.18000D+02 1.10774D-02            spin-flip  
+  0 1.20000D+02 1.70468D+01        cross-section  
+ -2 1.20000D+02-2.65579D-01        asym. or it11  
+ -3 1.20000D+02-2.67795D-01         vect. polar.  
+ 12 1.20000D+02 8.59485D-03            spin-flip  
+  0 1.22000D+02 1.56570D+01        cross-section  
+ -2 1.22000D+02-2.10783D-01        asym. or it11  
+ -3 1.22000D+02-2.12618D-01         vect. polar.  
+ 12 1.22000D+02 6.11559D-03            spin-flip  
+  0 1.24000D+02 1.42734D+01        cross-section  
+ -2 1.24000D+02-1.25629D-01        asym. or it11  
+ -3 1.24000D+02-1.26968D-01         vect. polar.  
+ 12 1.24000D+02 4.19048D-03            spin-flip  
+  0 1.26000D+02 1.30347D+01        cross-section  
+ -2 1.26000D+02-1.15106D-02        asym. or it11  
+ -3 1.26000D+02-1.22544D-02         vect. polar.  
+ 12 1.26000D+02 3.71289D-03            spin-flip  
+  0 1.28000D+02 1.20649D+01        cross-section  
+ -2 1.28000D+02 1.21611D-01        asym. or it11  
+ -3 1.28000D+02 1.21502D-01         vect. polar.  
+ 12 1.28000D+02 5.86265D-03            spin-flip  
+  0 1.30000D+02 1.14586D+01        cross-section  
+ -2 1.30000D+02 2.52726D-01        asym. or it11  
+ -3 1.30000D+02 2.53185D-01         vect. polar.  
+ 12 1.30000D+02 1.17531D-02            spin-flip  
+  0 1.32000D+02 1.12696D+01        cross-section  
+ -2 1.32000D+02 3.54037D-01        asym. or it11  
+ -3 1.32000D+02 3.54872D-01         vect. polar.  
+ 12 1.32000D+02 2.18126D-02            spin-flip  
+  0 1.34000D+02 1.15043D+01        cross-section  
+ -2 1.34000D+02 4.02967D-01        asym. or it11  
+ -3 1.34000D+02 4.03899D-01         vect. polar.  
+ 12 1.34000D+02 3.53554D-02            spin-flip  
+  0 1.36000D+02 1.21209D+01        cross-section  
+ -2 1.36000D+02 3.93229D-01        asym. or it11  
+ -3 1.36000D+02 3.93976D-01         vect. polar.  
+ 12 1.36000D+02 5.08547D-02            spin-flip  
+  0 1.38000D+02 1.30338D+01        cross-section  
+ -2 1.38000D+02 3.35059D-01        asym. or it11  
+ -3 1.38000D+02 3.35404D-01         vect. polar.  
+ 12 1.38000D+02 6.67382D-02            spin-flip  
+  0 1.40000D+02 1.41240D+01        cross-section  
+ -2 1.40000D+02 2.46372D-01        asym. or it11  
+ -3 1.40000D+02 2.46193D-01         vect. polar.  
+ 12 1.40000D+02 8.20015D-02            spin-flip  
+  0 1.42000D+02 1.52527D+01        cross-section  
+ -2 1.42000D+02 1.44048D-01        asym. or it11  
+ -3 1.42000D+02 1.43298D-01         vect. polar.  
+ 12 1.42000D+02 9.63038D-02            spin-flip  
+  0 1.44000D+02 1.62779D+01        cross-section  
+ -2 1.44000D+02 4.01304D-02        asym. or it11  
+ -3 1.44000D+02 3.88156D-02         vect. polar.  
+ 12 1.44000D+02 1.09750D-01            spin-flip  
+  0 1.46000D+02 1.70705D+01        cross-section  
+ -2 1.46000D+02-5.80840D-02        asym. or it11  
+ -3 1.46000D+02-5.99314D-02         vect. polar.  
+ 12 1.46000D+02 1.22639D-01            spin-flip  
+  0 1.48000D+02 1.75287D+01        cross-section  
+ -2 1.48000D+02-1.46531D-01        asym. or it11  
+ -3 1.48000D+02-1.48867D-01         vect. polar.  
+ 12 1.48000D+02 1.35301D-01            spin-flip  
+  0 1.50000D+02 1.75887D+01        cross-section  
+ -2 1.50000D+02-2.22855D-01        asym. or it11  
+ -3 1.50000D+02-2.25631D-01         vect. polar.  
+ 12 1.50000D+02 1.48000D-01            spin-flip  
+  0 1.52000D+02 1.72305D+01        cross-section  
+ -2 1.52000D+02-2.85291D-01        asym. or it11  
+ -3 1.52000D+02-2.88455D-01         vect. polar.  
+ 12 1.52000D+02 1.60884D-01            spin-flip  
+  0 1.54000D+02 1.64776D+01        cross-section  
+ -2 1.54000D+02-3.31944D-01        asym. or it11  
+ -3 1.54000D+02-3.35440D-01         vect. polar.  
+ 12 1.54000D+02 1.73927D-01            spin-flip  
+  0 1.56000D+02 1.53921D+01        cross-section  
+ -2 1.56000D+02-3.60363D-01        asym. or it11  
+ -3 1.56000D+02-3.64127D-01         vect. polar.  
+ 12 1.56000D+02 1.86864D-01            spin-flip  
+  0 1.58000D+02 1.40644D+01        cross-section  
+ -2 1.58000D+02-3.67380D-01        asym. or it11  
+ -3 1.58000D+02-3.71337D-01         vect. polar.  
+ 12 1.58000D+02 1.99082D-01            spin-flip  
+  0 1.60000D+02 1.26009D+01        cross-section  
+ -2 1.60000D+02-3.49296D-01        asym. or it11  
+ -3 1.60000D+02-3.53349D-01         vect. polar.  
+ 12 1.60000D+02 2.09485D-01            spin-flip  
+  0 1.62000D+02 1.11100D+01        cross-section  
+ -2 1.62000D+02-3.02640D-01        asym. or it11  
+ -3 1.62000D+02-3.06669D-01         vect. polar.  
+ 12 1.62000D+02 2.16358D-01            spin-flip  
+  0 1.64000D+02 9.68935D+00        cross-section  
+ -2 1.64000D+02-2.25822D-01        asym. or it11  
+ -3 1.64000D+02-2.29683D-01         vect. polar.  
+ 12 1.64000D+02 2.17327D-01            spin-flip  
+  0 1.66000D+02 8.41586D+00        cross-section  
+ -2 1.66000D+02-1.21844D-01        asym. or it11  
+ -3 1.66000D+02-1.25372D-01         vect. polar.  
+ 12 1.66000D+02 2.09609D-01            spin-flip  
+  0 1.68000D+02 7.33946D+00        cross-section  
+ -2 1.68000D+02-1.45884D-03        asym. or it11  
+ -3 1.68000D+02-4.49309D-03         vect. polar.  
+ 12 1.68000D+02 1.90780D-01            spin-flip  
+  0 1.70000D+02 6.48183D+00        cross-section  
+ -2 1.70000D+02 1.15294D-01        asym. or it11  
+ -3 1.70000D+02 1.12874D-01         vect. polar.  
+ 12 1.70000D+02 1.60124D-01            spin-flip  
+  0 1.72000D+02 5.83936D+00        cross-section  
+ -2 1.72000D+02 2.02206D-01        asym. or it11  
+ -3 1.72000D+02 2.00445D-01         vect. polar.  
+ 12 1.72000D+02 1.20039D-01            spin-flip  
+  0 1.74000D+02 5.38999D+00        cross-section  
+ -2 1.74000D+02 2.35709D-01        asym. or it11  
+ -3 1.74000D+02 2.34560D-01         vect. polar.  
+ 12 1.74000D+02 7.64147D-02            spin-flip  
+  0 1.76000D+02 5.10224D+00        cross-section  
+ -2 1.76000D+02 2.05289D-01        asym. or it11  
+ -3 1.76000D+02 2.04636D-01         vect. polar.  
+ 12 1.76000D+02 3.72649D-02            spin-flip  
+  0 1.78000D+02 4.94481D+00        cross-section  
+ -2 1.78000D+02 1.18802D-01        asym. or it11  
+ -3 1.78000D+02 1.18517D-01         vect. polar.  
+ 12 1.78000D+02 1.02639D-02            spin-flip  
+  0 1.80000D+02 4.89508D+00        cross-section  
  -2 1.80000D+02 0.00000D+00        asym. or it11  
  -3 1.80000D+02 0.00000D+00         vect. polar.  
- 12 1.80000D+02 5.39537D-04            spin-flip  
+ 12 1.80000D+02 6.56250D-04            spin-flip  
     3  4.0+   4   91
-  0 0.00000D+00 1.01017D+01        cross-section  
+  0 0.00000D+00 1.45532D+01        cross-section  
  -2 0.00000D+00 0.00000D+00        asym. or it11  
  -3 0.00000D+00 0.00000D+00         vect. polar.  
- 12 0.00000D+00 2.07954D-04            spin-flip  
-  0 2.00000D+00 1.01091D+01        cross-section  
- -2 2.00000D+00 2.31070D-04        asym. or it11  
- -3 2.00000D+00 4.11903D-04         vect. polar.  
- 12 2.00000D+00 2.44742D-04            spin-flip  
-  0 4.00000D+00 1.01308D+01        cross-section  
- -2 4.00000D+00 1.47814D-04        asym. or it11  
- -3 4.00000D+00 5.02975D-04         vect. polar.  
- 12 4.00000D+00 3.53200D-04            spin-flip  
-  0 6.00000D+00 1.01657D+01        cross-section  
- -2 6.00000D+00-5.46801D-04        asym. or it11  
- -3 6.00000D+00-2.97777D-05         vect. polar.  
- 12 6.00000D+00 5.28047D-04            spin-flip  
-  0 8.00000D+00 1.02119D+01        cross-section  
- -2 8.00000D+00-2.11609D-03        asym. or it11  
- -3 8.00000D+00-1.45465D-03         vect. polar.  
- 12 8.00000D+00 7.61848D-04            spin-flip  
-  0 1.00000D+01 1.02666D+01        cross-section  
- -2 1.00000D+01-4.77494D-03        asym. or it11  
- -3 1.00000D+01-3.99031D-03         vect. polar.  
- 12 1.00000D+01 1.04680D-03            spin-flip  
-  0 1.20000D+01 1.03264D+01        cross-section  
- -2 1.20000D+01-8.67765D-03        asym. or it11  
- -3 1.20000D+01-7.79366D-03         vect. polar.  
- 12 1.20000D+01 1.37678D-03            spin-flip  
-  0 1.40000D+01 1.03871D+01        cross-section  
- -2 1.40000D+01-1.39090D-02        asym. or it11  
- -3 1.40000D+01-1.29512D-02         vect. polar.  
- 12 1.40000D+01 1.74929D-03            spin-flip  
-  0 1.60000D+01 1.04443D+01        cross-section  
- -2 1.60000D+01-2.04792D-02        asym. or it11  
- -3 1.60000D+01-1.94743D-02         vect. polar.  
- 12 1.60000D+01 2.16701D-03            spin-flip  
-  0 1.80000D+01 1.04927D+01        cross-section  
- -2 1.80000D+01-2.83224D-02        asym. or it11  
- -3 1.80000D+01-2.72987D-02         vect. polar.  
- 12 1.80000D+01 2.63870D-03            spin-flip  
-  0 2.00000D+01 1.05272D+01        cross-section  
- -2 2.00000D+01-3.72995D-02        asym. or it11  
- -3 2.00000D+01-3.62871D-02         vect. polar.  
- 12 2.00000D+01 3.17944D-03            spin-flip  
-  0 2.20000D+01 1.05425D+01        cross-section  
- -2 2.20000D+01-4.72040D-02        asym. or it11  
- -3 2.20000D+01-4.62365D-02         vect. polar.  
- 12 2.20000D+01 3.81004D-03            spin-flip  
-  0 2.40000D+01 1.05336D+01        cross-section  
- -2 2.40000D+01-5.77709D-02        asym. or it11  
- -3 2.40000D+01-5.68861D-02         vect. polar.  
- 12 2.40000D+01 4.55587D-03            spin-flip  
-  0 2.60000D+01 1.04960D+01        cross-section  
- -2 2.60000D+01-6.86872D-02        asym. or it11  
- -3 2.60000D+01-6.79293D-02         vect. polar.  
- 12 2.60000D+01 5.44512D-03            spin-flip  
-  0 2.80000D+01 1.04257D+01        cross-section  
- -2 2.80000D+01-7.96051D-02        asym. or it11  
- -3 2.80000D+01-7.90251D-02         vect. polar.  
- 12 2.80000D+01 6.50675D-03            spin-flip  
-  0 3.00000D+01 1.03199D+01        cross-section  
- -2 3.00000D+01-9.01546D-02        asym. or it11  
- -3 3.00000D+01-8.98119D-02         vect. polar.  
- 12 3.00000D+01 7.76806D-03            spin-flip  
-  0 3.20000D+01 1.01768D+01        cross-section  
- -2 3.20000D+01-9.99587D-02        asym. or it11  
- -3 3.20000D+01-9.99205D-02         vect. polar.  
- 12 3.20000D+01 9.25225D-03            spin-flip  
-  0 3.40000D+01 9.99587D+00        cross-section  
- -2 3.40000D+01-1.08648D-01        asym. or it11  
- -3 3.40000D+01-1.08988D-01         vect. polar.  
- 12 3.40000D+01 1.09758D-02            spin-flip  
-  0 3.60000D+01 9.77799D+00        cross-section  
- -2 3.60000D+01-1.15874D-01        asym. or it11  
- -3 3.60000D+01-1.16673D-01         vect. polar.  
- 12 3.60000D+01 1.29459D-02            spin-flip  
-  0 3.80000D+01 9.52538D+00        cross-section  
- -2 3.80000D+01-1.21329D-01        asym. or it11  
- -3 3.80000D+01-1.22669D-01         vect. polar.  
- 12 3.80000D+01 1.51575D-02            spin-flip  
-  0 4.00000D+01 9.24172D+00        cross-section  
- -2 4.00000D+01-1.24758D-01        asym. or it11  
- -3 4.00000D+01-1.26718D-01         vect. polar.  
- 12 4.00000D+01 1.75911D-02            spin-flip  
-  0 4.20000D+01 8.93206D+00        cross-section  
- -2 4.20000D+01-1.25979D-01        asym. or it11  
- -3 4.20000D+01-1.28628D-01         vect. polar.  
- 12 4.20000D+01 2.02094D-02            spin-flip  
-  0 4.40000D+01 8.60273D+00        cross-section  
- -2 4.40000D+01-1.24897D-01        asym. or it11  
- -3 4.40000D+01-1.28290D-01         vect. polar.  
- 12 4.40000D+01 2.29550D-02            spin-flip  
-  0 4.60000D+01 8.26117D+00        cross-section  
- -2 4.60000D+01-1.21527D-01        asym. or it11  
- -3 4.60000D+01-1.25695D-01         vect. polar.  
- 12 4.60000D+01 2.57481D-02            spin-flip  
-  0 4.80000D+01 7.91572D+00        cross-section  
- -2 4.80000D+01-1.16013D-01        asym. or it11  
- -3 4.80000D+01-1.20950D-01         vect. polar.  
- 12 4.80000D+01 2.84852D-02            spin-flip  
-  0 5.00000D+01 7.57525D+00        cross-section  
- -2 5.00000D+01-1.08643D-01        asym. or it11  
- -3 5.00000D+01-1.14301D-01         vect. polar.  
- 12 5.00000D+01 3.10403D-02            spin-flip  
-  0 5.20000D+01 7.24883D+00        cross-section  
- -2 5.20000D+01-9.98640D-02        asym. or it11  
- -3 5.20000D+01-1.06142D-01         vect. polar.  
- 12 5.20000D+01 3.32681D-02            spin-flip  
-  0 5.40000D+01 6.94520D+00        cross-section  
- -2 5.40000D+01-9.02795D-02        asym. or it11  
- -3 5.40000D+01-9.70210D-02         vect. polar.  
- 12 5.40000D+01 3.50143D-02            spin-flip  
-  0 5.60000D+01 6.67230D+00        cross-section  
- -2 5.60000D+01-8.06279D-02        asym. or it11  
- -3 5.60000D+01-8.76206D-02         vect. polar.  
- 12 5.60000D+01 3.61295D-02            spin-flip  
-  0 5.80000D+01 6.43661D+00        cross-section  
- -2 5.80000D+01-7.17282D-02        asym. or it11  
- -3 5.80000D+01-7.87137D-02         vect. polar.  
- 12 5.80000D+01 3.64908D-02            spin-flip  
-  0 6.00000D+01 6.24267D+00        cross-section  
- -2 6.00000D+01-6.43952D-02        asym. or it11  
- -3 6.00000D+01-7.10875D-02         vect. polar.  
- 12 6.00000D+01 3.60243D-02            spin-flip  
-  0 6.20000D+01 6.09251D+00        cross-section  
- -2 6.20000D+01-5.93309D-02        asym. or it11  
- -3 6.20000D+01-6.54431D-02         vect. polar.  
- 12 6.20000D+01 3.47251D-02            spin-flip  
-  0 6.40000D+01 5.98529D+00        cross-section  
- -2 6.40000D+01-5.70186D-02        asym. or it11  
- -3 6.40000D+01-6.22928D-02         vect. polar.  
- 12 6.40000D+01 3.26669D-02            spin-flip  
-  0 6.60000D+01 5.91705D+00        cross-section  
- -2 6.60000D+01-5.76492D-02        asym. or it11  
- -3 6.60000D+01-6.18844D-02         vect. polar.  
- 12 6.60000D+01 2.99957D-02            spin-flip  
-  0 6.80000D+01 5.88078D+00        cross-section  
- -2 6.80000D+01-6.11055D-02        asym. or it11  
- -3 6.80000D+01-6.41768D-02         vect. polar.  
- 12 6.80000D+01 2.69076D-02            spin-flip  
-  0 7.00000D+01 5.86662D+00        cross-section  
- -2 7.00000D+01-6.70081D-02        asym. or it11  
- -3 7.00000D+01-6.88737D-02         vect. polar.  
- 12 7.00000D+01 2.36179D-02            spin-flip  
-  0 7.20000D+01 5.86247D+00        cross-section  
- -2 7.20000D+01-7.48056D-02        asym. or it11  
- -3 7.20000D+01-7.55005D-02         vect. polar.  
- 12 7.20000D+01 2.03293D-02            spin-flip  
-  0 7.40000D+01 5.85480D+00        cross-section  
- -2 7.40000D+01-8.38748D-02        asym. or it11  
- -3 7.40000D+01-8.34958D-02         vect. polar.  
- 12 7.40000D+01 1.72097D-02            spin-flip  
-  0 7.60000D+01 5.82972D+00        cross-section  
- -2 7.60000D+01-9.36037D-02        asym. or it11  
- -3 7.60000D+01-9.22898D-02         vect. polar.  
- 12 7.60000D+01 1.43821D-02            spin-flip  
-  0 7.80000D+01 5.77415D+00        cross-section  
- -2 7.80000D+01-1.03440D-01        asym. or it11  
- -3 7.80000D+01-1.01352D-01         vect. polar.  
- 12 7.80000D+01 1.19266D-02            spin-flip  
-  0 8.00000D+01 5.67707D+00        cross-section  
- -2 8.00000D+01-1.12903D-01        asym. or it11  
- -3 8.00000D+01-1.10203D-01         vect. polar.  
- 12 8.00000D+01 9.89035D-03            spin-flip  
-  0 8.20000D+01 5.53072D+00        cross-section  
- -2 8.20000D+01-1.21563D-01        asym. or it11  
- -3 8.20000D+01-1.18404D-01         vect. polar.  
- 12 8.20000D+01 8.30237D-03            spin-flip  
-  0 8.40000D+01 5.33151D+00        cross-section  
- -2 8.40000D+01-1.29001D-01        asym. or it11  
- -3 8.40000D+01-1.25511D-01         vect. polar.  
- 12 8.40000D+01 7.19016D-03            spin-flip  
-  0 8.60000D+01 5.08072D+00        cross-section  
- -2 8.60000D+01-1.34757D-01        asym. or it11  
- -3 8.60000D+01-1.31029D-01         vect. polar.  
- 12 8.60000D+01 6.59629D-03            spin-flip  
-  0 8.80000D+01 4.78470D+00        cross-section  
- -2 8.80000D+01-1.38272D-01        asym. or it11  
- -3 8.80000D+01-1.34351D-01         vect. polar.  
- 12 8.80000D+01 6.59533D-03            spin-flip  
-  0 9.00000D+01 4.45463D+00        cross-section  
- -2 9.00000D+01-1.38828D-01        asym. or it11  
- -3 9.00000D+01-1.34697D-01         vect. polar.  
- 12 9.00000D+01 7.31025D-03            spin-flip  
-  0 9.20000D+01 4.10584D+00        cross-section  
- -2 9.20000D+01-1.35517D-01        asym. or it11  
- -3 9.20000D+01-1.31079D-01         vect. polar.  
- 12 9.20000D+01 8.92608D-03            spin-flip  
-  0 9.40000D+01 3.75658D+00        cross-section  
- -2 9.40000D+01-1.27276D-01        asym. or it11  
- -3 9.40000D+01-1.22331D-01         vect. polar.  
- 12 9.40000D+01 1.16934D-02            spin-flip  
-  0 9.60000D+01 3.42655D+00        cross-section  
- -2 9.60000D+01-1.13046D-01        asym. or it11  
- -3 9.60000D+01-1.07273D-01         vect. polar.  
- 12 9.60000D+01 1.59061D-02            spin-flip  
-  0 9.80000D+01 3.13517D+00        cross-section  
- -2 9.80000D+01-9.21654D-02        asym. or it11  
- -3 9.80000D+01-8.51188D-02         vect. polar.  
- 12 9.80000D+01 2.18301D-02            spin-flip  
-  0 1.00000D+02 2.89976D+00        cross-section  
- -2 1.00000D+02-6.50083D-02        asym. or it11  
- -3 1.00000D+02-5.61543D-02         vect. polar.  
- 12 1.00000D+02 2.95646D-02            spin-flip  
-  0 1.02000D+02 2.73389D+00        cross-section  
- -2 1.02000D+02-3.36640D-02        asym. or it11  
- -3 1.02000D+02-2.24757D-02         vect. polar.  
- 12 1.02000D+02 3.88629D-02            spin-flip  
-  0 1.04000D+02 2.64608D+00        cross-section  
- -2 1.04000D+02-2.10806D-03        asym. or it11  
- -3 1.04000D+02 1.17917D-02         vect. polar.  
- 12 1.04000D+02 4.90243D-02            spin-flip  
-  0 1.06000D+02 2.63883D+00        cross-section  
- -2 1.06000D+02 2.47049D-02        asym. or it11  
- -3 1.06000D+02 4.14120D-02         vect. polar.  
- 12 1.06000D+02 5.90098D-02            spin-flip  
-  0 1.08000D+02 2.70830D+00        cross-section  
- -2 1.08000D+02 4.26073D-02        asym. or it11  
- -3 1.08000D+02 6.18969D-02         vect. polar.  
- 12 1.08000D+02 6.77959D-02            spin-flip  
-  0 1.10000D+02 2.84460D+00        cross-section  
- -2 1.10000D+02 4.96696D-02        asym. or it11  
- -3 1.10000D+02 7.10760D-02         vect. polar.  
- 12 1.10000D+02 7.47443D-02            spin-flip  
-  0 1.12000D+02 3.03251D+00        cross-section  
- -2 1.12000D+02 4.63578D-02        asym. or it11  
- -3 1.12000D+02 6.93174D-02         vect. polar.  
- 12 1.12000D+02 7.97345D-02            spin-flip  
-  0 1.14000D+02 3.25291D+00        cross-section  
- -2 1.14000D+02 3.46114D-02        asym. or it11  
- -3 1.14000D+02 5.85889D-02         vect. polar.  
- 12 1.14000D+02 8.30360D-02            spin-flip  
-  0 1.16000D+02 3.48436D+00        cross-section  
- -2 1.16000D+02 1.67390D-02        asym. or it11  
- -3 1.16000D+02 4.12961D-02         vect. polar.  
- 12 1.16000D+02 8.50863D-02            spin-flip  
-  0 1.18000D+02 3.70500D+00        cross-section  
- -2 1.18000D+02-5.28086D-03        asym. or it11  
- -3 1.18000D+02 1.95305D-02         vect. polar.  
- 12 1.18000D+02 8.63222D-02            spin-flip  
-  0 1.20000D+02 3.89438D+00        cross-section  
- -2 1.20000D+02-3.00426D-02        asym. or it11  
- -3 1.20000D+02-5.20257D-03         vect. polar.  
- 12 1.20000D+02 8.71000D-02            spin-flip  
-  0 1.22000D+02 4.03507D+00        cross-section  
- -2 1.22000D+02-5.66874D-02        asym. or it11  
- -3 1.22000D+02-3.19681D-02         vect. polar.  
- 12 1.22000D+02 8.76804D-02            spin-flip  
-  0 1.24000D+02 4.11400D+00        cross-section  
- -2 1.24000D+02-8.47802D-02        asym. or it11  
- -3 1.24000D+02-6.02778D-02         vect. polar.  
- 12 1.24000D+02 8.82422D-02            spin-flip  
-  0 1.26000D+02 4.12319D+00        cross-section  
- -2 1.26000D+02-1.14182D-01        asym. or it11  
- -3 1.26000D+02-8.99582D-02         vect. polar.  
- 12 1.26000D+02 8.89041D-02            spin-flip  
-  0 1.28000D+02 4.06012D+00        cross-section  
- -2 1.28000D+02-1.44950D-01        asym. or it11  
- -3 1.28000D+02-1.21044D-01         vect. polar.  
- 12 1.28000D+02 8.97444D-02            spin-flip  
-  0 1.30000D+02 3.92747D+00        cross-section  
- -2 1.30000D+02-1.77257D-01        asym. or it11  
- -3 1.30000D+02-1.53699D-01         vect. polar.  
- 12 1.30000D+02 9.08165D-02            spin-flip  
-  0 1.32000D+02 3.73240D+00        cross-section  
- -2 1.32000D+02-2.11349D-01        asym. or it11  
- -3 1.32000D+02-1.88162D-01         vect. polar.  
- 12 1.32000D+02 9.21599D-02            spin-flip  
-  0 1.34000D+02 3.48560D+00        cross-section  
- -2 1.34000D+02-2.47491D-01        asym. or it11  
- -3 1.34000D+02-2.24698D-01         vect. polar.  
- 12 1.34000D+02 9.38076D-02            spin-flip  
-  0 1.36000D+02 3.20004D+00        cross-section  
- -2 1.36000D+02-2.85928D-01        asym. or it11  
- -3 1.36000D+02-2.63553D-01         vect. polar.  
- 12 1.36000D+02 9.57923D-02            spin-flip  
-  0 1.38000D+02 2.88969D+00        cross-section  
- -2 1.38000D+02-3.26834D-01        asym. or it11  
- -3 1.38000D+02-3.04903D-01         vect. polar.  
- 12 1.38000D+02 9.81491D-02            spin-flip  
-  0 1.40000D+02 2.56838D+00        cross-section  
- -2 1.40000D+02-3.70234D-01        asym. or it11  
- -3 1.40000D+02-3.48777D-01         vect. polar.  
- 12 1.40000D+02 1.00918D-01            spin-flip  
-  0 1.42000D+02 2.24877D+00        cross-section  
- -2 1.42000D+02-4.15899D-01        asym. or it11  
- -3 1.42000D+02-3.94946D-01         vect. polar.  
- 12 1.42000D+02 1.04140D-01            spin-flip  
-  0 1.44000D+02 1.94171D+00        cross-section  
- -2 1.44000D+02-4.63184D-01        asym. or it11  
- -3 1.44000D+02-4.42766D-01         vect. polar.  
- 12 1.44000D+02 1.07852D-01            spin-flip  
-  0 1.46000D+02 1.65576D+00        cross-section  
- -2 1.46000D+02-5.10793D-01        asym. or it11  
- -3 1.46000D+02-4.90946D-01         vect. polar.  
- 12 1.46000D+02 1.12069D-01            spin-flip  
-  0 1.48000D+02 1.39713D+00        cross-section  
- -2 1.48000D+02-5.56463D-01        asym. or it11  
- -3 1.48000D+02-5.37225D-01         vect. polar.  
- 12 1.48000D+02 1.16746D-01            spin-flip  
-  0 1.50000D+02 1.16977D+00        cross-section  
- -2 1.50000D+02-5.96554D-01        asym. or it11  
- -3 1.50000D+02-5.77977D-01         vect. polar.  
- 12 1.50000D+02 1.21722D-01            spin-flip  
-  0 1.52000D+02 9.75614D-01        cross-section  
- -2 1.52000D+02-6.25653D-01        asym. or it11  
- -3 1.52000D+02-6.07812D-01         vect. polar.  
- 12 1.52000D+02 1.26619D-01            spin-flip  
-  0 1.54000D+02 8.14973D-01        cross-section  
- -2 1.54000D+02-6.36445D-01        asym. or it11  
- -3 1.54000D+02-6.19460D-01         vect. polar.  
- 12 1.54000D+02 1.30727D-01            spin-flip  
-  0 1.56000D+02 6.86876D-01        cross-section  
- -2 1.56000D+02-6.20426D-01        asym. or it11  
- -3 1.56000D+02-6.04479D-01         vect. polar.  
- 12 1.56000D+02 1.32914D-01            spin-flip  
-  0 1.58000D+02 5.89399D-01        cross-section  
- -2 1.58000D+02-5.70220D-01        asym. or it11  
- -3 1.58000D+02-5.55568D-01         vect. polar.  
- 12 1.58000D+02 1.31681D-01            spin-flip  
-  0 1.60000D+02 5.19908D-01        cross-section  
- -2 1.60000D+02-4.83734D-01        asym. or it11  
- -3 1.60000D+02-4.70680D-01         vect. polar.  
- 12 1.60000D+02 1.25559D-01            spin-flip  
-  0 1.62000D+02 4.75236D-01        cross-section  
- -2 1.62000D+02-3.68346D-01        asym. or it11  
- -3 1.62000D+02-3.57168D-01         vect. polar.  
- 12 1.62000D+02 1.13831D-01            spin-flip  
-  0 1.64000D+02 4.51787D-01        cross-section  
- -2 1.64000D+02-2.41174D-01        asym. or it11  
- -3 1.64000D+02-2.32029D-01         vect. polar.  
- 12 1.64000D+02 9.71942D-02            spin-flip  
-  0 1.66000D+02 4.45621D-01        cross-section  
- -2 1.66000D+02-1.23136D-01        asym. or it11  
- -3 1.66000D+02-1.15999D-01         vect. polar.  
- 12 1.66000D+02 7.77207D-02            spin-flip  
-  0 1.68000D+02 4.52539D-01        cross-section  
- -2 1.68000D+02-3.04534D-02        asym. or it11  
- -3 1.68000D+02-2.51256D-02         vect. polar.  
- 12 1.68000D+02 5.80067D-02            spin-flip  
-  0 1.70000D+02 4.68209D-01        cross-section  
- -2 1.70000D+02 3.00375D-02        asym. or it11  
- -3 1.70000D+02 3.38551D-02         vect. polar.  
- 12 1.70000D+02 4.01843D-02            spin-flip  
-  0 1.72000D+02 4.88336D-01        cross-section  
- -2 1.72000D+02 5.98128D-02        asym. or it11  
- -3 1.72000D+02 6.24397D-02         vect. polar.  
- 12 1.72000D+02 2.54665D-02            spin-flip  
-  0 1.74000D+02 5.08889D-01        cross-section  
- -2 1.74000D+02 6.48380D-02        asym. or it11  
- -3 1.74000D+02 6.65560D-02         vect. polar.  
- 12 1.74000D+02 1.42597D-02            spin-flip  
-  0 1.76000D+02 5.26356D-01        cross-section  
- -2 1.76000D+02 5.22601D-02        asym. or it11  
- -3 1.76000D+02 5.32860D-02         vect. polar.  
- 12 1.76000D+02 6.50469D-03            spin-flip  
-  0 1.78000D+02 5.38000D-01        cross-section  
- -2 1.78000D+02 2.87259D-02        asym. or it11  
- -3 1.78000D+02 2.92034D-02         vect. polar.  
- 12 1.78000D+02 1.98139D-03            spin-flip  
-  0 1.80000D+02 5.42081D-01        cross-section  
+ 12 0.00000D+00 4.30074D-04            spin-flip  
+  0 2.00000D+00 1.45560D+01        cross-section  
+ -2 2.00000D+00 8.00784D-04        asym. or it11  
+ -3 2.00000D+00 1.05108D-03         vect. polar.  
+ 12 2.00000D+00 4.62653D-04            spin-flip  
+  0 4.00000D+00 1.45638D+01        cross-section  
+ -2 4.00000D+00 1.26417D-03        asym. or it11  
+ -3 4.00000D+00 1.75624D-03         vect. polar.  
+ 12 4.00000D+00 5.58922D-04            spin-flip  
+  0 6.00000D+00 1.45751D+01        cross-section  
+ -2 6.00000D+00 1.06894D-03        asym. or it11  
+ -3 6.00000D+00 1.78635D-03         vect. polar.  
+ 12 6.00000D+00 7.14825D-04            spin-flip  
+  0 8.00000D+00 1.45875D+01        cross-section  
+ -2 8.00000D+00-7.42903D-05        asym. or it11  
+ -3 8.00000D+00 8.45344D-04         vect. polar.  
+ 12 8.00000D+00 9.24707D-04            spin-flip  
+  0 1.00000D+01 1.45977D+01        cross-section  
+ -2 1.00000D+01-2.40854D-03        asym. or it11  
+ -3 1.00000D+01-1.31497D-03         vect. polar.  
+ 12 1.00000D+01 1.18277D-03            spin-flip  
+  0 1.20000D+01 1.46018D+01        cross-section  
+ -2 1.20000D+01-6.11762D-03        asym. or it11  
+ -3 1.20000D+01-4.88190D-03         vect. polar.  
+ 12 1.20000D+01 1.48477D-03            spin-flip  
+  0 1.40000D+01 1.45951D+01        cross-section  
+ -2 1.40000D+01-1.13155D-02        asym. or it11  
+ -3 1.40000D+01-9.97135D-03         vect. polar.  
+ 12 1.40000D+01 1.82964D-03            spin-flip  
+  0 1.60000D+01 1.45730D+01        cross-section  
+ -2 1.60000D+01-1.80382D-02        asym. or it11  
+ -3 1.60000D+01-1.66202D-02         vect. polar.  
+ 12 1.60000D+01 2.22083D-03            spin-flip  
+  0 1.80000D+01 1.45304D+01        cross-section  
+ -2 1.80000D+01-2.62393D-02        asym. or it11  
+ -3 1.80000D+01-2.47819D-02         vect. polar.  
+ 12 1.80000D+01 2.66717D-03            spin-flip  
+  0 2.00000D+01 1.44627D+01        cross-section  
+ -2 2.00000D+01-3.57876D-02        asym. or it11  
+ -3 2.00000D+01-3.43253D-02         vect. polar.  
+ 12 2.00000D+01 3.18310D-03            spin-flip  
+  0 2.20000D+01 1.43655D+01        cross-section  
+ -2 2.20000D+01-4.64695D-02        asym. or it11  
+ -3 2.20000D+01-4.50369D-02         vect. polar.  
+ 12 2.20000D+01 3.78822D-03            spin-flip  
+  0 2.40000D+01 1.42351D+01        cross-section  
+ -2 2.40000D+01-5.79938D-02        asym. or it11  
+ -3 2.40000D+01-5.66266D-02         vect. polar.  
+ 12 2.40000D+01 4.50625D-03            spin-flip  
+  0 2.60000D+01 1.40690D+01        cross-section  
+ -2 2.60000D+01-7.00000D-02        asym. or it11  
+ -3 2.60000D+01-6.87360D-02         vect. polar.  
+ 12 2.60000D+01 5.36340D-03            spin-flip  
+  0 2.80000D+01 1.38654D+01        cross-section  
+ -2 2.80000D+01-8.20703D-02        asym. or it11  
+ -3 2.80000D+01-8.09505D-02         vect. polar.  
+ 12 2.80000D+01 6.38627D-03            spin-flip  
+  0 3.00000D+01 1.36238D+01        cross-section  
+ -2 3.00000D+01-9.37443D-02        asym. or it11  
+ -3 3.00000D+01-9.28141D-02         vect. polar.  
+ 12 3.00000D+01 7.59938D-03            spin-flip  
+  0 3.20000D+01 1.33450D+01        cross-section  
+ -2 3.20000D+01-1.04538D-01        asym. or it11  
+ -3 3.20000D+01-1.03847D-01         vect. polar.  
+ 12 3.20000D+01 9.02247D-03            spin-flip  
+  0 3.40000D+01 1.30312D+01        cross-section  
+ -2 3.40000D+01-1.13963D-01        asym. or it11  
+ -3 3.40000D+01-1.13567D-01         vect. polar.  
+ 12 3.40000D+01 1.06677D-02            spin-flip  
+  0 3.60000D+01 1.26856D+01        cross-section  
+ -2 3.60000D+01-1.21555D-01        asym. or it11  
+ -3 3.60000D+01-1.21513D-01         vect. polar.  
+ 12 3.60000D+01 1.25365D-02            spin-flip  
+  0 3.80000D+01 1.23130D+01        cross-section  
+ -2 3.80000D+01-1.26897D-01        asym. or it11  
+ -3 3.80000D+01-1.27268D-01         vect. polar.  
+ 12 3.80000D+01 1.46174D-02            spin-flip  
+  0 4.00000D+01 1.19190D+01        cross-section  
+ -2 4.00000D+01-1.29649D-01        asym. or it11  
+ -3 4.00000D+01-1.30492D-01         vect. polar.  
+ 12 4.00000D+01 1.68827D-02            spin-flip  
+  0 4.20000D+01 1.15104D+01        cross-section  
+ -2 4.20000D+01-1.29583D-01        asym. or it11  
+ -3 4.20000D+01-1.30950D-01         vect. polar.  
+ 12 4.20000D+01 1.92867D-02            spin-flip  
+  0 4.40000D+01 1.10950D+01        cross-section  
+ -2 4.40000D+01-1.26608D-01        asym. or it11  
+ -3 4.40000D+01-1.28540D-01         vect. polar.  
+ 12 4.40000D+01 2.17640D-02            spin-flip  
+  0 4.60000D+01 1.06811D+01        cross-section  
+ -2 4.60000D+01-1.20810D-01        asym. or it11  
+ -3 4.60000D+01-1.23328D-01         vect. polar.  
+ 12 4.60000D+01 2.42296D-02            spin-flip  
+  0 4.80000D+01 1.02775D+01        cross-section  
+ -2 4.80000D+01-1.12468D-01        asym. or it11  
+ -3 4.80000D+01-1.15570D-01         vect. polar.  
+ 12 4.80000D+01 2.65797D-02            spin-flip  
+  0 5.00000D+01 9.89310D+00        cross-section  
+ -2 5.00000D+01-1.02082D-01        asym. or it11  
+ -3 5.00000D+01-1.05728D-01         vect. polar.  
+ 12 5.00000D+01 2.86964D-02            spin-flip  
+  0 5.20000D+01 9.53645D+00        cross-section  
+ -2 5.20000D+01-9.03610D-02        asym. or it11  
+ -3 5.20000D+01-9.44780D-02         vect. polar.  
+ 12 5.20000D+01 3.04543D-02            spin-flip  
+  0 5.40000D+01 9.21527D+00        cross-section  
+ -2 5.40000D+01-7.82044D-02        asym. or it11  
+ -3 5.40000D+01-8.26763D-02         vect. polar.  
+ 12 5.40000D+01 3.17323D-02            spin-flip  
+  0 5.60000D+01 8.93590D+00        cross-section  
+ -2 5.60000D+01-6.66348D-02        asym. or it11  
+ -3 5.60000D+01-7.13080D-02         vect. polar.  
+ 12 5.60000D+01 3.24275D-02            spin-flip  
+  0 5.80000D+01 8.70270D+00        cross-section  
+ -2 5.80000D+01-5.67014D-02        asym. or it11  
+ -3 5.80000D+01-6.13924D-02         vect. polar.  
+ 12 5.80000D+01 3.24710D-02            spin-flip  
+  0 6.00000D+01 8.51750D+00        cross-section  
+ -2 6.00000D+01-4.93556D-02        asym. or it11  
+ -3 6.00000D+01-5.38643D-02         vect. polar.  
+ 12 6.00000D+01 3.18415D-02            spin-flip  
+  0 6.20000D+01 8.37915D+00        cross-section  
+ -2 6.20000D+01-4.53244D-02        asym. or it11  
+ -3 6.20000D+01-4.94514D-02         vect. polar.  
+ 12 6.20000D+01 3.05727D-02            spin-flip  
+  0 6.40000D+01 8.28321D+00        cross-section  
+ -2 6.40000D+01-4.50103D-02        asym. or it11  
+ -3 6.40000D+01-4.85753D-02         vect. polar.  
+ 12 6.40000D+01 2.87518D-02            spin-flip  
+  0 6.60000D+01 8.22184D+00        cross-section  
+ -2 6.60000D+01-4.84490D-02        asym. or it11  
+ -3 6.60000D+01-5.13065D-02         vect. polar.  
+ 12 6.60000D+01 2.65072D-02            spin-flip  
+  0 6.80000D+01 8.18403D+00        cross-section  
+ -2 6.80000D+01-5.53328D-02        asym. or it11  
+ -3 6.80000D+01-5.73819D-02         vect. polar.  
+ 12 6.80000D+01 2.39905D-02            spin-flip  
+  0 7.00000D+01 8.15609D+00        cross-section  
+ -2 7.00000D+01-6.50906D-02        asym. or it11  
+ -3 7.00000D+01-6.62779D-02         vect. polar.  
+ 12 7.00000D+01 2.13552D-02            spin-flip  
+  0 7.20000D+01 8.12246D+00        cross-section  
+ -2 7.20000D+01-7.69974D-02        asym. or it11  
+ -3 7.20000D+01-7.73126D-02         vect. polar.  
+ 12 7.20000D+01 1.87395D-02            spin-flip  
+  0 7.40000D+01 8.06683D+00        cross-section  
+ -2 7.40000D+01-9.02806D-02        asym. or it11  
+ -3 7.40000D+01-8.97471D-02         vect. polar.  
+ 12 7.40000D+01 1.62561D-02            spin-flip  
+  0 7.60000D+01 7.97345D+00        cross-section  
+ -2 7.60000D+01-1.04200D-01        asym. or it11  
+ -3 7.60000D+01-1.02862D-01         vect. polar.  
+ 12 7.60000D+01 1.39888D-02            spin-flip  
+  0 7.80000D+01 7.82855D+00        cross-section  
+ -2 7.80000D+01-1.18093D-01        asym. or it11  
+ -3 7.80000D+01-1.16001D-01         vect. polar.  
+ 12 7.80000D+01 1.19971D-02            spin-flip  
+  0 8.00000D+01 7.62174D+00        cross-section  
+ -2 8.00000D+01-1.31374D-01        asym. or it11  
+ -3 8.00000D+01-1.28571D-01         vect. polar.  
+ 12 8.00000D+01 1.03246D-02            spin-flip  
+  0 8.20000D+01 7.34731D+00        cross-section  
+ -2 8.20000D+01-1.43519D-01        asym. or it11  
+ -3 8.20000D+01-1.40025D-01         vect. polar.  
+ 12 8.20000D+01 9.01087D-03            spin-flip  
+  0 8.40000D+01 7.00511D+00        cross-section  
+ -2 8.40000D+01-1.54011D-01        asym. or it11  
+ -3 8.40000D+01-1.49809D-01         vect. polar.  
+ 12 8.40000D+01 8.10522D-03            spin-flip  
+  0 8.60000D+01 6.60110D+00        cross-section  
+ -2 8.60000D+01-1.62284D-01        asym. or it11  
+ -3 8.60000D+01-1.57302D-01         vect. polar.  
+ 12 8.60000D+01 7.68184D-03            spin-flip  
+  0 8.80000D+01 6.14733D+00        cross-section  
+ -2 8.80000D+01-1.67652D-01        asym. or it11  
+ -3 8.80000D+01-1.61745D-01         vect. polar.  
+ 12 8.80000D+01 7.85704D-03            spin-flip  
+  0 9.00000D+01 5.66137D+00        cross-section  
+ -2 9.00000D+01-1.69243D-01        asym. or it11  
+ -3 9.00000D+01-1.62171D-01         vect. polar.  
+ 12 9.00000D+01 8.80697D-03            spin-flip  
+  0 9.20000D+01 5.16516D+00        cross-section  
+ -2 9.20000D+01-1.65970D-01        asym. or it11  
+ -3 9.20000D+01-1.57374D-01         vect. polar.  
+ 12 9.20000D+01 1.07822D-02            spin-flip  
+  0 9.40000D+01 4.68338D+00        cross-section  
+ -2 9.40000D+01-1.56581D-01        asym. or it11  
+ -3 9.40000D+01-1.45968D-01         vect. polar.  
+ 12 9.40000D+01 1.41080D-02            spin-flip  
+  0 9.60000D+01 4.24147D+00        cross-section  
+ -2 9.60000D+01-1.39897D-01        asym. or it11  
+ -3 9.60000D+01-1.26648D-01         vect. polar.  
+ 12 9.60000D+01 1.91477D-02            spin-flip  
+  0 9.80000D+01 3.86343D+00        cross-section  
+ -2 9.80000D+01-1.15336D-01        asym. or it11  
+ -3 9.80000D+01-9.87680D-02         vect. polar.  
+ 12 9.80000D+01 2.61989D-02            spin-flip  
+  0 1.00000D+02 3.56971D+00        cross-section  
+ -2 1.00000D+02-8.37311D-02        asym. or it11  
+ -3 1.00000D+02-6.32296D-02         vect. polar.  
+ 12 1.00000D+02 3.53042D-02            spin-flip  
+  0 1.02000D+02 3.37527D+00        cross-section  
+ -2 1.02000D+02-4.80772D-02        asym. or it11  
+ -3 1.02000D+02-2.33010D-02         vect. polar.  
+ 12 1.02000D+02 4.60355D-02            spin-flip  
+  0 1.04000D+02 3.28809D+00        cross-section  
+ -2 1.04000D+02-1.34525D-02        asym. or it11  
+ -3 1.04000D+02 1.54728D-02         vect. polar.  
+ 12 1.04000D+02 5.74178D-02            spin-flip  
+  0 1.06000D+02 3.30832D+00        cross-section  
+ -2 1.06000D+02 1.44363D-02        asym. or it11  
+ -3 1.06000D+02 4.68665D-02         vect. polar.  
+ 12 1.06000D+02 6.81685D-02            spin-flip  
+  0 1.08000D+02 3.42806D+00        cross-section  
+ -2 1.08000D+02 3.14387D-02        asym. or it11  
+ -3 1.08000D+02 6.63634D-02         vect. polar.  
+ 12 1.08000D+02 7.71817D-02            spin-flip  
+  0 1.10000D+02 3.63193D+00        cross-section  
+ -2 1.10000D+02 3.62885D-02        asym. or it11  
+ -3 1.10000D+02 7.26047D-02         vect. polar.  
+ 12 1.10000D+02 8.39161D-02            spin-flip  
+  0 1.12000D+02 3.89829D+00        cross-section  
+ -2 1.12000D+02 3.02686D-02        asym. or it11  
+ -3 1.12000D+02 6.70186D-02         vect. polar.  
+ 12 1.12000D+02 8.84348D-02            spin-flip  
+  0 1.14000D+02 4.20106D+00        cross-section  
+ -2 1.14000D+02 1.59049D-02        asym. or it11  
+ -3 1.14000D+02 5.23888D-02         vect. polar.  
+ 12 1.14000D+02 9.11760D-02            spin-flip  
+  0 1.16000D+02 4.51192D+00        cross-section  
+ -2 1.16000D+02-4.22452D-03        asym. or it11  
+ -3 1.16000D+02 3.15528D-02         vect. polar.  
+ 12 1.16000D+02 9.26879D-02            spin-flip  
+  0 1.18000D+02 4.80261D+00        cross-section  
+ -2 1.18000D+02-2.80970D-02        asym. or it11  
+ -3 1.18000D+02 6.73832D-03         vect. polar.  
+ 12 1.18000D+02 9.34644D-02            spin-flip  
+  0 1.20000D+02 5.04727D+00        cross-section  
+ -2 1.20000D+02-5.43732D-02        asym. or it11  
+ -3 1.20000D+02-2.05747D-02         vect. polar.  
+ 12 1.20000D+02 9.38865D-02            spin-flip  
+  0 1.22000D+02 5.22439D+00        cross-section  
+ -2 1.22000D+02-8.22949D-02        asym. or it11  
+ -3 1.22000D+02-4.95412D-02         vect. polar.  
+ 12 1.22000D+02 9.42243D-02            spin-flip  
+  0 1.24000D+02 5.31833D+00        cross-section  
+ -2 1.24000D+02-1.11525D-01        asym. or it11  
+ -3 1.24000D+02-7.97756D-02         vect. polar.  
+ 12 1.24000D+02 9.46626D-02            spin-flip  
+  0 1.26000D+02 5.32020D+00        cross-section  
+ -2 1.26000D+02-1.42004D-01        asym. or it11  
+ -3 1.26000D+02-1.11196D-01         vect. polar.  
+ 12 1.26000D+02 9.53277D-02            spin-flip  
+  0 1.28000D+02 5.22810D+00        cross-section  
+ -2 1.28000D+02-1.73848D-01        asym. or it11  
+ -3 1.28000D+02-1.43910D-01         vect. polar.  
+ 12 1.28000D+02 9.63100D-02            spin-flip  
+  0 1.30000D+02 5.04671D+00        cross-section  
+ -2 1.30000D+02-2.07266D-01        asym. or it11  
+ -3 1.30000D+02-1.78127D-01         vect. polar.  
+ 12 1.30000D+02 9.76804D-02            spin-flip  
+  0 1.32000D+02 4.78635D+00        cross-section  
+ -2 1.32000D+02-2.42507D-01        asym. or it11  
+ -3 1.32000D+02-2.14103D-01         vect. polar.  
+ 12 1.32000D+02 9.95018D-02            spin-flip  
+  0 1.34000D+02 4.46158D+00        cross-section  
+ -2 1.34000D+02-2.79806D-01        asym. or it11  
+ -3 1.34000D+02-2.52079D-01         vect. polar.  
+ 12 1.34000D+02 1.01837D-01            spin-flip  
+  0 1.36000D+02 4.08965D+00        cross-section  
+ -2 1.36000D+02-3.19324D-01        asym. or it11  
+ -3 1.36000D+02-2.92228D-01         vect. polar.  
+ 12 1.36000D+02 1.04752D-01            spin-flip  
+  0 1.38000D+02 3.68884D+00        cross-section  
+ -2 1.38000D+02-3.61076D-01        asym. or it11  
+ -3 1.38000D+02-3.34574D-01         vect. polar.  
+ 12 1.38000D+02 1.08320D-01            spin-flip  
+  0 1.40000D+02 3.27701D+00        cross-section  
+ -2 1.40000D+02-4.04820D-01        asym. or it11  
+ -3 1.40000D+02-3.78885D-01         vect. polar.  
+ 12 1.40000D+02 1.12617D-01            spin-flip  
+  0 1.42000D+02 2.87035D+00        cross-section  
+ -2 1.42000D+02-4.49910D-01        asym. or it11  
+ -3 1.42000D+02-4.24528D-01         vect. polar.  
+ 12 1.42000D+02 1.17713D-01            spin-flip  
+  0 1.44000D+02 2.48251D+00        cross-section  
+ -2 1.44000D+02-4.95084D-01        asym. or it11  
+ -3 1.44000D+02-4.70254D-01         vect. polar.  
+ 12 1.44000D+02 1.23653D-01            spin-flip  
+  0 1.46000D+02 2.12415D+00        cross-section  
+ -2 1.46000D+02-5.38184D-01        asym. or it11  
+ -3 1.46000D+02-5.13926D-01         vect. polar.  
+ 12 1.46000D+02 1.30418D-01            spin-flip  
+  0 1.48000D+02 1.80278D+00        cross-section  
+ -2 1.48000D+02-5.75834D-01        asym. or it11  
+ -3 1.48000D+02-5.52199D-01         vect. polar.  
+ 12 1.48000D+02 1.37859D-01            spin-flip  
+  0 1.50000D+02 1.52296D+00        cross-section  
+ -2 1.50000D+02-6.03142D-01        asym. or it11  
+ -3 1.50000D+02-5.80224D-01         vect. polar.  
+ 12 1.50000D+02 1.45607D-01            spin-flip  
+  0 1.52000D+02 1.28667D+00        cross-section  
+ -2 1.52000D+02-6.13637D-01        asym. or it11  
+ -3 1.52000D+02-5.91599D-01         vect. polar.  
+ 12 1.52000D+02 1.52939D-01            spin-flip  
+  0 1.54000D+02 1.09379D+00        cross-section  
+ -2 1.54000D+02-5.99848D-01        asym. or it11  
+ -3 1.54000D+02-5.78938D-01         vect. polar.  
+ 12 1.54000D+02 1.58675D-01            spin-flip  
+  0 1.56000D+02 9.42564D-01        cross-section  
+ -2 1.56000D+02-5.55039D-01        asym. or it11  
+ -3 1.56000D+02-5.35599D-01         vect. polar.  
+ 12 1.56000D+02 1.61176D-01            spin-flip  
+  0 1.58000D+02 8.30089D-01        cross-section  
+ -2 1.58000D+02-4.76320D-01        asym. or it11  
+ -3 1.58000D+02-4.58760D-01         vect. polar.  
+ 12 1.58000D+02 1.58623D-01            spin-flip  
+  0 1.60000D+02 7.52607D-01        cross-section  
+ -2 1.60000D+02-3.68145D-01        asym. or it11  
+ -3 1.60000D+02-3.52863D-01         vect. polar.  
+ 12 1.60000D+02 1.49651D-01            spin-flip  
+  0 1.62000D+02 7.05762D-01        cross-section  
+ -2 1.62000D+02-2.43610D-01        asym. or it11  
+ -3 1.62000D+02-2.30886D-01         vect. polar.  
+ 12 1.62000D+02 1.34123D-01            spin-flip  
+  0 1.64000D+02 6.84745D-01        cross-section  
+ -2 1.64000D+02-1.21229D-01        asym. or it11  
+ -3 1.64000D+02-1.11129D-01         vect. polar.  
+ 12 1.64000D+02 1.13497D-01            spin-flip  
+  0 1.66000D+02 6.84407D-01        cross-section  
+ -2 1.66000D+02-1.82634D-02        asym. or it11  
+ -3 1.66000D+02-1.06199D-02         vect. polar.  
+ 12 1.66000D+02 9.03790D-02            spin-flip  
+  0 1.68000D+02 6.99369D-01        cross-section  
+ -2 1.68000D+02 5.48868D-02        asym. or it11  
+ -3 1.68000D+02 6.04163D-02         vect. polar.  
+ 12 1.68000D+02 6.75357D-02            spin-flip  
+  0 1.70000D+02 7.24162D-01        cross-section  
+ -2 1.70000D+02 9.59840D-02        asym. or it11  
+ -3 1.70000D+02 9.98188D-02         vect. polar.  
+ 12 1.70000D+02 4.70700D-02            spin-flip  
+  0 1.72000D+02 7.53433D-01        cross-section  
+ -2 1.72000D+02 1.08646D-01        asym. or it11  
+ -3 1.72000D+02 1.11195D-01         vect. polar.  
+ 12 1.72000D+02 3.01496D-02            spin-flip  
+  0 1.74000D+02 7.82200D-01        cross-section  
+ -2 1.74000D+02 9.91346D-02        asym. or it11  
+ -3 1.74000D+02 1.00744D-01         vect. polar.  
+ 12 1.74000D+02 1.71821D-02            spin-flip  
+  0 1.76000D+02 8.06152D-01        cross-section  
+ -2 1.76000D+02 7.40536D-02        asym. or it11  
+ -3 1.76000D+02 7.49845D-02         vect. polar.  
+ 12 1.76000D+02 8.13816D-03            spin-flip  
+  0 1.78000D+02 8.21942D-01        cross-section  
+ -2 1.78000D+02 3.93151D-02        asym. or it11  
+ -3 1.78000D+02 3.97384D-02         vect. polar.  
+ 12 1.78000D+02 2.82851D-03            spin-flip  
+  0 1.80000D+02 8.27448D-01        cross-section  
  -2 1.80000D+02 0.00000D+00        asym. or it11  
  -3 1.80000D+02 0.00000D+00         vect. polar.  
- 12 1.80000D+02 4.97824D-04            spin-flip  
+ 12 1.80000D+02 1.08072D-03            spin-flip  
     4  6.0+   4   91
-  0 0.00000D+00 1.84307D+00        cross-section  
+  0 0.00000D+00 2.96780D+00        cross-section  
  -2 0.00000D+00 0.00000D+00        asym. or it11  
  -3 0.00000D+00 0.00000D+00         vect. polar.  
- 12 0.00000D+00 1.01808D-03            spin-flip  
-  0 2.00000D+00 1.84114D+00        cross-section  
- -2 2.00000D+00 9.50175D-03        asym. or it11  
- -3 2.00000D+00 9.46728D-03         vect. polar.  
- 12 2.00000D+00 1.03281D-03            spin-flip  
-  0 4.00000D+00 1.83542D+00        cross-section  
- -2 4.00000D+00 1.87863D-02        asym. or it11  
- -3 4.00000D+00 1.87126D-02         vect. polar.  
- 12 4.00000D+00 1.07702D-03            spin-flip  
-  0 6.00000D+00 1.82610D+00        cross-section  
- -2 6.00000D+00 2.76338D-02        asym. or it11  
- -3 6.00000D+00 2.75114D-02         vect. polar.  
- 12 6.00000D+00 1.15085D-03            spin-flip  
-  0 8.00000D+00 1.81351D+00        cross-section  
- -2 8.00000D+00 3.58194D-02        asym. or it11  
- -3 8.00000D+00 3.56350D-02         vect. polar.  
- 12 8.00000D+00 1.25461D-03            spin-flip  
-  0 1.00000D+01 1.79806D+00        cross-section  
- -2 1.00000D+01 4.31127D-02        asym. or it11  
- -3 1.00000D+01 4.28500D-02         vect. polar.  
- 12 1.00000D+01 1.38889D-03            spin-flip  
-  0 1.20000D+01 1.78026D+00        cross-section  
- -2 1.20000D+01 4.92795D-02        asym. or it11  
- -3 1.20000D+01 4.89205D-02         vect. polar.  
- 12 1.20000D+01 1.55470D-03            spin-flip  
-  0 1.40000D+01 1.76070D+00        cross-section  
- -2 1.40000D+01 5.40856D-02        asym. or it11  
- -3 1.40000D+01 5.36121D-02         vect. polar.  
- 12 1.40000D+01 1.75355D-03            spin-flip  
-  0 1.60000D+01 1.73998D+00        cross-section  
- -2 1.60000D+01 5.73048D-02        asym. or it11  
- -3 1.60000D+01 5.66995D-02         vect. polar.  
- 12 1.60000D+01 1.98751D-03            spin-flip  
-  0 1.80000D+01 1.71873D+00        cross-section  
- -2 1.80000D+01 5.87286D-02        asym. or it11  
- -3 1.80000D+01 5.79776D-02         vect. polar.  
- 12 1.80000D+01 2.25920D-03            spin-flip  
-  0 2.00000D+01 1.69755D+00        cross-section  
- -2 2.00000D+01 5.81804D-02        asym. or it11  
- -3 2.00000D+01 5.72739D-02         vect. polar.  
- 12 2.00000D+01 2.57168D-03            spin-flip  
-  0 2.20000D+01 1.67697D+00        cross-section  
- -2 2.20000D+01 5.55297D-02        asym. or it11  
- -3 2.20000D+01 5.44642D-02         vect. polar.  
- 12 2.20000D+01 2.92824D-03            spin-flip  
-  0 2.40000D+01 1.65745D+00        cross-section  
- -2 2.40000D+01 5.07073D-02        asym. or it11  
- -3 2.40000D+01 4.94865D-02         vect. polar.  
- 12 2.40000D+01 3.33217D-03            spin-flip  
-  0 2.60000D+01 1.63931D+00        cross-section  
- -2 2.60000D+01 4.37186D-02        asym. or it11  
- -3 2.60000D+01 4.23541D-02         vect. polar.  
- 12 2.60000D+01 3.78652D-03            spin-flip  
-  0 2.80000D+01 1.62276D+00        cross-section  
- -2 2.80000D+01 3.46522D-02        asym. or it11  
- -3 2.80000D+01 3.31640D-02         vect. polar.  
- 12 2.80000D+01 4.29394D-03            spin-flip  
-  0 3.00000D+01 1.60781D+00        cross-section  
- -2 3.00000D+01 2.36823D-02        asym. or it11  
- -3 3.00000D+01 2.20980D-02         vect. polar.  
- 12 3.00000D+01 4.85672D-03            spin-flip  
-  0 3.20000D+01 1.59435D+00        cross-section  
- -2 3.20000D+01 1.10637D-02        asym. or it11  
- -3 3.20000D+01 9.41838D-03         vect. polar.  
- 12 3.20000D+01 5.47712D-03            spin-flip  
-  0 3.40000D+01 1.58208D+00        cross-section  
- -2 3.40000D+01-2.88003D-03        asym. or it11  
- -3 3.40000D+01-4.54557D-03         vect. polar.  
- 12 3.40000D+01 6.15795D-03            spin-flip  
-  0 3.60000D+01 1.57056D+00        cross-section  
- -2 3.60000D+01-1.77749D-02        asym. or it11  
- -3 3.60000D+01-1.94152D-02         vect. polar.  
- 12 3.60000D+01 6.90359D-03            spin-flip  
-  0 3.80000D+01 1.55923D+00        cross-section  
- -2 3.80000D+01-3.32178D-02        asym. or it11  
- -3 3.80000D+01-3.47843D-02         vect. polar.  
- 12 3.80000D+01 7.72122D-03            spin-flip  
-  0 4.00000D+01 1.54745D+00        cross-section  
- -2 4.00000D+01-4.87983D-02        asym. or it11  
- -3 4.00000D+01-5.02409D-02         vect. polar.  
- 12 4.00000D+01 8.62237D-03            spin-flip  
-  0 4.20000D+01 1.53455D+00        cross-section  
- -2 4.20000D+01-6.41188D-02        asym. or it11  
- -3 4.20000D+01-6.53866D-02         vect. polar.  
- 12 4.20000D+01 9.62454D-03            spin-flip  
-  0 4.40000D+01 1.51989D+00        cross-section  
- -2 4.40000D+01-7.88098D-02        asym. or it11  
- -3 4.40000D+01-7.98522D-02         vect. polar.  
- 12 4.40000D+01 1.07528D-02            spin-flip  
-  0 4.60000D+01 1.50288D+00        cross-section  
- -2 4.60000D+01-9.25406D-02        asym. or it11  
- -3 4.60000D+01-9.33075D-02         vect. polar.  
- 12 4.60000D+01 1.20415D-02            spin-flip  
-  0 4.80000D+01 1.48310D+00        cross-section  
- -2 4.80000D+01-1.05025D-01        asym. or it11  
- -3 4.80000D+01-1.05467D-01         vect. polar.  
- 12 4.80000D+01 1.35349D-02            spin-flip  
-  0 5.00000D+01 1.46031D+00        cross-section  
- -2 5.00000D+01-1.16024D-01        asym. or it11  
- -3 5.00000D+01-1.16092D-01         vect. polar.  
- 12 5.00000D+01 1.52884D-02            spin-flip  
-  0 5.20000D+01 1.43452D+00        cross-section  
- -2 5.20000D+01-1.25343D-01        asym. or it11  
- -3 5.20000D+01-1.24992D-01         vect. polar.  
- 12 5.20000D+01 1.73680D-02            spin-flip  
-  0 5.40000D+01 1.40597D+00        cross-section  
- -2 5.40000D+01-1.32839D-01        asym. or it11  
- -3 5.40000D+01-1.32021D-01         vect. polar.  
- 12 5.40000D+01 1.98487D-02            spin-flip  
-  0 5.60000D+01 1.37519D+00        cross-section  
- -2 5.60000D+01-1.38417D-01        asym. or it11  
- -3 5.60000D+01-1.37088D-01         vect. polar.  
- 12 5.60000D+01 2.28109D-02            spin-flip  
-  0 5.80000D+01 1.34296D+00        cross-section  
- -2 5.80000D+01-1.42038D-01        asym. or it11  
- -3 5.80000D+01-1.40158D-01         vect. polar.  
- 12 5.80000D+01 2.63347D-02            spin-flip  
-  0 6.00000D+01 1.31026D+00        cross-section  
- -2 6.00000D+01-1.43734D-01        asym. or it11  
- -3 6.00000D+01-1.41269D-01         vect. polar.  
- 12 6.00000D+01 3.04905D-02            spin-flip  
-  0 6.20000D+01 1.27824D+00        cross-section  
- -2 6.20000D+01-1.43616D-01        asym. or it11  
- -3 6.20000D+01-1.40541D-01         vect. polar.  
- 12 6.20000D+01 3.53269D-02            spin-flip  
-  0 6.40000D+01 1.24814D+00        cross-section  
- -2 6.40000D+01-1.41893D-01        asym. or it11  
- -3 6.40000D+01-1.38198D-01         vect. polar.  
- 12 6.40000D+01 4.08563D-02            spin-flip  
-  0 6.60000D+01 1.22114D+00        cross-section  
- -2 6.60000D+01-1.38881D-01        asym. or it11  
- -3 6.60000D+01-1.34571D-01         vect. polar.  
- 12 6.60000D+01 4.70398D-02            spin-flip  
-  0 6.80000D+01 1.19836D+00        cross-section  
- -2 6.80000D+01-1.34999D-01        asym. or it11  
- -3 6.80000D+01-1.30101D-01         vect. polar.  
- 12 6.80000D+01 5.37757D-02            spin-flip  
-  0 7.00000D+01 1.18068D+00        cross-section  
- -2 7.00000D+01-1.30750D-01        asym. or it11  
- -3 7.00000D+01-1.25315D-01         vect. polar.  
- 12 7.00000D+01 6.08954D-02            spin-flip  
-  0 7.20000D+01 1.16870D+00        cross-section  
- -2 7.20000D+01-1.26679D-01        asym. or it11  
- -3 7.20000D+01-1.20780D-01         vect. polar.  
- 12 7.20000D+01 6.81713D-02            spin-flip  
-  0 7.40000D+01 1.16265D+00        cross-section  
- -2 7.40000D+01-1.23319D-01        asym. or it11  
- -3 7.40000D+01-1.17051D-01         vect. polar.  
- 12 7.40000D+01 7.53366D-02            spin-flip  
-  0 7.60000D+01 1.16234D+00        cross-section  
- -2 7.60000D+01-1.21123D-01        asym. or it11  
- -3 7.60000D+01-1.14594D-01         vect. polar.  
- 12 7.60000D+01 8.21161D-02            spin-flip  
-  0 7.80000D+01 1.16717D+00        cross-section  
- -2 7.80000D+01-1.20415D-01        asym. or it11  
- -3 7.80000D+01-1.13744D-01         vect. polar.  
- 12 7.80000D+01 8.82600D-02            spin-flip  
-  0 8.00000D+01 1.17613D+00        cross-section  
- -2 8.00000D+01-1.21359D-01        asym. or it11  
- -3 8.00000D+01-1.14663D-01         vect. polar.  
- 12 8.00000D+01 9.35725D-02            spin-flip  
-  0 8.20000D+01 1.18784D+00        cross-section  
- -2 8.20000D+01-1.23954D-01        asym. or it11  
- -3 8.20000D+01-1.17346D-01         vect. polar.  
- 12 8.20000D+01 9.79295D-02            spin-flip  
-  0 8.40000D+01 1.20067D+00        cross-section  
- -2 8.40000D+01-1.28063D-01        asym. or it11  
- -3 8.40000D+01-1.21642D-01         vect. polar.  
- 12 8.40000D+01 1.01282D-01            spin-flip  
-  0 8.60000D+01 1.21278D+00        cross-section  
- -2 8.60000D+01-1.33443D-01        asym. or it11  
- -3 8.60000D+01-1.27297D-01         vect. polar.  
- 12 8.60000D+01 1.03647D-01            spin-flip  
-  0 8.80000D+01 1.22229D+00        cross-section  
- -2 8.80000D+01-1.39798D-01        asym. or it11  
- -3 8.80000D+01-1.33999D-01         vect. polar.  
- 12 8.80000D+01 1.05095D-01            spin-flip  
-  0 9.00000D+01 1.22739D+00        cross-section  
- -2 9.00000D+01-1.46810D-01        asym. or it11  
- -3 9.00000D+01-1.41419D-01         vect. polar.  
- 12 9.00000D+01 1.05726D-01            spin-flip  
-  0 9.20000D+01 1.22644D+00        cross-section  
- -2 9.20000D+01-1.54171D-01        asym. or it11  
- -3 9.20000D+01-1.49239D-01         vect. polar.  
- 12 9.20000D+01 1.05661D-01            spin-flip  
-  0 9.40000D+01 1.21812D+00        cross-section  
- -2 9.40000D+01-1.61597D-01        asym. or it11  
- -3 9.40000D+01-1.57168D-01         vect. polar.  
- 12 9.40000D+01 1.05023D-01            spin-flip  
-  0 9.60000D+01 1.20145D+00        cross-section  
- -2 9.60000D+01-1.68844D-01        asym. or it11  
- -3 9.60000D+01-1.64960D-01         vect. polar.  
- 12 9.60000D+01 1.03932D-01            spin-flip  
-  0 9.80000D+01 1.17593D+00        cross-section  
- -2 9.80000D+01-1.75708D-01        asym. or it11  
- -3 9.80000D+01-1.72409D-01         vect. polar.  
- 12 9.80000D+01 1.02502D-01            spin-flip  
-  0 1.00000D+02 1.14146D+00        cross-section  
- -2 1.00000D+02-1.82026D-01        asym. or it11  
- -3 1.00000D+02-1.79354D-01         vect. polar.  
- 12 1.00000D+02 1.00837D-01            spin-flip  
-  0 1.02000D+02 1.09844D+00        cross-section  
- -2 1.02000D+02-1.87675D-01        asym. or it11  
- -3 1.02000D+02-1.85679D-01         vect. polar.  
- 12 1.02000D+02 9.90341D-02            spin-flip  
-  0 1.04000D+02 1.04761D+00        cross-section  
- -2 1.04000D+02-1.92577D-01        asym. or it11  
- -3 1.04000D+02-1.91313D-01         vect. polar.  
- 12 1.04000D+02 9.71854D-02            spin-flip  
-  0 1.06000D+02 9.90106D-01        cross-section  
- -2 1.06000D+02-1.96699D-01        asym. or it11  
- -3 1.06000D+02-1.96234D-01         vect. polar.  
- 12 1.06000D+02 9.53817D-02            spin-flip  
-  0 1.08000D+02 9.27262D-01        cross-section  
- -2 1.08000D+02-2.00059D-01        asym. or it11  
- -3 1.08000D+02-2.00471D-01         vect. polar.  
- 12 1.08000D+02 9.37163D-02            spin-flip  
-  0 1.10000D+02 8.60587D-01        cross-section  
- -2 1.10000D+02-2.02733D-01        asym. or it11  
- -3 1.10000D+02-2.04116D-01         vect. polar.  
- 12 1.10000D+02 9.22894D-02            spin-flip  
-  0 1.12000D+02 7.91636D-01        cross-section  
- -2 1.12000D+02-2.04866D-01        asym. or it11  
- -3 1.12000D+02-2.07329D-01         vect. polar.  
- 12 1.12000D+02 9.12125D-02            spin-flip  
-  0 1.14000D+02 7.21928D-01        cross-section  
- -2 1.14000D+02-2.06677D-01        asym. or it11  
- -3 1.14000D+02-2.10349D-01         vect. polar.  
- 12 1.14000D+02 9.06121D-02            spin-flip  
-  0 1.16000D+02 6.52870D-01        cross-section  
- -2 1.16000D+02-2.08468D-01        asym. or it11  
- -3 1.16000D+02-2.13499D-01         vect. polar.  
- 12 1.16000D+02 9.06343D-02            spin-flip  
-  0 1.18000D+02 5.85696D-01        cross-section  
- -2 1.18000D+02-2.10621D-01        asym. or it11  
- -3 1.18000D+02-2.17186D-01         vect. polar.  
- 12 1.18000D+02 9.14468D-02            spin-flip  
-  0 1.20000D+02 5.21438D-01        cross-section  
- -2 1.20000D+02-2.13592D-01        asym. or it11  
- -3 1.20000D+02-2.21892D-01         vect. polar.  
- 12 1.20000D+02 9.32414D-02            spin-flip  
-  0 1.22000D+02 4.60902D-01        cross-section  
- -2 1.22000D+02-2.17880D-01        asym. or it11  
- -3 1.22000D+02-2.28148D-01         vect. polar.  
- 12 1.22000D+02 9.62330D-02            spin-flip  
-  0 1.24000D+02 4.04679D-01        cross-section  
- -2 1.24000D+02-2.23976D-01        asym. or it11  
- -3 1.24000D+02-2.36481D-01         vect. polar.  
- 12 1.24000D+02 1.00656D-01            spin-flip  
-  0 1.26000D+02 3.53163D-01        cross-section  
- -2 1.26000D+02-2.32286D-01        asym. or it11  
- -3 1.26000D+02-2.47337D-01         vect. polar.  
- 12 1.26000D+02 1.06755D-01            spin-flip  
-  0 1.28000D+02 3.06575D-01        cross-section  
- -2 1.28000D+02-2.43003D-01        asym. or it11  
- -3 1.28000D+02-2.60954D-01         vect. polar.  
- 12 1.28000D+02 1.14766D-01            spin-flip  
-  0 1.30000D+02 2.65002D-01        cross-section  
- -2 1.30000D+02-2.55938D-01        asym. or it11  
- -3 1.30000D+02-2.77183D-01         vect. polar.  
- 12 1.30000D+02 1.24883D-01            spin-flip  
-  0 1.32000D+02 2.28430D-01        cross-section  
- -2 1.32000D+02-2.70283D-01        asym. or it11  
- -3 1.32000D+02-2.95259D-01         vect. polar.  
- 12 1.32000D+02 1.37200D-01            spin-flip  
-  0 1.34000D+02 1.96769D-01        cross-section  
- -2 1.34000D+02-2.84344D-01        asym. or it11  
- -3 1.34000D+02-3.13501D-01         vect. polar.  
- 12 1.34000D+02 1.51619D-01            spin-flip  
-  0 1.36000D+02 1.69880D-01        cross-section  
- -2 1.36000D+02-2.95268D-01        asym. or it11  
- -3 1.36000D+02-3.29029D-01         vect. polar.  
- 12 1.36000D+02 1.67716D-01            spin-flip  
-  0 1.38000D+02 1.47590D-01        cross-section  
- -2 1.38000D+02-2.98930D-01        asym. or it11  
- -3 1.38000D+02-3.37605D-01         vect. polar.  
- 12 1.38000D+02 1.84577D-01            spin-flip  
-  0 1.40000D+02 1.29699D-01        cross-section  
- -2 1.40000D+02-2.90213D-01        asym. or it11  
- -3 1.40000D+02-3.33873D-01         vect. polar.  
- 12 1.40000D+02 2.00658D-01            spin-flip  
-  0 1.42000D+02 1.15980D-01        cross-section  
- -2 1.42000D+02-2.64012D-01        asym. or it11  
- -3 1.42000D+02-3.12344D-01         vect. polar.  
- 12 1.42000D+02 2.13805D-01            spin-flip  
-  0 1.44000D+02 1.06181D-01        cross-section  
- -2 1.44000D+02-2.17062D-01        asym. or it11  
- -3 1.44000D+02-2.69241D-01         vect. polar.  
- 12 1.44000D+02 2.21571D-01            spin-flip  
-  0 1.46000D+02 1.00022D-01        cross-section  
- -2 1.46000D+02-1.50017D-01        asym. or it11  
- -3 1.46000D+02-2.04700D-01         vect. polar.  
- 12 1.46000D+02 2.21922D-01            spin-flip  
-  0 1.48000D+02 9.71853D-02        cross-section  
- -2 1.48000D+02-6.84763D-02        asym. or it11  
- -3 1.48000D+02-1.23966D-01         vect. polar.  
- 12 1.48000D+02 2.14051D-01            spin-flip  
-  0 1.50000D+02 9.73228D-02        cross-section  
- -2 1.50000D+02 1.82001D-02        asym. or it11  
- -3 1.50000D+02-3.63385D-02         vect. polar.  
- 12 1.50000D+02 1.98801D-01            spin-flip  
-  0 1.52000D+02 1.00053D-01        cross-section  
- -2 1.52000D+02 9.99078D-02        asym. or it11  
- -3 1.52000D+02 4.78289D-02         vect. polar.  
- 12 1.52000D+02 1.78355D-01            spin-flip  
-  0 1.54000D+02 1.04970D-01        cross-section  
- -2 1.54000D+02 1.68798D-01        asym. or it11  
- -3 1.54000D+02 1.20254D-01         vect. polar.  
- 12 1.54000D+02 1.55398D-01            spin-flip  
-  0 1.56000D+02 1.11647D-01        cross-section  
- -2 1.56000D+02 2.20678D-01        asym. or it11  
- -3 1.56000D+02 1.76285D-01         vect. polar.  
- 12 1.56000D+02 1.32296D-01            spin-flip  
-  0 1.58000D+02 1.19653D-01        cross-section  
- -2 1.58000D+02 2.54695D-01        asym. or it11  
- -3 1.58000D+02 2.14699D-01         vect. polar.  
- 12 1.58000D+02 1.10686D-01            spin-flip  
-  0 1.60000D+02 1.28558D-01        cross-section  
- -2 1.60000D+02 2.72179D-01        asym. or it11  
- -3 1.60000D+02 2.36576D-01         vect. polar.  
- 12 1.60000D+02 9.14477D-02            spin-flip  
-  0 1.62000D+02 1.37948D-01        cross-section  
- -2 1.62000D+02 2.75476D-01        asym. or it11  
- -3 1.62000D+02 2.44128D-01         vect. polar.  
- 12 1.62000D+02 7.48946D-02            spin-flip  
-  0 1.64000D+02 1.47433D-01        cross-section  
- -2 1.64000D+02 2.67158D-01        asym. or it11  
- -3 1.64000D+02 2.39869D-01         vect. polar.  
- 12 1.64000D+02 6.09911D-02            spin-flip  
-  0 1.66000D+02 1.56654D-01        cross-section  
- -2 1.66000D+02 2.49605D-01        asym. or it11  
- -3 1.66000D+02 2.26172D-01         vect. polar.  
- 12 1.66000D+02 4.95277D-02            spin-flip  
-  0 1.68000D+02 1.65291D-01        cross-section  
- -2 1.68000D+02 2.24850D-01        asym. or it11  
- -3 1.68000D+02 2.05085D-01         vect. polar.  
- 12 1.68000D+02 4.02337D-02            spin-flip  
-  0 1.70000D+02 1.73066D-01        cross-section  
- -2 1.70000D+02 1.94560D-01        asym. or it11  
- -3 1.70000D+02 1.78308D-01         vect. polar.  
- 12 1.70000D+02 3.28394D-02            spin-flip  
-  0 1.72000D+02 1.79744D-01        cross-section  
- -2 1.72000D+02 1.60090D-01        asym. or it11  
- -3 1.72000D+02 1.47226D-01         vect. polar.  
- 12 1.72000D+02 2.71071D-02            spin-flip  
-  0 1.74000D+02 1.85133D-01        cross-section  
- -2 1.74000D+02 1.22541D-01        asym. or it11  
- -3 1.74000D+02 1.12971D-01         vect. polar.  
- 12 1.74000D+02 2.28431D-02            spin-flip  
-  0 1.76000D+02 1.89086D-01        cross-section  
- -2 1.76000D+02 8.28325D-02        asym. or it11  
- -3 1.76000D+02 7.64875D-02         vect. polar.  
- 12 1.76000D+02 1.98994D-02            spin-flip  
-  0 1.78000D+02 1.91500D-01        cross-section  
- -2 1.78000D+02 4.17500D-02        asym. or it11  
- -3 1.78000D+02 3.85878D-02         vect. polar.  
- 12 1.78000D+02 1.81735D-02            spin-flip  
-  0 1.80000D+02 1.92311D-01        cross-section  
+ 12 0.00000D+00 6.77123D-04            spin-flip  
+  0 2.00000D+00 2.96483D+00        cross-section  
+ -2 2.00000D+00 7.66898D-03        asym. or it11  
+ -3 2.00000D+00 7.49625D-03         vect. polar.  
+ 12 2.00000D+00 6.87464D-04            spin-flip  
+  0 4.00000D+00 2.95602D+00        cross-section  
+ -2 4.00000D+00 1.51288D-02        asym. or it11  
+ -3 4.00000D+00 1.47834D-02         vect. polar.  
+ 12 4.00000D+00 7.18585D-04            spin-flip  
+  0 6.00000D+00 2.94163D+00        cross-section  
+ -2 6.00000D+00 2.21683D-02        asym. or it11  
+ -3 6.00000D+00 2.16506D-02         vect. polar.  
+ 12 6.00000D+00 7.70792D-04            spin-flip  
+  0 8.00000D+00 2.92209D+00        cross-section  
+ -2 8.00000D+00 2.85729D-02        asym. or it11  
+ -3 8.00000D+00 2.78841D-02         vect. polar.  
+ 12 8.00000D+00 8.44654D-04            spin-flip  
+  0 1.00000D+01 2.89799D+00        cross-section  
+ -2 1.00000D+01 3.41250D-02        asym. or it11  
+ -3 1.00000D+01 3.32676D-02         vect. polar.  
+ 12 1.00000D+01 9.41072D-04            spin-flip  
+  0 1.20000D+01 2.87001D+00        cross-section  
+ -2 1.20000D+01 3.86053D-02        asym. or it11  
+ -3 1.20000D+01 3.75841D-02         vect. polar.  
+ 12 1.20000D+01 1.06135D-03            spin-flip  
+  0 1.40000D+01 2.83895D+00        cross-section  
+ -2 1.40000D+01 4.17978D-02        asym. or it11  
+ -3 1.40000D+01 4.06200D-02         vect. polar.  
+ 12 1.40000D+01 1.20724D-03            spin-flip  
+  0 1.60000D+01 2.80563D+00        cross-section  
+ -2 1.60000D+01 4.34959D-02        asym. or it11  
+ -3 1.60000D+01 4.21726D-02         vect. polar.  
+ 12 1.60000D+01 1.38092D-03            spin-flip  
+  0 1.80000D+01 2.77089D+00        cross-section  
+ -2 1.80000D+01 4.35128D-02        asym. or it11  
+ -3 1.80000D+01 4.20589D-02         vect. polar.  
+ 12 1.80000D+01 1.58495D-03            spin-flip  
+  0 2.00000D+01 2.73552D+00        cross-section  
+ -2 2.00000D+01 4.16929D-02        asym. or it11  
+ -3 2.00000D+01 4.01274D-02         vect. polar.  
+ 12 2.00000D+01 1.82203D-03            spin-flip  
+  0 2.20000D+01 2.70026D+00        cross-section  
+ -2 2.20000D+01 3.79246D-02        asym. or it11  
+ -3 2.20000D+01 3.62705D-02         vect. polar.  
+ 12 2.20000D+01 2.09486D-03            spin-flip  
+  0 2.40000D+01 2.66568D+00        cross-section  
+ -2 2.40000D+01 3.21539D-02        asym. or it11  
+ -3 2.40000D+01 3.04372D-02         vect. polar.  
+ 12 2.40000D+01 2.40577D-03            spin-flip  
+  0 2.60000D+01 2.63223D+00        cross-section  
+ -2 2.60000D+01 2.43944D-02        asym. or it11  
+ -3 2.60000D+01 2.26438D-02         vect. polar.  
+ 12 2.60000D+01 2.75646D-03            spin-flip  
+  0 2.80000D+01 2.60015D+00        cross-section  
+ -2 2.80000D+01 1.47357D-02        asym. or it11  
+ -3 2.80000D+01 1.29804D-02         vect. polar.  
+ 12 2.80000D+01 3.14781D-03            spin-flip  
+  0 3.00000D+01 2.56948D+00        cross-section  
+ -2 3.00000D+01 3.34439D-03        asym. or it11  
+ -3 3.00000D+01 1.61293D-03         vect. polar.  
+ 12 3.00000D+01 3.57984D-03            spin-flip  
+  0 3.20000D+01 2.54005D+00        cross-section  
+ -2 3.20000D+01-9.53910D-03        asym. or it11  
+ -3 3.20000D+01-1.12211D-02         vect. polar.  
+ 12 3.20000D+01 4.05192D-03            spin-flip  
+  0 3.40000D+01 2.51149D+00        cross-section  
+ -2 3.40000D+01-2.36114D-02        asym. or it11  
+ -3 3.40000D+01-2.52229D-02         vect. polar.  
+ 12 3.40000D+01 4.56326D-03            spin-flip  
+  0 3.60000D+01 2.48325D+00        cross-section  
+ -2 3.60000D+01-3.85214D-02        asym. or it11  
+ -3 3.60000D+01-4.00480D-02         vect. polar.  
+ 12 3.60000D+01 5.11376D-03            spin-flip  
+  0 3.80000D+01 2.45463D+00        cross-section  
+ -2 3.80000D+01-5.38891D-02        asym. or it11  
+ -3 3.80000D+01-5.53242D-02         vect. polar.  
+ 12 3.80000D+01 5.70518D-03            spin-flip  
+  0 4.00000D+01 2.42486D+00        cross-section  
+ -2 4.00000D+01-6.93249D-02        asym. or it11  
+ -3 4.00000D+01-7.06713D-02         vect. polar.  
+ 12 4.00000D+01 6.34251D-03            spin-flip  
+  0 4.20000D+01 2.39315D+00        cross-section  
+ -2 4.20000D+01-8.44491D-02        asym. or it11  
+ -3 4.20000D+01-8.57194D-02         vect. polar.  
+ 12 4.20000D+01 7.03562D-03            spin-flip  
+  0 4.40000D+01 2.35876D+00        cross-section  
+ -2 4.40000D+01-9.89066D-02        asym. or it11  
+ -3 4.40000D+01-1.00123D-01         vect. polar.  
+ 12 4.40000D+01 7.80089D-03            spin-flip  
+  0 4.60000D+01 2.32108D+00        cross-section  
+ -2 4.60000D+01-1.12379D-01        asym. or it11  
+ -3 4.60000D+01-1.13575D-01         vect. polar.  
+ 12 4.60000D+01 8.66284D-03            spin-flip  
+  0 4.80000D+01 2.27970D+00        cross-section  
+ -2 4.80000D+01-1.24593D-01        asym. or it11  
+ -3 4.80000D+01-1.25809D-01         vect. polar.  
+ 12 4.80000D+01 9.65560D-03            spin-flip  
+  0 5.00000D+01 2.23449D+00        cross-section  
+ -2 5.00000D+01-1.35325D-01        asym. or it11  
+ -3 5.00000D+01-1.36608D-01         vect. polar.  
+ 12 5.00000D+01 1.08239D-02            spin-flip  
+  0 5.20000D+01 2.18561D+00        cross-section  
+ -2 5.20000D+01-1.44400D-01        asym. or it11  
+ -3 5.20000D+01-1.45804D-01         vect. polar.  
+ 12 5.20000D+01 1.22236D-02            spin-flip  
+  0 5.40000D+01 2.13360D+00        cross-section  
+ -2 5.40000D+01-1.51699D-01        asym. or it11  
+ -3 5.40000D+01-1.53276D-01         vect. polar.  
+ 12 5.40000D+01 1.39206D-02            spin-flip  
+  0 5.60000D+01 2.07931D+00        cross-section  
+ -2 5.60000D+01-1.57160D-01        asym. or it11  
+ -3 5.60000D+01-1.58958D-01         vect. polar.  
+ 12 5.60000D+01 1.59890D-02            spin-flip  
+  0 5.80000D+01 2.02391D+00        cross-section  
+ -2 5.80000D+01-1.60780D-01        asym. or it11  
+ -3 5.80000D+01-1.62836D-01         vect. polar.  
+ 12 5.80000D+01 1.85067D-02            spin-flip  
+  0 6.00000D+01 1.96886D+00        cross-section  
+ -2 6.00000D+01-1.62625D-01        asym. or it11  
+ -3 6.00000D+01-1.64959D-01         vect. polar.  
+ 12 6.00000D+01 2.15476D-02            spin-flip  
+  0 6.20000D+01 1.91575D+00        cross-section  
+ -2 6.20000D+01-1.62839D-01        asym. or it11  
+ -3 6.20000D+01-1.65443D-01         vect. polar.  
+ 12 6.20000D+01 2.51727D-02            spin-flip  
+  0 6.40000D+01 1.86629D+00        cross-section  
+ -2 6.40000D+01-1.61646D-01        asym. or it11  
+ -3 6.40000D+01-1.64478D-01         vect. polar.  
+ 12 6.40000D+01 2.94165D-02            spin-flip  
+  0 6.60000D+01 1.82208D+00        cross-section  
+ -2 6.60000D+01-1.59358D-01        asym. or it11  
+ -3 6.60000D+01-1.62333D-01         vect. polar.  
+ 12 6.60000D+01 3.42742D-02            spin-flip  
+  0 6.80000D+01 1.78459D+00        cross-section  
+ -2 6.80000D+01-1.56361D-01        asym. or it11  
+ -3 6.80000D+01-1.59349D-01         vect. polar.  
+ 12 6.80000D+01 3.96896D-02            spin-flip  
+  0 7.00000D+01 1.75494D+00        cross-section  
+ -2 7.00000D+01-1.53095D-01        asym. or it11  
+ -3 7.00000D+01-1.55922D-01         vect. polar.  
+ 12 7.00000D+01 4.55489D-02            spin-flip  
+  0 7.20000D+01 1.73383D+00        cross-section  
+ -2 7.20000D+01-1.50016D-01        asym. or it11  
+ -3 7.20000D+01-1.52471D-01         vect. polar.  
+ 12 7.20000D+01 5.16833D-02            spin-flip  
+  0 7.40000D+01 1.72144D+00        cross-section  
+ -2 7.40000D+01-1.47551D-01        asym. or it11  
+ -3 7.40000D+01-1.49400D-01         vect. polar.  
+ 12 7.40000D+01 5.78823D-02            spin-flip  
+  0 7.60000D+01 1.71740D+00        cross-section  
+ -2 7.60000D+01-1.46049D-01        asym. or it11  
+ -3 7.60000D+01-1.47051D-01         vect. polar.  
+ 12 7.60000D+01 6.39171D-02            spin-flip  
+  0 7.80000D+01 1.72072D+00        cross-section  
+ -2 7.80000D+01-1.45746D-01        asym. or it11  
+ -3 7.80000D+01-1.45675D-01         vect. polar.  
+ 12 7.80000D+01 6.95673D-02            spin-flip  
+  0 8.00000D+01 1.72986D+00        cross-section  
+ -2 8.00000D+01-1.46750D-01        asym. or it11  
+ -3 8.00000D+01-1.45409D-01         vect. polar.  
+ 12 8.00000D+01 7.46477D-02            spin-flip  
+  0 8.20000D+01 1.74277D+00        cross-section  
+ -2 8.20000D+01-1.49041D-01        asym. or it11  
+ -3 8.20000D+01-1.46278D-01         vect. polar.  
+ 12 8.20000D+01 7.90257D-02            spin-flip  
+  0 8.40000D+01 1.75705D+00        cross-section  
+ -2 8.40000D+01-1.52499D-01        asym. or it11  
+ -3 8.40000D+01-1.48214D-01         vect. polar.  
+ 12 8.40000D+01 8.26294D-02            spin-flip  
+  0 8.60000D+01 1.77003D+00        cross-section  
+ -2 8.60000D+01-1.56936D-01        asym. or it11  
+ -3 8.60000D+01-1.51083D-01         vect. polar.  
+ 12 8.60000D+01 8.54448D-02            spin-flip  
+  0 8.80000D+01 1.77901D+00        cross-section  
+ -2 8.80000D+01-1.62129D-01        asym. or it11  
+ -3 8.80000D+01-1.54713D-01         vect. polar.  
+ 12 8.80000D+01 8.75063D-02            spin-flip  
+  0 9.00000D+01 1.78135D+00        cross-section  
+ -2 9.00000D+01-1.67850D-01        asym. or it11  
+ -3 9.00000D+01-1.58921D-01         vect. polar.  
+ 12 9.00000D+01 8.88836D-02            spin-flip  
+  0 9.20000D+01 1.77473D+00        cross-section  
+ -2 9.20000D+01-1.73885D-01        asym. or it11  
+ -3 9.20000D+01-1.63537D-01         vect. polar.  
+ 12 9.20000D+01 8.96696D-02            spin-flip  
+  0 9.40000D+01 1.75724D+00        cross-section  
+ -2 9.40000D+01-1.80047D-01        asym. or it11  
+ -3 9.40000D+01-1.68409D-01         vect. polar.  
+ 12 9.40000D+01 8.99691D-02            spin-flip  
+  0 9.60000D+01 1.72753D+00        cross-section  
+ -2 9.60000D+01-1.86185D-01        asym. or it11  
+ -3 9.60000D+01-1.73414D-01         vect. polar.  
+ 12 9.60000D+01 8.98922D-02            spin-flip  
+  0 9.80000D+01 1.68489D+00        cross-section  
+ -2 9.80000D+01-1.92175D-01        asym. or it11  
+ -3 9.80000D+01-1.78462D-01         vect. polar.  
+ 12 9.80000D+01 8.95495D-02            spin-flip  
+  0 1.00000D+02 1.62928D+00        cross-section  
+ -2 1.00000D+02-1.97931D-01        asym. or it11  
+ -3 1.00000D+02-1.83491D-01         vect. polar.  
+ 12 1.00000D+02 8.90514D-02            spin-flip  
+  0 1.02000D+02 1.56132D+00        cross-section  
+ -2 1.02000D+02-2.03392D-01        asym. or it11  
+ -3 1.02000D+02-1.88473D-01         vect. polar.  
+ 12 1.02000D+02 8.85080D-02            spin-flip  
+  0 1.04000D+02 1.48224D+00        cross-section  
+ -2 1.04000D+02-2.08525D-01        asym. or it11  
+ -3 1.04000D+02-1.93405D-01         vect. polar.  
+ 12 1.04000D+02 8.80320D-02            spin-flip  
+  0 1.06000D+02 1.39376D+00        cross-section  
+ -2 1.06000D+02-2.13321D-01        asym. or it11  
+ -3 1.06000D+02-1.98317D-01         vect. polar.  
+ 12 1.06000D+02 8.77418D-02            spin-flip  
+  0 1.08000D+02 1.29802D+00        cross-section  
+ -2 1.08000D+02-2.17795D-01        asym. or it11  
+ -3 1.08000D+02-2.03269D-01         vect. polar.  
+ 12 1.08000D+02 8.77658D-02            spin-flip  
+  0 1.10000D+02 1.19736D+00        cross-section  
+ -2 1.10000D+02-2.21985D-01        asym. or it11  
+ -3 1.10000D+02-2.08349D-01         vect. polar.  
+ 12 1.10000D+02 8.82471D-02            spin-flip  
+  0 1.12000D+02 1.09421D+00        cross-section  
+ -2 1.12000D+02-2.25952D-01        asym. or it11  
+ -3 1.12000D+02-2.13678D-01         vect. polar.  
+ 12 1.12000D+02 8.93476D-02            spin-flip  
+  0 1.14000D+02 9.90982D-01        cross-section  
+ -2 1.14000D+02-2.29771D-01        asym. or it11  
+ -3 1.14000D+02-2.19402D-01         vect. polar.  
+ 12 1.14000D+02 9.12527D-02            spin-flip  
+  0 1.16000D+02 8.89873D-01        cross-section  
+ -2 1.16000D+02-2.33525D-01        asym. or it11  
+ -3 1.16000D+02-2.25682D-01         vect. polar.  
+ 12 1.16000D+02 9.41732D-02            spin-flip  
+  0 1.18000D+02 7.92831D-01        cross-section  
+ -2 1.18000D+02-2.37285D-01        asym. or it11  
+ -3 1.18000D+02-2.32677D-01         vect. polar.  
+ 12 1.18000D+02 9.83450D-02            spin-flip  
+  0 1.20000D+02 7.01459D-01        cross-section  
+ -2 1.20000D+02-2.41076D-01        asym. or it11  
+ -3 1.20000D+02-2.40503D-01         vect. polar.  
+ 12 1.20000D+02 1.04023D-01            spin-flip  
+  0 1.22000D+02 6.16989D-01        cross-section  
+ -2 1.22000D+02-2.44823D-01        asym. or it11  
+ -3 1.22000D+02-2.49177D-01         vect. polar.  
+ 12 1.22000D+02 1.11467D-01            spin-flip  
+  0 1.24000D+02 5.40277D-01        cross-section  
+ -2 1.24000D+02-2.48273D-01        asym. or it11  
+ -3 1.24000D+02-2.58526D-01         vect. polar.  
+ 12 1.24000D+02 1.20912D-01            spin-flip  
+  0 1.26000D+02 4.71825D-01        cross-section  
+ -2 1.26000D+02-2.50892D-01        asym. or it11  
+ -3 1.26000D+02-2.68068D-01         vect. polar.  
+ 12 1.26000D+02 1.32524D-01            spin-flip  
+  0 1.28000D+02 4.11821D-01        cross-section  
+ -2 1.28000D+02-2.51743D-01        asym. or it11  
+ -3 1.28000D+02-2.76865D-01         vect. polar.  
+ 12 1.28000D+02 1.46328D-01            spin-flip  
+  0 1.30000D+02 3.60192D-01        cross-section  
+ -2 1.30000D+02-2.49382D-01        asym. or it11  
+ -3 1.30000D+02-2.83388D-01         vect. polar.  
+ 12 1.30000D+02 1.62116D-01            spin-flip  
+  0 1.32000D+02 3.16657D-01        cross-section  
+ -2 1.32000D+02-2.41824D-01        asym. or it11  
+ -3 1.32000D+02-2.85442D-01         vect. polar.  
+ 12 1.32000D+02 1.79342D-01            spin-flip  
+  0 1.34000D+02 2.80787D-01        cross-section  
+ -2 1.34000D+02-2.26658D-01        asym. or it11  
+ -3 1.34000D+02-2.80253D-01         vect. polar.  
+ 12 1.34000D+02 1.97034D-01            spin-flip  
+  0 1.36000D+02 2.52051D-01        cross-section  
+ -2 1.36000D+02-2.01411D-01        asym. or it11  
+ -3 1.36000D+02-2.64818D-01         vect. polar.  
+ 12 1.36000D+02 2.13776D-01            spin-flip  
+  0 1.38000D+02 2.29856D-01        cross-section  
+ -2 1.38000D+02-1.64177D-01        asym. or it11  
+ -3 1.38000D+02-2.36574D-01         vect. polar.  
+ 12 1.38000D+02 2.27829D-01            spin-flip  
+  0 1.40000D+02 2.13574D-01        cross-section  
+ -2 1.40000D+02-1.14386D-01        asym. or it11  
+ -3 1.40000D+02-1.94254D-01         vect. polar.  
+ 12 1.40000D+02 2.37418D-01            spin-flip  
+  0 1.42000D+02 2.02567D-01        cross-section  
+ -2 1.42000D+02-5.33998D-02        asym. or it11  
+ -3 1.42000D+02-1.38633D-01         vect. polar.  
+ 12 1.42000D+02 2.41135D-01            spin-flip  
+  0 1.44000D+02 1.96197D-01        cross-section  
+ -2 1.44000D+02 1.53984D-02        asym. or it11  
+ -3 1.44000D+02-7.27513D-02         vect. polar.  
+ 12 1.44000D+02 2.38320D-01            spin-flip  
+  0 1.46000D+02 1.93836D-01        cross-section  
+ -2 1.46000D+02 8.71905D-02        asym. or it11  
+ -3 1.46000D+02-1.40348D-03         vect. polar.  
+ 12 1.46000D+02 2.29230D-01            spin-flip  
+  0 1.48000D+02 1.94869D-01        cross-section  
+ -2 1.48000D+02 1.56755D-01        asym. or it11  
+ -3 1.48000D+02 6.99200D-02         vect. polar.  
+ 12 1.48000D+02 2.14924D-01            spin-flip  
+  0 1.50000D+02 1.98699D-01        cross-section  
+ -2 1.50000D+02 2.19498D-01        asym. or it11  
+ -3 1.50000D+02 1.36168D-01         vect. polar.  
+ 12 1.50000D+02 1.96933D-01            spin-flip  
+  0 1.52000D+02 2.04751D-01        cross-section  
+ -2 1.52000D+02 2.72102D-01        asym. or it11  
+ -3 1.52000D+02 1.93506D-01         vect. polar.  
+ 12 1.52000D+02 1.76876D-01            spin-flip  
+  0 1.54000D+02 2.12482D-01        cross-section  
+ -2 1.54000D+02 3.12683D-01        asym. or it11  
+ -3 1.54000D+02 2.39583D-01         vect. polar.  
+ 12 1.54000D+02 1.56172D-01            spin-flip  
+  0 1.56000D+02 2.21382D-01        cross-section  
+ -2 1.56000D+02 3.40599D-01        asym. or it11  
+ -3 1.56000D+02 2.73384D-01         vect. polar.  
+ 12 1.56000D+02 1.35909D-01            spin-flip  
+  0 1.58000D+02 2.30983D-01        cross-section  
+ -2 1.58000D+02 3.56091D-01        asym. or it11  
+ -3 1.58000D+02 2.94897D-01         vect. polar.  
+ 12 1.58000D+02 1.16817D-01            spin-flip  
+  0 1.60000D+02 2.40866D-01        cross-section  
+ -2 1.60000D+02 3.59941D-01        asym. or it11  
+ -3 1.60000D+02 3.04748D-01         vect. polar.  
+ 12 1.60000D+02 9.93284D-02            spin-flip  
+  0 1.62000D+02 2.50665D-01        cross-section  
+ -2 1.62000D+02 3.53204D-01        asym. or it11  
+ -3 1.62000D+02 3.03912D-01         vect. polar.  
+ 12 1.62000D+02 8.36556D-02            spin-flip  
+  0 1.64000D+02 2.60071D-01        cross-section  
+ -2 1.64000D+02 3.37034D-01        asym. or it11  
+ -3 1.64000D+02 2.93516D-01         vect. polar.  
+ 12 1.64000D+02 6.98650D-02            spin-flip  
+  0 1.66000D+02 2.68826D-01        cross-section  
+ -2 1.66000D+02 3.12592D-01        asym. or it11  
+ -3 1.66000D+02 2.74726D-01         vect. polar.  
+ 12 1.66000D+02 5.79374D-02            spin-flip  
+  0 1.68000D+02 2.76727D-01        cross-section  
+ -2 1.68000D+02 2.81004D-01        asym. or it11  
+ -3 1.68000D+02 2.48685D-01         vect. polar.  
+ 12 1.68000D+02 4.78101D-02            spin-flip  
+  0 1.70000D+02 2.83617D-01        cross-section  
+ -2 1.70000D+02 2.43351D-01        asym. or it11  
+ -3 1.70000D+02 2.16500D-01         vect. polar.  
+ 12 1.70000D+02 3.94045D-02            spin-flip  
+  0 1.72000D+02 2.89379D-01        cross-section  
+ -2 1.72000D+02 2.00678D-01        asym. or it11  
+ -3 1.72000D+02 1.79241D-01         vect. polar.  
+ 12 1.72000D+02 3.26427D-02            spin-flip  
+  0 1.74000D+02 2.93931D-01        cross-section  
+ -2 1.74000D+02 1.54004D-01        asym. or it11  
+ -3 1.74000D+02 1.37946D-01         vect. polar.  
+ 12 1.74000D+02 2.74561D-02            spin-flip  
+  0 1.76000D+02 2.97216D-01        cross-section  
+ -2 1.76000D+02 1.04333D-01        asym. or it11  
+ -3 1.76000D+02 9.36361D-02         vect. polar.  
+ 12 1.76000D+02 2.37904D-02            spin-flip  
+  0 1.78000D+02 2.99200D-01        cross-section  
+ -2 1.78000D+02 5.26660D-02        asym. or it11  
+ -3 1.78000D+02 4.73192D-02         vect. polar.  
+ 12 1.78000D+02 2.16065D-02            spin-flip  
+  0 1.80000D+02 2.99863D-01        cross-section  
  -2 1.80000D+02 0.00000D+00        asym. or it11  
  -3 1.80000D+02 0.00000D+00         vect. polar.  
- 12 1.80000D+02 1.76048D-02            spin-flip  
+ 12 1.80000D+02 2.08811D-02            spin-flip  
     5  8.0+   4   91
-  0 0.00000D+00 3.11397D-01        cross-section  
+  0 0.00000D+00 5.19792D-01        cross-section  
  -2 0.00000D+00 0.00000D+00        asym. or it11  
  -3 0.00000D+00 0.00000D+00         vect. polar.  
- 12 0.00000D+00 6.87611D-03            spin-flip  
-  0 2.00000D+00 3.11035D-01        cross-section  
- -2 2.00000D+00-6.20274D-03        asym. or it11  
- -3 2.00000D+00-5.83665D-03         vect. polar.  
- 12 2.00000D+00 6.88947D-03            spin-flip  
-  0 4.00000D+00 3.09952D-01        cross-section  
- -2 4.00000D+00-1.22274D-02        asym. or it11  
- -3 4.00000D+00-1.14674D-02         vect. polar.  
- 12 4.00000D+00 6.93070D-03            spin-flip  
-  0 6.00000D+00 3.08153D-01        cross-section  
- -2 6.00000D+00-1.78974D-02        asym. or it11  
- -3 6.00000D+00-1.66880D-02         vect. polar.  
- 12 6.00000D+00 7.00335D-03            spin-flip  
-  0 8.00000D+00 3.05651D-01        cross-section  
- -2 8.00000D+00-2.30390D-02        asym. or it11  
- -3 8.00000D+00-2.12971D-02         vect. polar.  
- 12 8.00000D+00 7.11357D-03            spin-flip  
-  0 1.00000D+01 3.02463D-01        cross-section  
- -2 1.00000D+01-2.74830D-02        asym. or it11  
- -3 1.00000D+01-2.50986D-02         vect. polar.  
- 12 1.00000D+01 7.27053D-03            spin-flip  
-  0 1.20000D+01 2.98615D-01        cross-section  
- -2 1.20000D+01-3.10658D-02        asym. or it11  
- -3 1.20000D+01-2.79027D-02         vect. polar.  
- 12 1.20000D+01 7.48695D-03            spin-flip  
-  0 1.40000D+01 2.94144D-01        cross-section  
- -2 1.40000D+01-3.36315D-02        asym. or it11  
- -3 1.40000D+01-2.95287D-02         vect. polar.  
- 12 1.40000D+01 7.77972D-03            spin-flip  
-  0 1.60000D+01 2.89096D-01        cross-section  
- -2 1.60000D+01-3.50339D-02        asym. or it11  
- -3 1.60000D+01-2.98078D-02         vect. polar.  
- 12 1.60000D+01 8.17065D-03            spin-flip  
-  0 1.80000D+01 2.83533D-01        cross-section  
- -2 1.80000D+01-3.51394D-02        asym. or it11  
- -3 1.80000D+01-2.85872D-02         vect. polar.  
- 12 1.80000D+01 8.68725D-03            spin-flip  
-  0 2.00000D+01 2.77532D-01        cross-section  
- -2 2.00000D+01-3.38312D-02        asym. or it11  
- -3 2.00000D+01-2.57361D-02         vect. polar.  
- 12 2.00000D+01 9.36341D-03            spin-flip  
-  0 2.20000D+01 2.71188D-01        cross-section  
- -2 2.20000D+01-3.10152D-02        asym. or it11  
- -3 2.20000D+01-2.11533D-02         vect. polar.  
- 12 2.20000D+01 1.02400D-02            spin-flip  
-  0 2.40000D+01 2.64612D-01        cross-section  
- -2 2.40000D+01-2.66283D-02        asym. or it11  
- -3 2.40000D+01-1.47789D-02         vect. polar.  
- 12 2.40000D+01 1.13648D-02            spin-flip  
-  0 2.60000D+01 2.57933D-01        cross-section  
- -2 2.60000D+01-2.06498D-02        asym. or it11  
- -3 2.60000D+01-6.60782D-03         vect. polar.  
- 12 2.60000D+01 1.27924D-02            spin-flip  
-  0 2.80000D+01 2.51297D-01        cross-section  
- -2 2.80000D+01-1.31143D-02        asym. or it11  
- -3 2.80000D+01 3.29278D-03         vect. polar.  
- 12 2.80000D+01 1.45823D-02            spin-flip  
-  0 3.00000D+01 2.44863D-01        cross-section  
- -2 3.00000D+01-4.12875D-03        asym. or it11  
- -3 3.00000D+01 1.47640D-02         vect. polar.  
- 12 3.00000D+01 1.67963D-02            spin-flip  
-  0 3.20000D+01 2.38802D-01        cross-section  
- -2 3.20000D+01 6.11182D-03        asym. or it11  
- -3 3.20000D+01 2.75366D-02         vect. polar.  
- 12 3.20000D+01 1.94937D-02            spin-flip  
-  0 3.40000D+01 2.33288D-01        cross-section  
- -2 3.40000D+01 1.73102D-02        asym. or it11  
- -3 3.40000D+01 4.12159D-02         vect. polar.  
- 12 3.40000D+01 2.27256D-02            spin-flip  
-  0 3.60000D+01 2.28497D-01        cross-section  
- -2 3.60000D+01 2.90603D-02        asym. or it11  
- -3 3.60000D+01 5.52778D-02         vect. polar.  
- 12 3.60000D+01 2.65260D-02            spin-flip  
-  0 3.80000D+01 2.24596D-01        cross-section  
- -2 3.80000D+01 4.08528D-02        asym. or it11  
- -3 3.80000D+01 6.90799D-02         vect. polar.  
- 12 3.80000D+01 3.09038D-02            spin-flip  
-  0 4.00000D+01 2.21737D-01        cross-section  
- -2 4.00000D+01 5.20980D-02        asym. or it11  
- -3 4.00000D+01 8.18954D-02         vect. polar.  
- 12 4.00000D+01 3.58349D-02            spin-flip  
-  0 4.20000D+01 2.20051D-01        cross-section  
- -2 4.20000D+01 6.21686D-02        asym. or it11  
- -3 4.20000D+01 9.29693D-02         vect. polar.  
- 12 4.20000D+01 4.12564D-02            spin-flip  
-  0 4.40000D+01 2.19637D-01        cross-section  
- -2 4.40000D+01 7.04583D-02        asym. or it11  
- -3 4.40000D+01 1.01594D-01         vect. polar.  
- 12 4.40000D+01 4.70671D-02            spin-flip  
-  0 4.60000D+01 2.20556D-01        cross-section  
- -2 4.60000D+01 7.64498D-02        asym. or it11  
- -3 4.60000D+01 1.07192D-01         vect. polar.  
- 12 4.60000D+01 5.31333D-02            spin-flip  
-  0 4.80000D+01 2.22827D-01        cross-section  
- -2 4.80000D+01 7.97758D-02        asym. or it11  
- -3 4.80000D+01 1.09388D-01         vect. polar.  
- 12 4.80000D+01 5.93006D-02            spin-flip  
-  0 5.00000D+01 2.26424D-01        cross-section  
- -2 5.00000D+01 8.02627D-02        asym. or it11  
- -3 5.00000D+01 1.08053D-01         vect. polar.  
- 12 5.00000D+01 6.54101D-02            spin-flip  
-  0 5.20000D+01 2.31271D-01        cross-section  
- -2 5.20000D+01 7.79440D-02        asym. or it11  
- -3 5.20000D+01 1.03315D-01         vect. polar.  
- 12 5.20000D+01 7.13152D-02            spin-flip  
-  0 5.40000D+01 2.37244D-01        cross-section  
- -2 5.40000D+01 7.30444D-02        asym. or it11  
- -3 5.40000D+01 9.55292D-02         vect. polar.  
- 12 5.40000D+01 7.68955D-02            spin-flip  
-  0 5.60000D+01 2.44179D-01        cross-section  
- -2 5.60000D+01 6.59390D-02        asym. or it11  
- -3 5.60000D+01 8.52210D-02         vect. polar.  
- 12 5.60000D+01 8.20659D-02            spin-flip  
-  0 5.80000D+01 2.51871D-01        cross-section  
- -2 5.80000D+01 5.71006D-02        asym. or it11  
- -3 5.80000D+01 7.30177D-02         vect. polar.  
- 12 5.80000D+01 8.67791D-02            spin-flip  
-  0 6.00000D+01 2.60088D-01        cross-section  
- -2 6.00000D+01 4.70454D-02        asym. or it11  
- -3 6.00000D+01 5.95810D-02         vect. polar.  
- 12 6.00000D+01 9.10235D-02            spin-flip  
-  0 6.20000D+01 2.68581D-01        cross-section  
- -2 6.20000D+01 3.62879D-02        asym. or it11  
- -3 6.20000D+01 4.55520D-02         vect. polar.  
- 12 6.20000D+01 9.48169D-02            spin-flip  
-  0 6.40000D+01 2.77093D-01        cross-section  
- -2 6.40000D+01 2.53076D-02        asym. or it11  
- -3 6.40000D+01 3.15139D-02         vect. polar.  
- 12 6.40000D+01 9.81992D-02            spin-flip  
-  0 6.60000D+01 2.85372D-01        cross-section  
- -2 6.60000D+01 1.45291D-02        asym. or it11  
- -3 6.60000D+01 1.79712D-02         vect. polar.  
- 12 6.60000D+01 1.01224D-01            spin-flip  
-  0 6.80000D+01 2.93183D-01        cross-section  
- -2 6.80000D+01 4.31280D-03        asym. or it11  
- -3 6.80000D+01 5.34123D-03         vect. polar.  
- 12 6.80000D+01 1.03954D-01            spin-flip  
-  0 7.00000D+01 3.00317D-01        cross-section  
- -2 7.00000D+01-5.04746D-03        asym. or it11  
- -3 7.00000D+01-6.04492D-03         vect. polar.  
- 12 7.00000D+01 1.06453D-01            spin-flip  
-  0 7.20000D+01 3.06603D-01        cross-section  
- -2 7.20000D+01-1.33224D-02        asym. or it11  
- -3 7.20000D+01-1.59376D-02         vect. polar.  
- 12 7.20000D+01 1.08783D-01            spin-flip  
-  0 7.40000D+01 3.11907D-01        cross-section  
- -2 7.40000D+01-2.03442D-02        asym. or it11  
- -3 7.40000D+01-2.41627D-02         vect. polar.  
- 12 7.40000D+01 1.11004D-01            spin-flip  
-  0 7.60000D+01 3.16140D-01        cross-section  
- -2 7.60000D+01-2.60037D-02        asym. or it11  
- -3 7.60000D+01-3.06167D-02         vect. polar.  
- 12 7.60000D+01 1.13168D-01            spin-flip  
-  0 7.80000D+01 3.19252D-01        cross-section  
- -2 7.80000D+01-3.02486D-02        asym. or it11  
- -3 7.80000D+01-3.52632D-02         vect. polar.  
- 12 7.80000D+01 1.15322D-01            spin-flip  
-  0 8.00000D+01 3.21234D-01        cross-section  
- -2 8.00000D+01-3.30832D-02        asym. or it11  
- -3 8.00000D+01-3.81321D-02         vect. polar.  
- 12 8.00000D+01 1.17506D-01            spin-flip  
-  0 8.20000D+01 3.22106D-01        cross-section  
- -2 8.20000D+01-3.45683D-02        asym. or it11  
- -3 8.20000D+01-3.93190D-02         vect. polar.  
- 12 8.20000D+01 1.19750D-01            spin-flip  
-  0 8.40000D+01 3.21914D-01        cross-section  
- -2 8.40000D+01-3.48210D-02        asym. or it11  
- -3 8.40000D+01-3.89852D-02         vect. polar.  
- 12 8.40000D+01 1.22079D-01            spin-flip  
-  0 8.60000D+01 3.20714D-01        cross-section  
- -2 8.60000D+01-3.40136D-02        asym. or it11  
- -3 8.60000D+01-3.73557D-02         vect. polar.  
- 12 8.60000D+01 1.24508D-01            spin-flip  
-  0 8.80000D+01 3.18571D-01        cross-section  
- -2 8.80000D+01-3.23690D-02        asym. or it11  
- -3 8.80000D+01-3.47156D-02         vect. polar.  
- 12 8.80000D+01 1.27047D-01            spin-flip  
-  0 9.00000D+01 3.15542D-01        cross-section  
- -2 9.00000D+01-3.01545D-02        asym. or it11  
- -3 9.00000D+01-3.14019D-02         vect. polar.  
- 12 9.00000D+01 1.29698D-01            spin-flip  
-  0 9.20000D+01 3.11676D-01        cross-section  
- -2 9.20000D+01-2.76703D-02        asym. or it11  
- -3 9.20000D+01-2.77921D-02         vect. polar.  
- 12 9.20000D+01 1.32457D-01            spin-flip  
-  0 9.40000D+01 3.07005D-01        cross-section  
- -2 9.40000D+01-2.52368D-02        asym. or it11  
- -3 9.40000D+01-2.42885D-02         vect. polar.  
- 12 9.40000D+01 1.35318D-01            spin-flip  
-  0 9.60000D+01 3.01548D-01        cross-section  
- -2 9.60000D+01-2.31786D-02        asym. or it11  
- -3 9.60000D+01-2.13017D-02         vect. polar.  
- 12 9.60000D+01 1.38268D-01            spin-flip  
-  0 9.80000D+01 2.95305D-01        cross-section  
- -2 9.80000D+01-2.18083D-02        asym. or it11  
- -3 9.80000D+01-1.92312D-02         vect. polar.  
- 12 9.80000D+01 1.41294D-01            spin-flip  
-  0 1.00000D+02 2.88267D-01        cross-section  
- -2 1.00000D+02-2.14114D-02        asym. or it11  
- -3 1.00000D+02-1.84493D-02         vect. polar.  
- 12 1.00000D+02 1.44383D-01            spin-flip  
-  0 1.02000D+02 2.80421D-01        cross-section  
- -2 1.02000D+02-2.22331D-02        asym. or it11  
- -3 1.02000D+02-1.92855D-02         vect. polar.  
- 12 1.02000D+02 1.47518D-01            spin-flip  
-  0 1.04000D+02 2.71758D-01        cross-section  
- -2 1.04000D+02-2.44675D-02        asym. or it11  
- -3 1.04000D+02-2.20158D-02         vect. polar.  
- 12 1.04000D+02 1.50684D-01            spin-flip  
-  0 1.06000D+02 2.62278D-01        cross-section  
- -2 1.06000D+02-2.82512D-02        asym. or it11  
- -3 1.06000D+02-2.68548D-02         vect. polar.  
- 12 1.06000D+02 1.53864D-01            spin-flip  
-  0 1.08000D+02 2.52005D-01        cross-section  
- -2 1.08000D+02-3.36572D-02        asym. or it11  
- -3 1.08000D+02-3.39504D-02         vect. polar.  
- 12 1.08000D+02 1.57038D-01            spin-flip  
-  0 1.10000D+02 2.40987D-01        cross-section  
- -2 1.10000D+02-4.06917D-02        asym. or it11  
- -3 1.10000D+02-4.33796D-02         vect. polar.  
- 12 1.10000D+02 1.60182D-01            spin-flip  
-  0 1.12000D+02 2.29305D-01        cross-section  
- -2 1.12000D+02-4.92886D-02        asym. or it11  
- -3 1.12000D+02-5.51438D-02         vect. polar.  
- 12 1.12000D+02 1.63261D-01            spin-flip  
-  0 1.14000D+02 2.17076D-01        cross-section  
- -2 1.14000D+02-5.93023D-02        asym. or it11  
- -3 1.14000D+02-6.91601D-02         vect. polar.  
- 12 1.14000D+02 1.66228D-01            spin-flip  
-  0 1.16000D+02 2.04451D-01        cross-section  
- -2 1.16000D+02-7.04961D-02        asym. or it11  
- -3 1.16000D+02-8.52462D-02         vect. polar.  
- 12 1.16000D+02 1.69018D-01            spin-flip  
-  0 1.18000D+02 1.91611D-01        cross-section  
- -2 1.18000D+02-8.25247D-02        asym. or it11  
- -3 1.18000D+02-1.03098D-01         vect. polar.  
- 12 1.18000D+02 1.71537D-01            spin-flip  
-  0 1.20000D+02 1.78763D-01        cross-section  
- -2 1.20000D+02-9.49115D-02        asym. or it11  
- -3 1.20000D+02-1.22259D-01         vect. polar.  
- 12 1.20000D+02 1.73659D-01            spin-flip  
-  0 1.22000D+02 1.66133D-01        cross-section  
- -2 1.22000D+02-1.07021D-01        asym. or it11  
- -3 1.22000D+02-1.42076D-01         vect. polar.  
- 12 1.22000D+02 1.75216D-01            spin-flip  
-  0 1.24000D+02 1.53951D-01        cross-section  
- -2 1.24000D+02-1.18036D-01        asym. or it11  
- -3 1.24000D+02-1.61659D-01         vect. polar.  
- 12 1.24000D+02 1.75992D-01            spin-flip  
-  0 1.26000D+02 1.42447D-01        cross-section  
- -2 1.26000D+02-1.26941D-01        asym. or it11  
- -3 1.26000D+02-1.79838D-01         vect. polar.  
- 12 1.26000D+02 1.75722D-01            spin-flip  
-  0 1.28000D+02 1.31836D-01        cross-section  
- -2 1.28000D+02-1.32543D-01        asym. or it11  
- -3 1.28000D+02-1.95160D-01         vect. polar.  
- 12 1.28000D+02 1.74102D-01            spin-flip  
-  0 1.30000D+02 1.22310D-01        cross-section  
- -2 1.30000D+02-1.33539D-01        asym. or it11  
- -3 1.30000D+02-2.05930D-01         vect. polar.  
- 12 1.30000D+02 1.70811D-01            spin-flip  
-  0 1.32000D+02 1.14030D-01        cross-section  
- -2 1.32000D+02-1.28663D-01        asym. or it11  
- -3 1.32000D+02-2.10355D-01         vect. polar.  
- 12 1.32000D+02 1.65562D-01            spin-flip  
-  0 1.34000D+02 1.07116D-01        cross-section  
- -2 1.34000D+02-1.16917D-01        asym. or it11  
- -3 1.34000D+02-2.06797D-01         vect. polar.  
- 12 1.34000D+02 1.58160D-01            spin-flip  
-  0 1.36000D+02 1.01648D-01        cross-section  
- -2 1.36000D+02-9.78515D-02        asym. or it11  
- -3 1.36000D+02-1.94129D-01         vect. polar.  
- 12 1.36000D+02 1.48587D-01            spin-flip  
-  0 1.38000D+02 9.76590D-02        cross-section  
- -2 1.38000D+02-7.18269D-02        asym. or it11  
- -3 1.38000D+02-1.72100D-01         vect. polar.  
- 12 1.38000D+02 1.37054D-01            spin-flip  
-  0 1.40000D+02 9.51396D-02        cross-section  
- -2 1.40000D+02-4.01290D-02        asym. or it11  
- -3 1.40000D+02-1.41592D-01         vect. polar.  
- 12 1.40000D+02 1.24021D-01            spin-flip  
-  0 1.42000D+02 9.40375D-02        cross-section  
- -2 1.42000D+02-4.85567D-03        asym. or it11  
- -3 1.42000D+02-1.04598D-01         vect. polar.  
- 12 1.42000D+02 1.10144D-01            spin-flip  
-  0 1.44000D+02 9.42635D-02        cross-section  
- -2 1.44000D+02 3.14307D-02        asym. or it11  
- -3 1.44000D+02-6.39114D-02         vect. polar.  
- 12 1.44000D+02 9.61633D-02            spin-flip  
-  0 1.46000D+02 9.56964D-02        cross-section  
- -2 1.46000D+02 6.61681D-02        asym. or it11  
- -3 1.46000D+02-2.26028D-02         vect. polar.  
- 12 1.46000D+02 8.27729D-02            spin-flip  
-  0 1.48000D+02 9.81903D-02        cross-section  
- -2 1.48000D+02 9.72129D-02        asym. or it11  
- -3 1.48000D+02 1.65200D-02         vect. polar.  
- 12 1.48000D+02 7.05118D-02            spin-flip  
-  0 1.50000D+02 1.01581D-01        cross-section  
- -2 1.50000D+02 1.23084D-01        asym. or it11  
- -3 1.50000D+02 5.12872D-02         vect. polar.  
- 12 1.50000D+02 5.97129D-02            spin-flip  
-  0 1.52000D+02 1.05695D-01        cross-section  
- -2 1.52000D+02 1.43003D-01        asym. or it11  
- -3 1.52000D+02 8.03142D-02         vect. polar.  
- 12 1.52000D+02 5.05072D-02            spin-flip  
-  0 1.54000D+02 1.10353D-01        cross-section  
- -2 1.54000D+02 1.56792D-01        asym. or it11  
- -3 1.54000D+02 1.02952D-01         vect. polar.  
- 12 1.54000D+02 4.28670D-02            spin-flip  
-  0 1.56000D+02 1.15379D-01        cross-section  
- -2 1.56000D+02 1.64698D-01        asym. or it11  
- -3 1.56000D+02 1.19125D-01         vect. polar.  
- 12 1.56000D+02 3.66610D-02            spin-flip  
-  0 1.58000D+02 1.20602D-01        cross-section  
- -2 1.58000D+02 1.67221D-01        asym. or it11  
- -3 1.58000D+02 1.29148D-01         vect. polar.  
- 12 1.58000D+02 3.17053D-02            spin-flip  
-  0 1.60000D+02 1.25866D-01        cross-section  
- -2 1.60000D+02 1.64978D-01        asym. or it11  
- -3 1.60000D+02 1.33554D-01         vect. polar.  
- 12 1.60000D+02 2.78009D-02            spin-flip  
-  0 1.62000D+02 1.31026D-01        cross-section  
- -2 1.62000D+02 1.58613D-01        asym. or it11  
- -3 1.62000D+02 1.32979D-01         vect. polar.  
- 12 1.62000D+02 2.47578D-02            spin-flip  
-  0 1.64000D+02 1.35952D-01        cross-section  
- -2 1.64000D+02 1.48740D-01        asym. or it11  
- -3 1.64000D+02 1.28077D-01         vect. polar.  
- 12 1.64000D+02 2.24072D-02            spin-flip  
-  0 1.66000D+02 1.40535D-01        cross-section  
- -2 1.66000D+02 1.35921D-01        asym. or it11  
- -3 1.66000D+02 1.19482D-01         vect. polar.  
- 12 1.66000D+02 2.06063D-02            spin-flip  
-  0 1.68000D+02 1.44679D-01        cross-section  
- -2 1.68000D+02 1.20659D-01        asym. or it11  
- -3 1.68000D+02 1.07785D-01         vect. polar.  
- 12 1.68000D+02 1.92390D-02            spin-flip  
-  0 1.70000D+02 1.48306D-01        cross-section  
- -2 1.70000D+02 1.03402D-01        asym. or it11  
- -3 1.70000D+02 9.35256D-02         vect. polar.  
- 12 1.70000D+02 1.82132D-02            spin-flip  
-  0 1.72000D+02 1.51353D-01        cross-section  
- -2 1.72000D+02 8.45475D-02        asym. or it11  
- -3 1.72000D+02 7.72014D-02         vect. polar.  
- 12 1.72000D+02 1.74579D-02            spin-flip  
-  0 1.74000D+02 1.53771D-01        cross-section  
- -2 1.74000D+02 6.44576D-02        asym. or it11  
- -3 1.74000D+02 5.92698D-02         vect. polar.  
- 12 1.74000D+02 1.69198D-02            spin-flip  
-  0 1.76000D+02 1.55522D-01        cross-section  
- -2 1.76000D+02 4.34640D-02        asym. or it11  
- -3 1.76000D+02 4.01579D-02         vect. polar.  
- 12 1.76000D+02 1.65608D-02            spin-flip  
-  0 1.78000D+02 1.56583D-01        cross-section  
- -2 1.78000D+02 2.18784D-02        asym. or it11  
- -3 1.78000D+02 2.02710D-02         vect. polar.  
- 12 1.78000D+02 1.63552D-02            spin-flip  
-  0 1.80000D+02 1.56938D-01        cross-section  
+ 12 0.00000D+00 9.26600D-03            spin-flip  
+  0 2.00000D+00 5.19166D-01        cross-section  
+ -2 2.00000D+00-5.69378D-03        asym. or it11  
+ -3 2.00000D+00-5.12672D-03         vect. polar.  
+ 12 2.00000D+00 9.27010D-03            spin-flip  
+  0 4.00000D+00 5.17292D-01        cross-section  
+ -2 4.00000D+00-1.12221D-02        asym. or it11  
+ -3 4.00000D+00-1.00664D-02         vect. polar.  
+ 12 4.00000D+00 9.28355D-03            spin-flip  
+  0 6.00000D+00 5.14184D-01        cross-section  
+ -2 6.00000D+00-1.64213D-02        asym. or it11  
+ -3 6.00000D+00-1.46340D-02         vect. polar.  
+ 12 6.00000D+00 9.30984D-03            spin-flip  
+  0 8.00000D+00 5.09866D-01        cross-section  
+ -2 8.00000D+00-2.11308D-02        asym. or it11  
+ -3 8.00000D+00-1.86477D-02         vect. polar.  
+ 12 8.00000D+00 9.35500D-03            spin-flip  
+  0 1.00000D+01 5.04375D-01        cross-section  
+ -2 1.00000D+01-2.51955D-02        asym. or it11  
+ -3 1.00000D+01-2.19317D-02         vect. polar.  
+ 12 1.00000D+01 9.42792D-03            spin-flip  
+  0 1.20000D+01 4.97761D-01        cross-section  
+ -2 1.20000D+01-2.84667D-02        asym. or it11  
+ -3 1.20000D+01-2.43175D-02         vect. polar.  
+ 12 1.20000D+01 9.54077D-03            spin-flip  
+  0 1.40000D+01 4.90091D-01        cross-section  
+ -2 1.40000D+01-3.08050D-02        asym. or it11  
+ -3 1.40000D+01-2.56471D-02         vect. polar.  
+ 12 1.40000D+01 9.70952D-03            spin-flip  
+  0 1.60000D+01 4.81452D-01        cross-section  
+ -2 1.60000D+01-3.20817D-02        asym. or it11  
+ -3 1.60000D+01-2.57754D-02         vect. polar.  
+ 12 1.60000D+01 9.95453D-03            spin-flip  
+  0 1.80000D+01 4.71952D-01        cross-section  
+ -2 1.80000D+01-3.21825D-02        asym. or it11  
+ -3 1.80000D+01-2.45748D-02         vect. polar.  
+ 12 1.80000D+01 1.03012D-02            spin-flip  
+  0 2.00000D+01 4.61723D-01        cross-section  
+ -2 2.00000D+01-3.10113D-02        asym. or it11  
+ -3 2.00000D+01-2.19402D-02         vect. polar.  
+ 12 2.00000D+01 1.07805D-02            spin-flip  
+  0 2.20000D+01 4.50922D-01        cross-section  
+ -2 2.20000D+01-2.84954D-02        asym. or it11  
+ -3 2.20000D+01-1.77963D-02         vect. polar.  
+ 12 2.20000D+01 1.14295D-02            spin-flip  
+  0 2.40000D+01 4.39735D-01        cross-section  
+ -2 2.40000D+01-2.45925D-02        asym. or it11  
+ -3 2.40000D+01-1.21067D-02         vect. polar.  
+ 12 2.40000D+01 1.22911D-02            spin-flip  
+  0 2.60000D+01 4.28369D-01        cross-section  
+ -2 2.60000D+01-1.93001D-02        asym. or it11  
+ -3 2.60000D+01-4.88550D-03         vect. polar.  
+ 12 2.60000D+01 1.34141D-02            spin-flip  
+  0 2.80000D+01 4.17057D-01        cross-section  
+ -2 2.80000D+01-1.26659D-02        asym. or it11  
+ -3 2.80000D+01 3.78908D-03         vect. polar.  
+ 12 2.80000D+01 1.48517D-02            spin-flip  
+  0 3.00000D+01 4.06050D-01        cross-section  
+ -2 3.00000D+01-4.80028D-03        asym. or it11  
+ -3 3.00000D+01 1.37601D-02         vect. polar.  
+ 12 3.00000D+01 1.66588D-02            spin-flip  
+  0 3.20000D+01 3.95615D-01        cross-section  
+ -2 3.20000D+01 4.11179D-03        asym. or it11  
+ -3 3.20000D+01 2.47779D-02         vect. polar.  
+ 12 3.20000D+01 1.88888D-02            spin-flip  
+  0 3.40000D+01 3.86022D-01        cross-section  
+ -2 3.40000D+01 1.38014D-02        asym. or it11  
+ -3 3.40000D+01 3.64908D-02         vect. polar.  
+ 12 3.40000D+01 2.15879D-02            spin-flip  
+  0 3.60000D+01 3.77540D-01        cross-section  
+ -2 3.60000D+01 2.39121D-02        asym. or it11  
+ -3 3.60000D+01 4.84429D-02         vect. polar.  
+ 12 3.60000D+01 2.47885D-02            spin-flip  
+  0 3.80000D+01 3.70425D-01        cross-section  
+ -2 3.80000D+01 3.40066D-02        asym. or it11  
+ -3 3.80000D+01 6.00867D-02         vect. polar.  
+ 12 3.80000D+01 2.85020D-02            spin-flip  
+  0 4.00000D+01 3.64907D-01        cross-section  
+ -2 4.00000D+01 4.35868D-02        asym. or it11  
+ -3 4.00000D+01 7.08108D-02         vect. polar.  
+ 12 4.00000D+01 3.27123D-02            spin-flip  
+  0 4.20000D+01 3.61181D-01        cross-section  
+ -2 4.20000D+01 5.21283D-02        asym. or it11  
+ -3 4.20000D+01 7.99868D-02         vect. polar.  
+ 12 4.20000D+01 3.73703D-02            spin-flip  
+  0 4.40000D+01 3.59393D-01        cross-section  
+ -2 4.40000D+01 5.91278D-02        asym. or it11  
+ -3 4.40000D+01 8.70296D-02         vect. polar.  
+ 12 4.40000D+01 4.23939D-02            spin-flip  
+  0 4.60000D+01 3.59632D-01        cross-section  
+ -2 4.60000D+01 6.41567D-02        asym. or it11  
+ -3 4.60000D+01 9.14628D-02         vect. polar.  
+ 12 4.60000D+01 4.76716D-02            spin-flip  
+  0 4.80000D+01 3.61922D-01        cross-section  
+ -2 4.80000D+01 6.69098D-02        asym. or it11  
+ -3 4.80000D+01 9.29768D-02         vect. polar.  
+ 12 4.80000D+01 5.30722D-02            spin-flip  
+  0 5.00000D+01 3.66216D-01        cross-section  
+ -2 5.00000D+01 6.72397D-02        asym. or it11  
+ -3 5.00000D+01 9.14652D-02         vect. polar.  
+ 12 5.00000D+01 5.84573D-02            spin-flip  
+  0 5.20000D+01 3.72393D-01        cross-section  
+ -2 5.20000D+01 6.51692D-02        asym. or it11  
+ -3 5.20000D+01 8.70333D-02         vect. polar.  
+ 12 5.20000D+01 6.36963D-02            spin-flip  
+  0 5.40000D+01 3.80260D-01        cross-section  
+ -2 5.40000D+01 6.08785D-02        asym. or it11  
+ -3 5.40000D+01 7.99759D-02         vect. polar.  
+ 12 5.40000D+01 6.86782D-02            spin-flip  
+  0 5.60000D+01 3.89559D-01        cross-section  
+ -2 5.60000D+01 5.46741D-02        asym. or it11  
+ -3 5.60000D+01 7.07326D-02         vect. polar.  
+ 12 5.60000D+01 7.33211D-02            spin-flip  
+  0 5.80000D+01 3.99976D-01        cross-section  
+ -2 5.80000D+01 4.69458D-02        asym. or it11  
+ -3 5.80000D+01 5.98315D-02         vect. polar.  
+ 12 5.80000D+01 7.75753D-02            spin-flip  
+  0 6.00000D+01 4.11153D-01        cross-section  
+ -2 6.00000D+01 3.81226D-02        asym. or it11  
+ -3 6.00000D+01 4.78337D-02         vect. polar.  
+ 12 6.00000D+01 8.14234D-02            spin-flip  
+  0 6.20000D+01 4.22706D-01        cross-section  
+ -2 6.20000D+01 2.86343D-02        asym. or it11  
+ -3 6.20000D+01 3.52864D-02         vect. polar.  
+ 12 6.20000D+01 8.48754D-02            spin-flip  
+  0 6.40000D+01 4.34241D-01        cross-section  
+ -2 6.40000D+01 1.88835D-02        asym. or it11  
+ -3 6.40000D+01 2.26904D-02         vect. polar.  
+ 12 6.40000D+01 8.79634D-02            spin-flip  
+  0 6.60000D+01 4.45371D-01        cross-section  
+ -2 6.60000D+01 9.22766D-03        asym. or it11  
+ -3 6.60000D+01 1.04811D-02         vect. polar.  
+ 12 6.60000D+01 9.07347D-02            spin-flip  
+  0 6.80000D+01 4.55738D-01        cross-section  
+ -2 6.80000D+01-2.92984D-05        asym. or it11  
+ -3 6.80000D+01-9.79394D-04         vect. polar.  
+ 12 6.80000D+01 9.32464D-02            spin-flip  
+  0 7.00000D+01 4.65022D-01        cross-section  
+ -2 7.00000D+01-8.63897D-03        asym. or it11  
+ -3 7.00000D+01-1.14021D-02         vect. polar.  
+ 12 7.00000D+01 9.55604D-02            spin-flip  
+  0 7.20000D+01 4.72962D-01        cross-section  
+ -2 7.20000D+01-1.64069D-02        asym. or it11  
+ -3 7.20000D+01-2.05671D-02         vect. polar.  
+ 12 7.20000D+01 9.77397D-02            spin-flip  
+  0 7.40000D+01 4.79357D-01        cross-section  
+ -2 7.40000D+01-2.31893D-02        asym. or it11  
+ -3 7.40000D+01-2.83184D-02         vect. polar.  
+ 12 7.40000D+01 9.98463D-02            spin-flip  
+  0 7.60000D+01 4.84073D-01        cross-section  
+ -2 7.60000D+01-2.88902D-02        asym. or it11  
+ -3 7.60000D+01-3.45593D-02         vect. polar.  
+ 12 7.60000D+01 1.01939D-01            spin-flip  
+  0 7.80000D+01 4.87043D-01        cross-section  
+ -2 7.80000D+01-3.34593D-02        asym. or it11  
+ -3 7.80000D+01-3.92490D-02         vect. polar.  
+ 12 7.80000D+01 1.04071D-01            spin-flip  
+  0 8.00000D+01 4.88260D-01        cross-section  
+ -2 8.00000D+01-3.68909D-02        asym. or it11  
+ -3 8.00000D+01-4.24019D-02         vect. polar.  
+ 12 8.00000D+01 1.06293D-01            spin-flip  
+  0 8.20000D+01 4.87765D-01        cross-section  
+ -2 8.20000D+01-3.92241D-02        asym. or it11  
+ -3 8.20000D+01-4.40874D-02         vect. polar.  
+ 12 8.20000D+01 1.08647D-01            spin-flip  
+  0 8.40000D+01 4.85640D-01        cross-section  
+ -2 8.40000D+01-4.05425D-02        asym. or it11  
+ -3 8.40000D+01-4.44305D-02         vect. polar.  
+ 12 8.40000D+01 1.11169D-01            spin-flip  
+  0 8.60000D+01 4.81989D-01        cross-section  
+ -2 8.60000D+01-4.09740D-02        asym. or it11  
+ -3 8.60000D+01-4.36121D-02         vect. polar.  
+ 12 8.60000D+01 1.13890D-01            spin-flip  
+  0 8.80000D+01 4.76923D-01        cross-section  
+ -2 8.80000D+01-4.06886D-02        asym. or it11  
+ -3 8.80000D+01-4.18667D-02         vect. polar.  
+ 12 8.80000D+01 1.16830D-01            spin-flip  
+  0 9.00000D+01 4.70551D-01        cross-section  
+ -2 9.00000D+01-3.98939D-02        asym. or it11  
+ -3 9.00000D+01-3.94778D-02         vect. polar.  
+ 12 9.00000D+01 1.20005D-01            spin-flip  
+  0 9.20000D+01 4.62963D-01        cross-section  
+ -2 9.20000D+01-3.88278D-02        asym. or it11  
+ -3 9.20000D+01-3.67698D-02         vect. polar.  
+ 12 9.20000D+01 1.23422D-01            spin-flip  
+  0 9.40000D+01 4.54230D-01        cross-section  
+ -2 9.40000D+01-3.77490D-02        asym. or it11  
+ -3 9.40000D+01-3.40964D-02         vect. polar.  
+ 12 9.40000D+01 1.27082D-01            spin-flip  
+  0 9.60000D+01 4.44393D-01        cross-section  
+ -2 9.60000D+01-3.69244D-02        asym. or it11  
+ -3 9.60000D+01-3.18265D-02         vect. polar.  
+ 12 9.60000D+01 1.30980D-01            spin-flip  
+  0 9.80000D+01 4.33471D-01        cross-section  
+ -2 9.80000D+01-3.66166D-02        asym. or it11  
+ -3 9.80000D+01-3.03285D-02         vect. polar.  
+ 12 9.80000D+01 1.35106D-01            spin-flip  
+  0 1.00000D+02 4.21461D-01        cross-section  
+ -2 1.00000D+02-3.70706D-02        asym. or it11  
+ -3 1.00000D+02-2.99551D-02         vect. polar.  
+ 12 1.00000D+02 1.39450D-01            spin-flip  
+  0 1.02000D+02 4.08353D-01        cross-section  
+ -2 1.02000D+02-3.85017D-02        asym. or it11  
+ -3 1.02000D+02-3.10291D-02         vect. polar.  
+ 12 1.02000D+02 1.43996D-01            spin-flip  
+  0 1.04000D+02 3.94135D-01        cross-section  
+ -2 1.04000D+02-4.10857D-02        asym. or it11  
+ -3 1.04000D+02-3.38323D-02         vect. polar.  
+ 12 1.04000D+02 1.48731D-01            spin-flip  
+  0 1.06000D+02 3.78812D-01        cross-section  
+ -2 1.06000D+02-4.49505D-02        asym. or it11  
+ -3 1.06000D+02-3.85963D-02         vect. polar.  
+ 12 1.06000D+02 1.53638D-01            spin-flip  
+  0 1.08000D+02 3.62415D-01        cross-section  
+ -2 1.08000D+02-5.01695D-02        asym. or it11  
+ -3 1.08000D+02-4.54966D-02         vect. polar.  
+ 12 1.08000D+02 1.58700D-01            spin-flip  
+  0 1.10000D+02 3.45014D-01        cross-section  
+ -2 1.10000D+02-5.67554D-02        asym. or it11  
+ -3 1.10000D+02-5.46462D-02         vect. polar.  
+ 12 1.10000D+02 1.63897D-01            spin-flip  
+  0 1.12000D+02 3.26722D-01        cross-section  
+ -2 1.12000D+02-6.46522D-02        asym. or it11  
+ -3 1.12000D+02-6.60892D-02         vect. polar.  
+ 12 1.12000D+02 1.69200D-01            spin-flip  
+  0 1.14000D+02 3.07708D-01        cross-section  
+ -2 1.14000D+02-7.37245D-02        asym. or it11  
+ -3 1.14000D+02-7.97895D-02         vect. polar.  
+ 12 1.14000D+02 1.74570D-01            spin-flip  
+  0 1.16000D+02 2.88188D-01        cross-section  
+ -2 1.16000D+02-8.37418D-02        asym. or it11  
+ -3 1.16000D+02-9.56125D-02         vect. polar.  
+ 12 1.16000D+02 1.79948D-01            spin-flip  
+  0 1.18000D+02 2.68428D-01        cross-section  
+ -2 1.18000D+02-9.43548D-02        asym. or it11  
+ -3 1.18000D+02-1.13298D-01         vect. polar.  
+ 12 1.18000D+02 1.85244D-01            spin-flip  
+  0 1.20000D+02 2.48730D-01        cross-section  
+ -2 1.20000D+02-1.05066D-01        asym. or it11  
+ -3 1.20000D+02-1.32418D-01         vect. polar.  
+ 12 1.20000D+02 1.90329D-01            spin-flip  
+  0 1.22000D+02 2.29427D-01        cross-section  
+ -2 1.22000D+02-1.15191D-01        asym. or it11  
+ -3 1.22000D+02-1.52324D-01         vect. polar.  
+ 12 1.22000D+02 1.95016D-01            spin-flip  
+  0 1.24000D+02 2.10864D-01        cross-section  
+ -2 1.24000D+02-1.23823D-01        asym. or it11  
+ -3 1.24000D+02-1.72081D-01         vect. polar.  
+ 12 1.24000D+02 1.99045D-01            spin-flip  
+  0 1.26000D+02 1.93381D-01        cross-section  
+ -2 1.26000D+02-1.29806D-01        asym. or it11  
+ -3 1.26000D+02-1.90402D-01         vect. polar.  
+ 12 1.26000D+02 2.02073D-01            spin-flip  
+  0 1.28000D+02 1.77303D-01        cross-section  
+ -2 1.28000D+02-1.31742D-01        asym. or it11  
+ -3 1.28000D+02-2.05610D-01         vect. polar.  
+ 12 1.28000D+02 2.03664D-01            spin-flip  
+  0 1.30000D+02 1.62920D-01        cross-section  
+ -2 1.30000D+02-1.28072D-01        asym. or it11  
+ -3 1.30000D+02-2.15664D-01         vect. polar.  
+ 12 1.30000D+02 2.03311D-01            spin-flip  
+  0 1.32000D+02 1.50475D-01        cross-section  
+ -2 1.32000D+02-1.17260D-01        asym. or it11  
+ -3 1.32000D+02-2.18309D-01         vect. polar.  
+ 12 1.32000D+02 2.00486D-01            spin-flip  
+  0 1.34000D+02 1.40156D-01        cross-section  
+ -2 1.34000D+02-9.81071D-02        asym. or it11  
+ -3 1.34000D+02-2.11403D-01         vect. polar.  
+ 12 1.34000D+02 1.94731D-01            spin-flip  
+  0 1.36000D+02 1.32084D-01        cross-section  
+ -2 1.36000D+02-7.01616D-02        asym. or it11  
+ -3 1.36000D+02-1.93413D-01         vect. polar.  
+ 12 1.36000D+02 1.85792D-01            spin-flip  
+  0 1.38000D+02 1.26314D-01        cross-section  
+ -2 1.38000D+02-3.41060D-02        asym. or it11  
+ -3 1.38000D+02-1.63983D-01         vect. polar.  
+ 12 1.38000D+02 1.73754D-01            spin-flip  
+  0 1.40000D+02 1.22834D-01        cross-section  
+ -2 1.40000D+02 8.07838D-03        asym. or it11  
+ -3 1.40000D+02-1.24341D-01         vect. polar.  
+ 12 1.40000D+02 1.59115D-01            spin-flip  
+  0 1.42000D+02 1.21566D-01        cross-section  
+ -2 1.42000D+02 5.33235D-02        asym. or it11  
+ -3 1.42000D+02-7.72917D-02         vect. polar.  
+ 12 1.42000D+02 1.42748D-01            spin-flip  
+  0 1.44000D+02 1.22374D-01        cross-section  
+ -2 1.44000D+02 9.80587D-02        asym. or it11  
+ -3 1.44000D+02-2.67163D-02         vect. polar.  
+ 12 1.44000D+02 1.25738D-01            spin-flip  
+  0 1.46000D+02 1.25074D-01        cross-section  
+ -2 1.46000D+02 1.38947D-01        asym. or it11  
+ -3 1.46000D+02 2.32548D-02         vect. polar.  
+ 12 1.46000D+02 1.09152D-01            spin-flip  
+  0 1.48000D+02 1.29441D-01        cross-section  
+ -2 1.48000D+02 1.73477D-01        asym. or it11  
+ -3 1.48000D+02 6.90503D-02         vect. polar.  
+ 12 1.48000D+02 9.38467D-02            spin-flip  
+  0 1.50000D+02 1.35219D-01        cross-section  
+ -2 1.50000D+02 2.00212D-01        asym. or it11  
+ -3 1.50000D+02 1.08155D-01         vect. polar.  
+ 12 1.50000D+02 8.03592D-02            spin-flip  
+  0 1.52000D+02 1.42136D-01        cross-section  
+ -2 1.52000D+02 2.18728D-01        asym. or it11  
+ -3 1.52000D+02 1.39215D-01         vect. polar.  
+ 12 1.52000D+02 6.89146D-02            spin-flip  
+  0 1.54000D+02 1.49912D-01        cross-section  
+ -2 1.54000D+02 2.29339D-01        asym. or it11  
+ -3 1.54000D+02 1.61865D-01         vect. polar.  
+ 12 1.54000D+02 5.94927D-02            spin-flip  
+  0 1.56000D+02 1.58268D-01        cross-section  
+ -2 1.56000D+02 2.32803D-01        asym. or it11  
+ -3 1.56000D+02 1.76420D-01         vect. polar.  
+ 12 1.56000D+02 5.19188D-02            spin-flip  
+  0 1.58000D+02 1.66933D-01        cross-section  
+ -2 1.58000D+02 2.30063D-01        asym. or it11  
+ -3 1.58000D+02 1.83594D-01         vect. polar.  
+ 12 1.58000D+02 4.59428D-02            spin-flip  
+  0 1.60000D+02 1.75655D-01        cross-section  
+ -2 1.60000D+02 2.22084D-01        asym. or it11  
+ -3 1.60000D+02 1.84271D-01         vect. polar.  
+ 12 1.60000D+02 4.12960D-02            spin-flip  
+  0 1.62000D+02 1.84200D-01        cross-section  
+ -2 1.62000D+02 2.09756D-01        asym. or it11  
+ -3 1.62000D+02 1.79364D-01         vect. polar.  
+ 12 1.62000D+02 3.77250D-02            spin-flip  
+  0 1.64000D+02 1.92361D-01        cross-section  
+ -2 1.64000D+02 1.93859D-01        asym. or it11  
+ -3 1.64000D+02 1.69736D-01         vect. polar.  
+ 12 1.64000D+02 3.50076D-02            spin-flip  
+  0 1.66000D+02 1.99954D-01        cross-section  
+ -2 1.66000D+02 1.75056D-01        asym. or it11  
+ -3 1.66000D+02 1.56167D-01         vect. polar.  
+ 12 1.66000D+02 3.29585D-02            spin-flip  
+  0 1.68000D+02 2.06825D-01        cross-section  
+ -2 1.68000D+02 1.53905D-01        asym. or it11  
+ -3 1.68000D+02 1.39346D-01         vect. polar.  
+ 12 1.68000D+02 3.14281D-02            spin-flip  
+  0 1.70000D+02 2.12841D-01        cross-section  
+ -2 1.70000D+02 1.30873D-01        asym. or it11  
+ -3 1.70000D+02 1.19880D-01         vect. polar.  
+ 12 1.70000D+02 3.02989D-02            spin-flip  
+  0 1.72000D+02 2.17899D-01        cross-section  
+ -2 1.72000D+02 1.06361D-01        asym. or it11  
+ -3 1.72000D+02 9.83059D-02         vect. polar.  
+ 12 1.72000D+02 2.94810D-02            spin-flip  
+  0 1.74000D+02 2.21914D-01        cross-section  
+ -2 1.74000D+02 8.07188D-02        asym. or it11  
+ -3 1.74000D+02 7.51042D-02         vect. polar.  
+ 12 1.74000D+02 2.89070D-02            spin-flip  
+  0 1.76000D+02 2.24824D-01        cross-section  
+ -2 1.76000D+02 5.42562D-02        asym. or it11  
+ -3 1.76000D+02 5.07151D-02         vect. polar.  
+ 12 1.76000D+02 2.85288D-02            spin-flip  
+  0 1.78000D+02 2.26587D-01        cross-section  
+ -2 1.78000D+02 2.72597D-02        asym. or it11  
+ -3 1.78000D+02 2.55495D-02         vect. polar.  
+ 12 1.78000D+02 2.83142D-02            spin-flip  
+  0 1.80000D+02 2.27177D-01        cross-section  
  -2 1.80000D+02 0.00000D+00        asym. or it11  
  -3 1.80000D+02 0.00000D+00         vect. polar.  
- 12 1.80000D+02 1.62882D-02            spin-flip  
+ 12 1.80000D+02 2.82447D-02            spin-flip  

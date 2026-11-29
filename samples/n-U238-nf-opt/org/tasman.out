@@ -1,13 +1,13 @@
  Performing first TALYS run to retrieve parameters
 
-    TASMAN-2.25  (Version: September 3, 2026)
+    TASMAN-2.26  (Version: November 26, 2026)
 
  Copyright (C) 2026  A.J. Koning
 
  Dimensions - Cross sections: mb, Energies: MeV, Angles: degrees
 
  User: Arjan Koning
- Date: 2026-11-01
+ Date: 2026-11-29
 
  ########## USER INPUT ##########
 
@@ -192,18 +192,18 @@ vfiscor       92 239    0.95026
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      3.520          2.730          387.2         1.0000E+38 (   0)     1.0000E+38 (   0)
+fission.tot         1     1      3.487          2.743          352.4         1.0000E+38 (   0)     1.0000E+38 (   0)
 
-# GOF no.                0   2.730    
+# GOF no.                0   2.743    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   3.520     Optimum:   1.0000E+38
-# Erms             :   2.730     Optimum:   1.0000E+38
-# Chi2             :   387.2     Optimum:   1.0000E+38
+# Frms             :   3.487     Optimum:   1.0000E+38
+# Erms             :   2.743     Optimum:   1.0000E+38
+# Chi2             :   352.4     Optimum:   1.0000E+38
 
-  92 238 Run:     0 New optimum (Frms Erms Chi-2):    3.520005E+00   2.729928E+00   3.871637E+02
+  92 238 Run:     0 New optimum (Frms Erms Chi-2):    3.487273E+00   2.742563E+00   3.523746E+02
 
 #                         Goodness-of-fit
 # TALYS run        :     1
@@ -237,16 +237,16 @@ vfiscor       92 239    0.83866
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      8.980          7.955          4686.          2.730     (   0)      2.730     (   0)
+fission.tot         1     1      8.920          7.961          4223.          2.743     (   0)      2.743     (   0)
 
-# GOF no.                1   7.955    
+# GOF no.                1   7.961    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   8.980     Optimum:    3.520    
-# Erms             :   7.955     Optimum:    2.730    
-# Chi2             :   4686.     Optimum:    387.2    
+# Frms             :   8.920     Optimum:    3.487    
+# Erms             :   7.961     Optimum:    2.743    
+# Chi2             :   4223.     Optimum:    352.4    
 
 
 #                         Goodness-of-fit
@@ -281,18 +281,18 @@ vfiscor       92 239    1.11549
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      2.611         0.6125          11.99          2.730     (   0)      2.730     (   0)
+fission.tot         1     1      2.566         0.6133          10.88          2.743     (   0)      2.743     (   0)
 
-# GOF no.                2  0.6125    
+# GOF no.                2  0.6133    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   2.611     Optimum:    3.520    
-# Erms             :  0.6125     Optimum:    2.730    
-# Chi2             :   11.99     Optimum:    387.2    
+# Frms             :   2.566     Optimum:    3.487    
+# Erms             :  0.6133     Optimum:    2.743    
+# Chi2             :   10.88     Optimum:    352.4    
 
-  92 238 Run:     2 New optimum (Frms Erms Chi-2):    2.611325E+00   6.125042E-01   1.199159E+01
+  92 238 Run:     2 New optimum (Frms Erms Chi-2):    2.565518E+00   6.132800E-01   1.087656E+01
 
 #                         Goodness-of-fit
 # TALYS run        :     3
@@ -326,16 +326,16 @@ vfiscor       92 239    0.87808
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      7.385          6.277          3464.         0.6125     (   2)     0.6125     (   2)
+fission.tot         1     1      7.326          6.283          3128.         0.6133     (   2)     0.6133     (   2)
 
-# GOF no.                3   6.277    
+# GOF no.                3   6.283    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   7.385     Optimum:    2.611    
-# Erms             :   6.277     Optimum:   0.6125    
-# Chi2             :   3464.     Optimum:    11.99    
+# Frms             :   7.326     Optimum:    2.566    
+# Erms             :   6.283     Optimum:   0.6133    
+# Chi2             :   3128.     Optimum:    10.88    
 
 
 #                         Goodness-of-fit
@@ -370,18 +370,18 @@ vfiscor       92 239    1.25408
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      8.366         0.1702          2.683         0.6125     (   2)     0.6125     (   2)
+fission.tot         1     1      8.338         0.1720          2.662         0.6133     (   2)     0.6133     (   2)
 
-# GOF no.                4  0.1702    
+# GOF no.                4  0.1720    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   8.366     Optimum:    2.611    
-# Erms             :  0.1702     Optimum:   0.6125    
-# Chi2             :   2.683     Optimum:    11.99    
+# Frms             :   8.338     Optimum:    2.566    
+# Erms             :  0.1720     Optimum:   0.6133    
+# Chi2             :   2.662     Optimum:    10.88    
 
-  92 238 Run:     4 New optimum (Frms Erms Chi-2):    8.366293E+00   1.702385E-01   2.683002E+00
+  92 238 Run:     4 New optimum (Frms Erms Chi-2):    8.338316E+00   1.720011E-01   2.662127E+00
 
 #                         Goodness-of-fit
 # TALYS run        :     5
@@ -415,16 +415,16 @@ vfiscor       92 239    0.87226
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      2.533         0.5649          11.23         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      2.492         0.5663          10.31         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.                5  0.5649    
+# GOF no.                5  0.5663    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   2.533     Optimum:    8.366    
-# Erms             :  0.5649     Optimum:   0.1702    
-# Chi2             :   11.23     Optimum:    2.683    
+# Frms             :   2.492     Optimum:    8.338    
+# Erms             :  0.5663     Optimum:   0.1720    
+# Chi2             :   10.31     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -459,16 +459,16 @@ vfiscor       92 239    0.75179
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      6.296          5.270          2304.         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      6.244          5.276          2086.         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.                6   5.270    
+# GOF no.                6   5.276    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   6.296     Optimum:    8.366    
-# Erms             :   5.270     Optimum:   0.1702    
-# Chi2             :   2304.     Optimum:    2.683    
+# Frms             :   6.244     Optimum:    8.338    
+# Erms             :   5.276     Optimum:   0.1720    
+# Chi2             :   2086.     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -503,16 +503,16 @@ vfiscor       92 239    1.09935
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      3.158         0.4180          1.678         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      3.187         0.4185          1.665         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.                7  0.4180    
+# GOF no.                7  0.4185    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   3.158     Optimum:    8.366    
-# Erms             :  0.4180     Optimum:   0.1702    
-# Chi2             :   1.678     Optimum:    2.683    
+# Frms             :   3.187     Optimum:    8.338    
+# Erms             :  0.4185     Optimum:   0.1720    
+# Chi2             :   1.665     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -547,16 +547,16 @@ vfiscor       92 239    0.87931
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      8.337          7.270          4216.         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      8.276          7.276          3802.         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.                8   7.270    
+# GOF no.                8   7.276    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   8.337     Optimum:    8.366    
-# Erms             :   7.270     Optimum:   0.1702    
-# Chi2             :   4216.     Optimum:    2.683    
+# Frms             :   8.276     Optimum:    8.338    
+# Erms             :   7.276     Optimum:   0.1720    
+# Chi2             :   3802.     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -591,16 +591,16 @@ vfiscor       92 239    0.83241
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      8.763          7.719          4573.         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      8.703          7.725          4121.         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.                9   7.719    
+# GOF no.                9   7.725    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   8.763     Optimum:    8.366    
-# Erms             :   7.719     Optimum:   0.1702    
-# Chi2             :   4573.     Optimum:    2.683    
+# Frms             :   8.703     Optimum:    8.338    
+# Erms             :   7.725     Optimum:   0.1720    
+# Chi2             :   4121.     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -635,16 +635,16 @@ vfiscor       92 239    0.85214
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      6.987          6.131          2218.         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      6.941          6.139          2010.         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.               10   6.131    
+# GOF no.               10   6.139    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   6.987     Optimum:    8.366    
-# Erms             :   6.131     Optimum:   0.1702    
-# Chi2             :   2218.     Optimum:    2.683    
+# Frms             :   6.941     Optimum:    8.338    
+# Erms             :   6.139     Optimum:   0.1720    
+# Chi2             :   2010.     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -679,16 +679,16 @@ vfiscor       92 239    0.74213
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      2.933          1.581          405.3         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      2.881          1.576          369.3         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.               11   1.581    
+# GOF no.               11   1.576    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   2.933     Optimum:    8.366    
-# Erms             :   1.581     Optimum:   0.1702    
-# Chi2             :   405.3     Optimum:    2.683    
+# Frms             :   2.881     Optimum:    8.338    
+# Erms             :   1.576     Optimum:   0.1720    
+# Chi2             :   369.3     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -723,16 +723,16 @@ vfiscor       92 239    0.78822
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      8.965          7.936          4690.         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      8.905          7.942          4226.         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.               12   7.936    
+# GOF no.               12   7.942    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   8.965     Optimum:    8.366    
-# Erms             :   7.936     Optimum:   0.1702    
-# Chi2             :   4690.     Optimum:    2.683    
+# Frms             :   8.905     Optimum:    8.338    
+# Erms             :   7.942     Optimum:   0.1720    
+# Chi2             :   4226.     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -767,16 +767,16 @@ vfiscor       92 239    1.10827
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      5.422         0.2270          2.636         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      5.393         0.2292          2.618         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.               13  0.2270    
+# GOF no.               13  0.2292    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   5.422     Optimum:    8.366    
-# Erms             :  0.2270     Optimum:   0.1702    
-# Chi2             :   2.636     Optimum:    2.683    
+# Frms             :   5.393     Optimum:    8.338    
+# Erms             :  0.2292     Optimum:   0.1720    
+# Chi2             :   2.618     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -811,16 +811,16 @@ vfiscor       92 239    1.05377
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      4.294         0.2704          2.484         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      4.284         0.2723          2.469         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.               14  0.2704    
+# GOF no.               14  0.2723    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   4.294     Optimum:    8.366    
-# Erms             :  0.2704     Optimum:   0.1702    
-# Chi2             :   2.484     Optimum:    2.683    
+# Frms             :   4.284     Optimum:    8.338    
+# Erms             :  0.2723     Optimum:   0.1720    
+# Chi2             :   2.469     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -855,16 +855,16 @@ vfiscor       92 239    0.95566
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      5.075          4.419          473.2         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      5.037          4.427          431.0         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.               15   4.419    
+# GOF no.               15   4.427    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   5.075     Optimum:    8.366    
-# Erms             :   4.419     Optimum:   0.1702    
-# Chi2             :   473.2     Optimum:    2.683    
+# Frms             :   5.037     Optimum:    8.338    
+# Erms             :   4.427     Optimum:   0.1720    
+# Chi2             :   431.0     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -899,16 +899,16 @@ vfiscor       92 239    0.78078
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      4.592         0.2336          2.964         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      4.571         0.2335          2.933         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.               16  0.2336    
+# GOF no.               16  0.2335    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   4.592     Optimum:    8.366    
-# Erms             :  0.2336     Optimum:   0.1702    
-# Chi2             :   2.964     Optimum:    2.683    
+# Frms             :   4.571     Optimum:    8.338    
+# Erms             :  0.2335     Optimum:   0.1720    
+# Chi2             :   2.933     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -943,16 +943,16 @@ vfiscor       92 239    0.79617
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      3.785         0.2788          2.540         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      3.780         0.2799          2.531         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.               17  0.2788    
+# GOF no.               17  0.2799    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   3.785     Optimum:    8.366    
-# Erms             :  0.2788     Optimum:   0.1702    
-# Chi2             :   2.540     Optimum:    2.683    
+# Frms             :   3.780     Optimum:    8.338    
+# Erms             :  0.2799     Optimum:   0.1720    
+# Chi2             :   2.531     Optimum:    2.662    
 
 
 #                         Goodness-of-fit
@@ -987,18 +987,18 @@ vfiscor       92 239    1.22102
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      17.08         5.7439E-02      3.976         0.1702     (   4)     0.1702     (   4)
+fission.tot         1     1      17.01         5.7748E-02      3.971         0.1720     (   4)     0.1720     (   4)
 
-# GOF no.               18  5.7439E-02
+# GOF no.               18  5.7748E-02
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   17.08     Optimum:    8.366    
-# Erms             :  5.7439E-02 Optimum:   0.1702    
-# Chi2             :   3.976     Optimum:    2.683    
+# Frms             :   17.01     Optimum:    8.338    
+# Erms             :  5.7748E-02 Optimum:   0.1720    
+# Chi2             :   3.971     Optimum:    2.662    
 
-  92 238 Run:    18 New optimum (Frms Erms Chi-2):    1.707975E+01   5.743924E-02   3.975647E+00
+  92 238 Run:    18 New optimum (Frms Erms Chi-2):    1.700991E+01   5.774755E-02   3.971428E+00
 
 #                         Goodness-of-fit
 # TALYS run        :    19
@@ -1032,16 +1032,16 @@ vfiscor       92 239    0.98140
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      3.342         0.4182          97.19         5.7439E-02 (  18)     5.7439E-02 (  18)
+fission.tot         1     1      3.323         0.4195          89.07         5.7748E-02 (  18)     5.7748E-02 (  18)
 
-# GOF no.               19  0.4182    
+# GOF no.               19  0.4195    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   3.342     Optimum:    17.08    
-# Erms             :  0.4182     Optimum:   5.7439E-02
-# Chi2             :   97.19     Optimum:    3.976    
+# Frms             :   3.323     Optimum:    17.01    
+# Erms             :  0.4195     Optimum:   5.7748E-02
+# Chi2             :   89.07     Optimum:    3.971    
 
 
 #                         Goodness-of-fit
@@ -1076,19 +1076,19 @@ vfiscor       92 239    1.19064
 
 # Channel summary  : U238 
 # Channel        Sets  Points     Frms           Erms          Chi2           Total optimum         Channel optimum
-fission.tot         1     1      6.378         0.2511          2.132         5.7439E-02 (  18)     5.7439E-02 (  18)
+fission.tot         1     1      6.362         0.2538          2.108         5.7748E-02 (  18)     5.7748E-02 (  18)
 
-# GOF no.               20  0.2511    
+# GOF no.               20  0.2538    
 # Nuclides         :    1
 # Channels         :    1
 # Data sets        :    1
 # Data points      :      1
-# Frms             :   6.378     Optimum:    17.08    
-# Erms             :  0.2511     Optimum:   5.7439E-02
-# Chi2             :   2.132     Optimum:    3.976    
+# Frms             :   6.362     Optimum:    17.01    
+# Erms             :  0.2538     Optimum:   5.7748E-02
+# Chi2             :   2.108     Optimum:    3.971    
 
  Maximum number of runs done:           20
 
- Execution time:  0 hours  0 minutes  0.22 seconds 
+ Execution time:  0 hours  0 minutes  0.25 seconds 
 
  This TASMAN run has finished

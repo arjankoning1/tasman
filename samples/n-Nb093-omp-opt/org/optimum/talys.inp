@@ -27,7 +27,7 @@ d2adjust n 1.
 d3adjust n 1.
 rwdadjust n 1.
 awdadjust n 1.
-# Current variables Run:    74
+# Current variables Run:    81
 #Ztarget  41
 partable y
 ecissave y
@@ -37,8 +37,8 @@ rvadjust     n    0.99716
 avadjust     n    0.99037
 v1adjust     n    0.99570
 v2adjust     n    1.00384
-d1adjust     n    1.08030
+d1adjust     n    1.05857
 d2adjust     n    1.01791
-d3adjust     n    1.06008
-rwdadjust    n    1.03889
+d3adjust     n    1.02576
+rwdadjust    n    1.03595
 awdadjust    n    0.98278

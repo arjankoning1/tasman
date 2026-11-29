@@ -1,12 +1,12 @@
 
-    TASMAN-2.25  (Version: September 3, 2026)
+    TASMAN-2.26  (Version: November 26, 2026)
 
  Copyright (C) 2026  A.J. Koning
 
  Dimensions - Cross sections: mb, Energies: MeV, Angles: degrees
 
  User: Arjan Koning
- Date: 2026-11-01
+ Date: 2026-11-29
 
  ########## USER INPUT ##########
 
@@ -1430,7 +1430,7 @@ cbreak             1.000000E+00   2.000000E+00   3.333333E-01   3.000000E+00
  TASMAN: Run NJOY 
 /Users/koning/bin/autonjoy -file n-Sn120-rand-0000 -nopurr -outname 2 -mcnpext .
 
-       autonjoy-1.2 (Version October 6 2026) (C) Copyright 2026 Arjan Koning, Al
+       autonjoy-1.2 (Version November 7 2026) (C) Copyright 2026 Arjan Koning, A
 
 /Users/koning/bin/autonjoy -file n-Sn120-rand-0000 -nopurr -outname 2 -mcnpext .
 
@@ -1756,40 +1756,40 @@ cbreak       h    1.00000
 total.tot          12   398      1.056          1.026          4.952         1.0
 elastic.tot         3    51      1.295         0.8870          40.98         1.0
 nonelastic.tot      1    19      1.000         0.9999         2.8385E-04     1.0
-xs000000.tot        4   101      1.186         0.9885          10.23         1.0
-xs000000.L00        1    25      1.308         0.9721         0.4630         1.0
+xs000000.tot        4   101      1.185         0.9885          10.23         1.0
+xs000000.L00        1    25      1.306         0.9713         0.4605         1.0
 xs000000.L01        1    22      1.266         0.8524         0.3256         1.0
-xs100000.tot        1    14      1.004          1.001         6.0811E-03     1.0
-xs200000.tot        2     7      1.205         0.8408          1.461         1.0
-xs200000.L00        1     6      1.084         0.9512         0.1665         1.0
-xs200000.L02        2    13      1.117         0.9059          1.066         1.0
-xs300000.tot        1     1      1.931         0.5179          1.587         1.0
-xs010000.tot        1     4      1.163          1.163         0.6034         1.0
+xs100000.tot        1    14      1.004          1.001         6.0834E-03     1.0
+xs200000.tot        2     7      1.204         0.8409          1.458         1.0
+xs200000.L00        1     6      1.084         0.9513         0.1664         1.0
+xs200000.L02        2    13      1.117         0.9060          1.062         1.0
+xs300000.tot        1     1      1.929         0.5184          1.585         1.0
+xs010000.tot        1     4      1.162          1.161         0.5974         1.0
 xs010000.L00        2     5      1.062          1.062         0.5247         1.0
-xs010000.L01        4    12      1.161          1.077         0.7014         1.0
-xs010000.L02        2     5      1.244          1.140         0.7468         1.0
-xs110000.tot        1     2      1.047          1.042         0.1085         1.0
-xs110000.L00        1     2      1.022          1.020         2.8613E-02     1.0
-xs110000.L01        1     2      1.038          1.034         3.0925E-02     1.0
-xs000001.tot        1     3      1.377          1.374         0.6698         1.0
-xs000001.L00        5     9      1.619         0.9284          4.452         1.0
-xs000001.L02        2     4      1.127         0.9444         0.5128         1.0
-xs100001.tot        1     2      1.887          1.883          2.110         1.0
+xs010000.L01        4    12      1.162          1.039         0.7021         1.0
+xs010000.L02        2     5      1.257          1.116         0.8747         1.0
+xs110000.tot        1     2      1.047          1.042         0.1086         1.0
+xs110000.L00        1     2      1.022          1.020         2.8646E-02     1.0
+xs110000.L01        1     2      1.038          1.034         3.0958E-02     1.0
+xs000001.tot        1     3      1.382          1.378         0.6738         1.0
+xs000001.L00        4     7      1.669         0.6108          6.594         1.0
+xs000001.L02        2     4      1.127         0.9445         0.5128         1.0
+xs100001.tot        1     2      1.891          1.887          2.125         1.0
 nn.L01              2    41      1.017         0.9927         7.5690E-02     1.0
 nn.L02              1     5      1.002          1.001         2.6966E-03     1.0
 nn.L03              1     5      1.015          1.009         2.6410E-02     1.0
 nn.L04              1     5      1.007          1.004         1.0856E-02     1.0
 
-# GOF no.                0   1.195    
+# GOF no.                0   1.192    
 # Nuclides         :    1
 # Channels         :   26
-# Data sets        :   55
-# Data points      :    763
-# Frms             :   1.195     Optimum:   1.0000E+38
-# Erms             :   1.009     Optimum:   1.0000E+38
-# Chi2             :   4.786     Optimum:   1.0000E+38
+# Data sets        :   54
+# Data points      :    761
+# Frms             :   1.192     Optimum:   1.0000E+38
+# Erms             :  0.9830     Optimum:   1.0000E+38
+# Chi2             :   4.956     Optimum:   1.0000E+38
 
-  50 120 Run:     0 New optimum (Frms Erms Chi-2):    1.195171E+00   1.008700E+0
+  50 120 Run:     0 New optimum (Frms Erms Chi-2):    1.191646E+00   9.830476E-0
 Weight of run     0: 1.00000E+00 Sum: 1.00000E+00
 
   Parameters for input file:     1
@@ -2410,45 +2410,45 @@ total.tot          12   398      1.193         0.9068          27.02          1.
 elastic.tot         3    51      1.357         0.8216          34.72          1.
 nonelastic.tot      1    19      1.017          1.003         5.3667E-02      1.
 xs000000.tot        4   101      1.166         0.9227          4.130          1.
-xs000000.L00        1    25      1.183         0.8631         0.2061          1.
+xs000000.L00        1    25      1.184         0.8630         0.2063          1.
 xs000000.L01        1    22      1.192         0.8516         0.2251          1.
 xs100000.tot        1    14      1.036          1.011         0.1772          1.
-xs200000.tot        2     7      1.008         0.9967         3.0250E-02      1.
-xs200000.L00        1     6      1.043          1.020         7.1168E-02      1.
-xs200000.L02        2    13      1.079          1.064          2.020          1.
-xs300000.tot        1     1      1.087         0.9204         0.2140          1.
-xs010000.tot        1     4      1.747         0.5750          1.917          1.
+xs200000.tot        2     7      1.008         0.9967         3.0194E-02      1.
+xs200000.L00        1     6      1.043          1.020         7.1143E-02      1.
+xs200000.L02        2    13      1.080          1.064          2.022          1.
+xs300000.tot        1     1      1.087         0.9203         0.2142          1.
+xs010000.tot        1     4      1.746         0.5752          1.916          1.
 xs010000.L00        2     5      2.086         0.5253          25.58          1.
-xs010000.L01        4    12      2.397         0.4767          5.505          1.
-xs010000.L02        2     5      2.175         0.5984          7.029          1.
-xs110000.tot        1     2      1.120         0.9051         0.2843          1.
+xs010000.L01        4    12      2.488         0.4639          5.738          1.
+xs010000.L02        2     5      2.230         0.5920          7.232          1.
+xs110000.tot        1     2      1.120         0.9051         0.2841          1.
 xs110000.L00        1     2      1.077         0.9351         0.1086          1.
-xs110000.L01        1     2      1.035         0.9758         3.3005E-02      1.
-xs000001.tot        1     3      1.871          1.867          1.837          1.
-xs000001.L00        5     9      1.488          1.180          2.196          1.
-xs000001.L02        2     4      1.145          1.142         0.1294          1.
-xs100001.tot        1     2      4.892          4.888          29.49          1.
+xs110000.L01        1     2      1.035         0.9758         3.2993E-02      1.
+xs000001.tot        1     3      1.893          1.888          1.876          1.
+xs000001.L00        4     7      1.290         0.7913          2.880          1.
+xs000001.L02        2     4      1.145          1.142         0.1295          1.
+xs100001.tot        1     2      4.893          4.888          29.51          1.
 nn.L01              2    41      1.272          1.122          1.108          1.
-nn.L02              1     5      1.020         0.9825         3.3386E-02      1.
+nn.L02              1     5      1.020         0.9825         3.3384E-02      1.
 nn.L03              1     5      1.062          1.027         0.1098          1.
-nn.L04              1     5      1.024         0.9820         3.7540E-02      1.
+nn.L04              1     5      1.024         0.9820         3.7539E-02      1.
 
-# GOF no.                1   1.437    
+# GOF no.                1   1.430    
 # Nuclides         :    1
 # Channels         :   26
-# Data sets        :   55
-# Data points      :    763
-# Frms             :   1.437     Optimum:    1.195    
-# Erms             :  0.9917     Optimum:    1.009    
-# Chi2             :   10.63     Optimum:    4.786    
+# Data sets        :   54
+# Data points      :    761
+# Frms             :   1.430     Optimum:    1.192    
+# Erms             :  0.9587     Optimum:   0.9830    
+# Chi2             :   10.86     Optimum:    4.956    
 
-Weight of run     1: 8.86257E-01 Sum: 1.88626E+00
+Weight of run     1: 8.87485E-01 Sum: 1.88749E+00
  TASMAN: Create random ENDF-6 file 
  TASMAN: Run TEFAL 
  TASMAN: Run NJOY 
 /Users/koning/bin/autonjoy -file n-Sn120-rand-0001 -nopurr -outname 2 -mcnpext .
 
-       autonjoy-1.2 (Version October 6 2026) (C) Copyright 2026 Arjan Koning, Al
+       autonjoy-1.2 (Version November 7 2026) (C) Copyright 2026 Arjan Koning, A
 
 /Users/koning/bin/autonjoy -file n-Sn120-rand-0001 -nopurr -outname 2 -mcnpext .
 
@@ -3073,49 +3073,49 @@ cbreak       h    2.22205
 
 # Channel summary  : Sn120 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          12   398      1.183          1.161          51.25          1.
+total.tot          12   398      1.183          1.161          51.26          1.
 elastic.tot         3    51      1.416         0.9838          51.63          1.
-nonelastic.tot      1    19      1.020          1.013         5.3248E-02      1.
+nonelastic.tot      1    19      1.020          1.013         5.3253E-02      1.
 xs000000.tot        4   101      1.199          1.028          19.59          1.
-xs000000.L00        1    25      1.141         0.8958         0.1593          1.
+xs000000.L00        1    25      1.141         0.8956         0.1594          1.
 xs000000.L01        1    22      1.231         0.8363         0.2532          1.
-xs100000.tot        1    14      1.047          1.035         0.2170          1.
-xs200000.tot        2     7      1.065         0.9441         0.4202          1.
-xs200000.L00        1     6      1.030         0.9976         5.7414E-02      1.
-xs200000.L02        2    13      1.044         0.9809         0.2552          1.
-xs300000.tot        1     1      1.504         0.6650          1.019          1.
-xs010000.tot        1     4      1.637          1.634          3.529          1.
+xs100000.tot        1    14      1.047          1.035         0.2171          1.
+xs200000.tot        2     7      1.065         0.9442         0.4188          1.
+xs200000.L00        1     6      1.030         0.9976         5.7474E-02      1.
+xs200000.L02        2    13      1.044         0.9810         0.2560          1.
+xs300000.tot        1     1      1.503         0.6653          1.018          1.
+xs010000.tot        1     4      1.636          1.633          3.513          1.
 xs010000.L00        2     5      1.395          1.392          9.791          1.
-xs010000.L01        4    12      1.320          1.311          1.929          1.
-xs010000.L02        2     5      1.510          1.485          1.596          1.
+xs010000.L01        4    12      1.290          1.276          1.573          1.
+xs010000.L02        2     5      1.488          1.462          1.465          1.
 xs110000.tot        1     2      1.587          1.587          2.159          1.
 xs110000.L00        1     2      1.390          1.390         0.6807          1.
 xs110000.L01        1     2      1.375          1.374         0.4401          1.
-xs000001.tot        1     3      1.567          1.563          1.070          1.
-xs000001.L00        5     9      1.556          1.051          3.341          1.
-xs000001.L02        2     4      1.095          1.021         0.2316          1.
-xs100001.tot        1     2      2.107          2.101          2.905          1.
+xs000001.tot        1     3      1.576          1.571          1.080          1.
+xs000001.L00        4     7      1.490         0.6855          4.892          1.
+xs000001.L02        2     4      1.095          1.021         0.2313          1.
+xs100001.tot        1     2      2.111          2.105          2.920          1.
 nn.L01              2    41      1.116         0.9988         0.2892          1.
-nn.L02              1     5      1.041          1.039         8.8414E-02      1.
+nn.L02              1     5      1.041          1.039         8.8416E-02      1.
 nn.L03              1     5      1.045          1.044         0.1023          1.
 nn.L04              1     5      1.052          1.050         0.1240          1.
 
-# GOF no.                2   1.282    
+# GOF no.                2   1.269    
 # Nuclides         :    1
 # Channels         :   26
-# Data sets        :   55
-# Data points      :    763
-# Frms             :   1.282     Optimum:    1.195    
-# Erms             :   1.152     Optimum:    1.009    
-# Chi2             :   16.56     Optimum:    4.786    
+# Data sets        :   54
+# Data points      :    761
+# Frms             :   1.269     Optimum:    1.192    
+# Erms             :   1.124     Optimum:   0.9830    
+# Chi2             :   16.89     Optimum:    4.956    
 
-Weight of run     2: 9.57333E-01 Sum: 2.84359E+00
+Weight of run     2: 9.61835E-01 Sum: 2.84932E+00
  TASMAN: Create random ENDF-6 file 
  TASMAN: Run TEFAL 
  TASMAN: Run NJOY 
 /Users/koning/bin/autonjoy -file n-Sn120-rand-0002 -nopurr -outname 2 -mcnpext .
 
-       autonjoy-1.2 (Version October 6 2026) (C) Copyright 2026 Arjan Koning, Al
+       autonjoy-1.2 (Version November 7 2026) (C) Copyright 2026 Arjan Koning, A
 
 /Users/koning/bin/autonjoy -file n-Sn120-rand-0002 -nopurr -outname 2 -mcnpext .
 
@@ -3740,49 +3740,49 @@ cbreak       h    0.41401
 
 # Channel summary  : Sn120 
 # Channel        Sets  Points     Frms           Erms          Chi2           To
-total.tot          12   398      1.402          1.345          219.3          1.
+total.tot          12   398      1.402          1.346          219.3          1.
 elastic.tot         3    51      1.636          1.128          84.59          1.
 nonelastic.tot      1    19      1.042          1.012         0.1345          1.
-xs000000.tot        4   101      1.256          1.030          19.48          1.
-xs000000.L00        1    25      1.992          1.240          4.907          1.
+xs000000.tot        4   101      1.256          1.030          19.47          1.
+xs000000.L00        1    25      1.989          1.239          4.878          1.
 xs000000.L01        1    22      1.575         0.9287          1.438          1.
 xs100000.tot        1    14      1.087          1.042         0.3891          1.
-xs200000.tot        2     7      1.320         0.7703          2.377          1.
-xs200000.L00        1     6      1.123         0.9206         0.2336          1.
-xs200000.L02        2    13      1.225         0.8256          3.078          1.
-xs300000.tot        1     1      2.192         0.4561          1.855          1.
-xs010000.tot        1     4      1.302          1.297          1.205          1.
-xs010000.L00        2     5      1.211          1.210          4.117          1.
-xs010000.L01        4    12      1.196          1.170         0.9905          1.
-xs010000.L02        2     5      1.256          1.234         0.5845          1.
-xs110000.tot        1     2      1.119          1.114         0.3128          1.
-xs110000.L00        1     2      1.058          1.056         8.5635E-02      1.
-xs110000.L01        1     2      1.092          1.090         9.0259E-02      1.
-xs000001.tot        1     3      2.454          2.409          3.507          1.
-xs000001.L00        5     9      1.651          1.648          1.731          1.
-xs000001.L02        2     4      1.480          1.449          1.532          1.
-xs100001.tot        1     2      3.942          3.917          17.62          1.
+xs200000.tot        2     7      1.320         0.7706          2.372          1.
+xs200000.L00        1     6      1.122         0.9207         0.2333          1.
+xs200000.L02        2    13      1.225         0.8259          3.068          1.
+xs300000.tot        1     1      2.188         0.4571          1.851          1.
+xs010000.tot        1     4      1.301          1.296          1.197          1.
+xs010000.L00        2     5      1.211          1.210          4.116          1.
+xs010000.L01        4    12      1.187          1.136         0.8459          1.
+xs010000.L02        2     5      1.257          1.213         0.6347          1.
+xs110000.tot        1     2      1.119          1.114         0.3132          1.
+xs110000.L00        1     2      1.059          1.056         8.5753E-02      1.
+xs110000.L01        1     2      1.092          1.090         9.0369E-02      1.
+xs000001.tot        1     3      2.476          2.429          3.571          1.
+xs000001.L00        4     7      1.044          1.036         0.2426          1.
+xs000001.L02        2     4      1.480          1.449          1.536          1.
+xs100001.tot        1     2      3.952          3.927          17.74          1.
 nn.L01              2    41      1.113          1.049         0.4989          1.
-nn.L02              1     5      1.011          1.009         1.5495E-02      1.
-nn.L03              1     5      1.042          1.030         5.8313E-02      1.
+nn.L02              1     5      1.011          1.009         1.5494E-02      1.
+nn.L03              1     5      1.042          1.030         5.8312E-02      1.
 nn.L04              1     5      1.015          1.010         1.8787E-02      1.
 
-# GOF no.                3   1.419    
+# GOF no.                3   1.370    
 # Nuclides         :    1
 # Channels         :   26
-# Data sets        :   55
-# Data points      :    763
-# Frms             :   1.419     Optimum:    1.195    
-# Erms             :   1.258     Optimum:    1.009    
-# Chi2             :   55.13     Optimum:    4.786    
+# Data sets        :   54
+# Data points      :    761
+# Frms             :   1.370     Optimum:    1.192    
+# Erms             :   1.202     Optimum:   0.9830    
+# Chi2             :   56.01     Optimum:    4.956    
 
-Weight of run     3: 8.94113E-01 Sum: 3.73770E+00
+Weight of run     3: 9.14885E-01 Sum: 3.76421E+00
  TASMAN: Create random ENDF-6 file 
  TASMAN: Run TEFAL 
  TASMAN: Run NJOY 
 /Users/koning/bin/autonjoy -file n-Sn120-rand-0003 -nopurr -outname 2 -mcnpext .
 
-       autonjoy-1.2 (Version October 6 2026) (C) Copyright 2026 Arjan Koning, Al
+       autonjoy-1.2 (Version November 7 2026) (C) Copyright 2026 Arjan Koning, A
 
 /Users/koning/bin/autonjoy -file n-Sn120-rand-0003 -nopurr -outname 2 -mcnpext .
 
@@ -3793,6 +3793,6 @@ MAT: 5049 AWI: 1.000000+0 element: Sn mass: 120 iso: projectile: neutron
 Diagnosis of NJOY output in njoy.ers
 autonjoy is done
 
- Execution time:  0 hours  0 minutes  2.28 seconds 
+ Execution time:  0 hours  0 minutes  2.91 seconds 
 
  This TASMAN run has finished

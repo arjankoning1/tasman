@@ -2,7 +2,7 @@
 #   title: Nb93(n,el) angular distribution covariance matrix
 #   source: TASMAN
 #   user: Arjan Koning
-#   date: 2026-11-01
+#   date: 2026-11-29
 #   format: YANDF-0.4
 # target: 
 #   Z: 41
@@ -24,12 +24,12 @@
 #     entries: 1
 ##    Angle1         Angle2     Rel._covariance
 ##   [degrees]      [degrees]         []
-        0              0         0.000000E+00
+        0              0        0.0000000000000000E+000
 # header: 
 #   title: Nb93(n,el) angular distribution covariance matrix
 #   source: TASMAN
 #   user: Arjan Koning
-#   date: 2026-11-01
+#   date: 2026-11-29
 #   format: YANDF-0.4
 # target: 
 #   Z: 41
@@ -51,12 +51,12 @@
 #     entries: 1
 ##    Angle1         Angle2     Rel._covariance
 ##   [degrees]      [degrees]         []
-        0              0         0.000000E+00
+        0              0        0.0000000000000000E+000
 # header: 
 #   title: Nb93(n,el) angular distribution covariance matrix
 #   source: TASMAN
 #   user: Arjan Koning
-#   date: 2026-11-01
+#   date: 2026-11-29
 #   format: YANDF-0.4
 # target: 
 #   Z: 41
@@ -78,12 +78,12 @@
 #     entries: 1
 ##    Angle1         Angle2     Rel._covariance
 ##   [degrees]      [degrees]         []
-        0              0         0.000000E+00
+        0              0        0.0000000000000000E+000
 # header: 
 #   title: Nb93(n,el) angular distribution covariance matrix
 #   source: TASMAN
 #   user: Arjan Koning
-#   date: 2026-11-01
+#   date: 2026-11-29
 #   format: YANDF-0.4
 # target: 
 #   Z: 41
@@ -105,12 +105,12 @@
 #     entries: 1
 ##    Angle1         Angle2     Rel._covariance
 ##   [degrees]      [degrees]         []
-        0              0         0.000000E+00
+        0              0        0.0000000000000000E+000
 # header: 
 #   title: Nb93(n,el) angular distribution covariance matrix
 #   source: TASMAN
 #   user: Arjan Koning
-#   date: 2026-11-01
+#   date: 2026-11-29
 #   format: YANDF-0.4
 # target: 
 #   Z: 41
@@ -132,12 +132,12 @@
 #     entries: 1
 ##    Angle1         Angle2     Rel._covariance
 ##   [degrees]      [degrees]         []
-        0              0         0.000000E+00
+        0              0        0.0000000000000000E+000
 # header: 
 #   title: Nb93(n,el) angular distribution covariance matrix
 #   source: TASMAN
 #   user: Arjan Koning
-#   date: 2026-11-01
+#   date: 2026-11-29
 #   format: YANDF-0.4
 # target: 
 #   Z: 41
@@ -159,12 +159,12 @@
 #     entries: 1
 ##    Angle1         Angle2     Rel._covariance
 ##   [degrees]      [degrees]         []
-        0              0         0.000000E+00
+        0              0        0.0000000000000000E+000
 # header: 
 #   title: Nb93(n,el) angular distribution covariance matrix
 #   source: TASMAN
 #   user: Arjan Koning
-#   date: 2026-11-01
+#   date: 2026-11-29
 #   format: YANDF-0.4
 # target: 
 #   Z: 41
@@ -186,12 +186,12 @@
 #     entries: 1
 ##    Angle1         Angle2     Rel._covariance
 ##   [degrees]      [degrees]         []
-        0              0         0.000000E+00
+        0              0        0.0000000000000000E+000
 # header: 
 #   title: Nb93(n,el) angular distribution covariance matrix
 #   source: TASMAN
 #   user: Arjan Koning
-#   date: 2026-11-01
+#   date: 2026-11-29
 #   format: YANDF-0.4
 # target: 
 #   Z: 41
@@ -213,12 +213,12 @@
 #     entries: 1
 ##    Angle1         Angle2     Rel._covariance
 ##   [degrees]      [degrees]         []
-        0              0         0.000000E+00
+        0              0        0.0000000000000000E+000
 # header: 
 #   title: Nb93(n,el) angular distribution covariance matrix
 #   source: TASMAN
 #   user: Arjan Koning
-#   date: 2026-11-01
+#   date: 2026-11-29
 #   format: YANDF-0.4
 # target: 
 #   Z: 41
@@ -240,12 +240,12 @@
 #     entries: 1
 ##    Angle1         Angle2     Rel._covariance
 ##   [degrees]      [degrees]         []
-        0              0         0.000000E+00
+        0              0        0.0000000000000000E+000
 # header: 
 #   title: Nb93(n,el) angular distribution covariance matrix
 #   source: TASMAN
 #   user: Arjan Koning
-#   date: 2026-11-01
+#   date: 2026-11-29
 #   format: YANDF-0.4
 # target: 
 #   Z: 41
@@ -267,4 +267,4 @@
 #     entries: 1
 ##    Angle1         Angle2     Rel._covariance
 ##   [degrees]      [degrees]         []
-        0              0         0.000000E+00
+        0              0        0.0000000000000000E+000
